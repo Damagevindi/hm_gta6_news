@@ -1,7 +1,623 @@
 {
-  "updated_at": "2026-12-01T05:17:11.592826+00:00",
+  "updated_at": "2026-12-02T00:36:14.516357+00:00",
   "count": 150,
   "items": [
+    {
+      "id": "b5e0d2a3513f1aaa",
+      "title": "GTA 6 Legendary Animals: How to find the unique buck",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-buck/",
+      "source": "PCGamer",
+      "published": "2026-12-02T00:19:07+00:00",
+      "summary": "Where to find the first Snapmatic animal for Bret Vogel's hunting missions."
+    },
+    {
+      "id": "715808048075d427",
+      "title": "GTA 6 Legendary Animals: How to find the unique black bear",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+      "source": "PCGamer",
+      "published": "2026-12-02T00:14:18+00:00",
+      "summary": "Where to find the second Snapmatic animal for Bret Vogel's hunting missions."
+    },
+    {
+      "id": "5958387a0e443d61",
+      "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
+      "link": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
+      "source": "IGN",
+      "published": "2026-12-01T23:37:15+00:00",
+      "summary": "New footage of Agent Spider in Invincible VS has revealed a horrific and hilarious parody of Gwen Stacy's death scene from the Spider-Man comics."
+    },
+    {
+      "id": "95ad51c2484a638a",
+      "title": "Ein neues Add-on für GTA 6 ermöglicht es, zwischen dem Bundesstaat Leonidas und Liberty City zu fliegen. - GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOE85YjR3WS1MS3Vua3RZWmpfTzh2Q2J6a0dET0hMNlI3QXdCLUFfd2VWZmtOQnJ3dWNEVDZYQnVjeDFRZHM1Qy1CRDRYTXIxYl82UUdPMmV2dFlNVFVkUHlFSktVdlBZejRseFlwRTlDMEVSeTVaRUVXak9DSi1CaHpCcmI1VWpuZ2EzcXpfcGNudzM1VE9GSmktRkppbm5jTENwVld5a19XekNaeVg1SkRWMA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T23:27:53+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxOOE85YjR3WS1MS3Vua3RZWmpfTzh2Q2J6a0dET0hMNlI3QXdCLUFfd2VWZmtOQnJ3dWNEVDZYQnVjeDFRZHM1Qy1CRDRYTXIxYl82UUdPMmV2dFlNVFVkUHlFSktVdlBZejRseFlwRTlDMEVSeTVaRUVXak9DSi1CaHpCcmI1VWpuZ2EzcXpfcGNudzM1VE9GSmktRkppbm5jTENwVld5a19XekNaeVg1SkRWMA?oc=5\" target=\"_blank\">Ein neues Add-on für GTA 6 ermöglicht es, zwischen dem Bundesstaat Leonidas und Liber"
+    },
+    {
+      "id": "7aa0370835449ee7",
+      "title": "'Slopaganda' Is Oxford's Word of the Year",
+      "link": "https://www.ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
+      "source": "IGN",
+      "published": "2026-12-01T22:36:59+00:00",
+      "summary": "As 2026 draws to a close, Oxford University has revealed its word of the year: Slopaganda."
+    },
+    {
+      "id": "1101e012cacf6945",
+      "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
+      "link": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+      "source": "IGN",
+      "published": "2026-12-01T22:27:30+00:00",
+      "summary": "All three BioShock games are coming to Xbox Game Pass later this month, and the timing may be more than coincidence."
+    },
+    {
+      "id": "2e55ff11d4b85821",
+      "title": "Save $100 Off the Bambu P2S Combo Multi-Color 3D Printer Ahead of the Holiday Season",
+      "link": "https://www.ign.com/articles/bambu-p2s-3d-printer-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-01T22:10:00+00:00",
+      "summary": "The Bambu Lab printer I'd recommend to most people."
+    },
+    {
+      "id": "e15f62d65c7f4bf4",
+      "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
+      "link": "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
+      "source": "IGN",
+      "published": "2026-12-01T22:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "31dc78b677ba6823",
+      "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
+      "link": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
+      "source": "IGN",
+      "published": "2026-12-01T21:50:20+00:00",
+      "summary": "GTA 6 is so realistic that it’s stunning real-life experts across numerous different fields, including geologists and tower technicians."
+    },
+    {
+      "id": "2c6e76bef360f77b",
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-01T21:30:00+00:00",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens."
+    },
+    {
+      "id": "3c06415e6a3cdbed",
+      "title": "Select LEGO Sets Now Come With Up to $27 in Free Walmart Cash",
+      "link": "https://www.ign.com/articles/lego-walmart-cash-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-01T21:14:56+00:00",
+      "summary": ""
+    },
+    {
+      "id": "19ad21dfe64fa0c8",
+      "title": "GTA 6: Alle Safe Codes - So kommt ihr an die Zahlenkombinationen und öffnet alle Tresore - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVi1mTUU3ejR5bDQ4UmZzaWlMQW13STNHR2NhbUpSekxTby1QT3dFWHFJQ1dXSGFWeE53ZmsyMkRiV0VSUHNkamRRZ2JpMEowa0piaXR3am1zZ2d6b0w1eFpvYWw5UG02M1pJOEU4eVZoejh5ZWlzY05HT3RqVzdHMWo2TnJST2N3ZVRITmY5M21IS05DNnVaMk5B?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T21:12:05+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPVi1mTUU3ejR5bDQ4UmZzaWlMQW13STNHR2NhbUpSekxTby1QT3dFWHFJQ1dXSGFWeE53ZmsyMkRiV0VSUHNkamRRZ2JpMEowa0piaXR3am1zZ2d6b0w1eFpvYWw5UG02M1pJOEU4eVZoejh5ZWlzY05HT3RqVzdHMWo2TnJST2N3ZVRITmY5M21IS05DNnVaMk5B?oc=5\" target=\"_blank\">GTA 6: Alle Safe Codes - So kommt ihr an die Zahlenkombinationen und öffnet alle Tresore</a>&nbsp;&nbsp;<font color=\"#6"
+    },
+    {
+      "id": "9235bc89ebf93c18",
+      "title": "LA Noire 2: Neue Theorien tun sich auf, nachdem Fans die Credits von GTA 6 unter die Lupe genommen haben - IGN Deutschland",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTVpXbEZibHBTSll1eGJyNlZpYjBrQUlHS3gyNkpKVUdGWlAyT2t6ZklBMmZ2cUlOVVdEd0N4c0kwTkpGaUJlUXA2NktVNWZTN2lYX3RsMXFoQko1dE5SX3VrX1lfTUlFYnVtRDVtcXowRkxRRnVJcjhOaDlNSU93U2U5OGlMVFhYQzJSLW11Zlp0M2pkVEVNQW9udnQxUzY2ZkQycWNhQTd6QUlYV3IwcnlGZFI4Z0QzamdHRWpGblRxUlZ5MDNLdGpqZXZKRFlubXk2Q2RyeWRzNG5HMUJr?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T20:58:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTVpXbEZibHBTSll1eGJyNlZpYjBrQUlHS3gyNkpKVUdGWlAyT2t6ZklBMmZ2cUlOVVdEd0N4c0kwTkpGaUJlUXA2NktVNWZTN2lYX3RsMXFoQko1dE5SX3VrX1lfTUlFYnVtRDVtcXowRkxRRnVJcjhOaDlNSU93U2U5OGlMVFhYQzJSLW11Zlp0M2pkVEVNQW9udnQxUzY2ZkQycWNhQTd6QUlYV3IwcnlGZFI4Z0QzamdHRWpGblRxUlZ5MDNLdGpqZXZKRFlubXk2Q2RyeWRzNG5HMUJr?oc=5\" target=\"_blank\">LA Noire 2: Neue Theorien t"
+    },
+    {
+      "id": "c56385681f35a54f",
+      "title": "Gamerin will Tom Kaulitz in „GTA 6“ entdeckt haben - Rolling Stone",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQThoLUpOVmVJWWZld0ltbGZjUnc2WXZRRW9RODBodC1CNXhvcGtHQ2llZ20xUlpYOHdOTVpXOW9Yd0lwZjV5Yl84cWlwT0FxQTRJZDlSV1dxdjFDV292OXFMVDRyOFdXTHBqZ3luR05FM2t1WnVCVUc0RjFUeVNrWHJkU1pwQUNhM0RCMzRn?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T20:50:01+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPQThoLUpOVmVJWWZld0ltbGZjUnc2WXZRRW9RODBodC1CNXhvcGtHQ2llZ20xUlpYOHdOTVpXOW9Yd0lwZjV5Yl84cWlwT0FxQTRJZDlSV1dxdjFDV292OXFMVDRyOFdXTHBqZ3luR05FM2t1WnVCVUc0RjFUeVNrWHJkU1pwQUNhM0RCMzRn?oc=5\" target=\"_blank\">Gamerin will Tom Kaulitz in „GTA 6“ entdeckt haben</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rolling Stone</font>"
+    },
+    {
+      "id": "d302a2bdb352f8b5",
+      "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+      "link": "https://www.ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-01T20:50:00+00:00",
+      "summary": "The speaker is in pristine condition with the exact same warranty as buying new."
+    },
+    {
+      "id": "ad6f8370e28ceb1d",
+      "title": "Rappers Who Play GTA 6's Real Dimez Throw Party Dedicated to Their Characters",
+      "link": "https://www.ign.com/articles/rappers-who-play-gta-6s-real-dimez-throw-party-dedicated-to-their-characters",
+      "source": "IGN",
+      "published": "2026-12-01T20:36:51+00:00",
+      "summary": "The voice actors and real-life rappers behind GTA 6’s rap duo Real Dimez threw a party at a club in honor of their characters."
+    },
+    {
+      "id": "8f8b761a61a00b37",
+      "title": "Police Department Reports Drop in Crime-Related Calls Following GTA 6 Release",
+      "link": "https://www.ign.com/articles/police-department-reports-drop-in-crime-related-calls-following-gta-6-release",
+      "source": "IGN",
+      "published": "2026-12-01T20:29:27+00:00",
+      "summary": "A local police department says emergency calls dropped noticeably after the GTA 6 launch, joking that residents are too busy playing Rockstar's new release."
+    },
+    {
+      "id": "7a529e64948539fb",
+      "title": "Doja Cat Stars in New PS5 Ad Packed With PlayStation Easter Eggs",
+      "link": "https://www.ign.com/articles/doja-cat-stars-in-new-ps5-ad-packed-with-playstation-easter-eggs",
+      "source": "IGN",
+      "published": "2026-12-01T20:19:06+00:00",
+      "summary": "Sony teams up with Doja Cat for a new PS5 commercial featuring PlayStation Easter eggs, current hits, and a look at upcoming 2027 releases."
+    },
+    {
+      "id": "9eb2f71d2db492cf",
+      "title": "Kirby and the World Beyond Is Up for Preorder – but Physical Copies Are Game-Key Cards",
+      "link": "https://www.ign.com/articles/kirby-and-the-world-beyond-is-up-for-preorder-and-physical-copies-are-game-key-cards",
+      "source": "IGN",
+      "published": "2026-12-01T20:15:11+00:00",
+      "summary": ""
+    },
+    {
+      "id": "6777243247bbb844",
+      "title": "The PlayStation 5 Pro Console Is Going In and Out of Stock at Amazon",
+      "link": "https://www.ign.com/articles/the-playstation-5-pro-console-is-going-in-and-out-of-stock-at-amazon",
+      "source": "IGN",
+      "published": "2026-12-01T20:05:00+00:00",
+      "summary": "You'll need a combination of perseverance and luck to score one."
+    },
+    {
+      "id": "1db0af0f38371fe6",
+      "title": "Avengers: Doomsday Will Give Steve Rogers a Massive Power Up Courtesy of Thor's Odinforce Ability",
+      "link": "https://www.ign.com/articles/avengers-doomsday-will-give-steve-rogers-a-massive-power-up-courtesy-of-thors-odinforce-ability",
+      "source": "IGN",
+      "published": "2026-12-01T20:00:46+00:00",
+      "summary": "New Avengers: Doomsday footage shows Steve Rogers utilizing Thor's powerful Odinforce against Doctor Doom, which has sent fans into a frenzy."
+    },
+    {
+      "id": "b198b435353067a4",
+      "title": "GTA 6 Alien Mission: Hier findet ihr das UFO und South Point Airfield, um eure Werte permanent zu steigern - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmo3SmhGci1CZlhuWXZLUUNTbFRYSmhMd1pJbXdXaTA1OWVZWW5LZENrSkVhaHBaakE0cTM0bGhTVGdKMUM2aVdqOU5tRkpfczQyc3VJdm9mWkRydmdHRHU3NkRlak9jTVNac2lWMUEydDUwMG41VjVCQjJXUnhzUnpUSUJPSDFrN29Yd3NwRENCQQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T19:49:24+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOWmo3SmhGci1CZlhuWXZLUUNTbFRYSmhMd1pJbXdXaTA1OWVZWW5LZENrSkVhaHBaakE0cTM0bGhTVGdKMUM2aVdqOU5tRkpfczQyc3VJdm9mWkRydmdHRHU3NkRlak9jTVNac2lWMUEydDUwMG41VjVCQjJXUnhzUnpUSUJPSDFrN29Yd3NwRENCQQ?oc=5\" target=\"_blank\">GTA 6 Alien Mission: Hier findet ihr das UFO und South Point Airfield, um eure Werte permanent zu steigern</a>&nbsp;&nbsp;<font c"
+    },
+    {
+      "id": "3f29eb9e005cf5d4",
+      "title": "Save $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale",
+      "link": "https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-01T19:40:00+00:00",
+      "summary": "The speaker is in pristine condition with the exact same warranty as buying new."
+    },
+    {
+      "id": "5922e08c738c0aae",
+      "title": "Two New Dire Wolf Puppies Are Born as Biotech Company Colossal Continues Its Efforts to Resurrect Extinct Species",
+      "link": "https://www.ign.com/articles/two-new-dire-wolf-puppies-are-born-as-biotech-company-colossal-continues-its-efforts-to-resurrect-extinct-species",
+      "source": "IGN",
+      "published": "2026-12-01T19:21:38+00:00",
+      "summary": "Colossal has ‘resurrected’ two more dire wolf puppies in its ongoing efforts to bring the species back from extinction."
+    },
+    {
+      "id": "9034f9c6de650cd0",
+      "title": "There Might Be Hope for Arkane's Blade After All, as Xbox Nears Deal",
+      "link": "https://www.ign.com/articles/there-might-be-hope-for-arkanes-blade-after-all-as-xbox-nears-deal",
+      "source": "IGN",
+      "published": "2026-12-01T18:54:09+00:00",
+      "summary": "Ever since Xbox started its 'reset,' Marvel's Blade, developed by Arkane, has been hanging in the balance. But while it's still likely that Xbox is going to sell Arkane off, it's starting to look like Blade is actually going to come out."
+    },
+    {
+      "id": "854e5231a8200f3c",
+      "title": "The HyperX Omen GeForce RTX 5080 Prebuilt Gaming PC Drops to $2,700 at Walmart",
+      "link": "https://www.ign.com/articles/hyperx-omen-rtx-5080-gaming-pc-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-01T18:40:00+00:00",
+      "summary": "The least expensive RTX 5080 equipped computer deal I saw for Black Friday."
+    },
+    {
+      "id": "1fa9df7f6bc0c998",
+      "title": "GTA 6 Online: Wann wird der Mehrspielermodus verfügbar sein? - Sortir à Paris",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM1daYm5xTTg2VTMtWU1HYUpPMjByT0ZCLUN4eElsZlJEQUlxVElheEZYbFpGTi1IR1o3cE1mNkJOU2JrOHlPaWVjME03blRGaG5fY3hwSGpwVDVfVS1vQ2RQZHQ4eUNkVDIxZWJ6WjZnQzhMOWJZZEk5Y21NZndmbnIzM3hTdlJQNUpYWXV0cHBSQzVTZjVRanlpSlIyVnY0OExNQWJkaHhlUEZ1UExtUWxDVmZ2bmpteTZReE9TNzRIVE1qbFBXVEJ3RjEtcENrYnc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T18:38:40+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM1daYm5xTTg2VTMtWU1HYUpPMjByT0ZCLUN4eElsZlJEQUlxVElheEZYbFpGTi1IR1o3cE1mNkJOU2JrOHlPaWVjME03blRGaG5fY3hwSGpwVDVfVS1vQ2RQZHQ4eUNkVDIxZWJ6WjZnQzhMOWJZZEk5Y21NZndmbnIzM3hTdlJQNUpYWXV0cHBSQzVTZjVRanlpSlIyVnY0OExNQWJkaHhlUEZ1UExtUWxDVmZ2bmpteTZReE9TNzRIVE1qbFBXVEJ3RjEtcENrYnc?oc=5\" target=\"_blank\">GTA 6 Online: Wann wird der Mehrspielermodus"
+    },
+    {
+      "id": "63da68284c49c2ec",
+      "title": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
+      "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+      "source": "IGN",
+      "published": "2026-12-01T18:15:00+00:00",
+      "summary": "Lowest price ever."
+    },
+    {
+      "id": "c5575ef859f1587c",
+      "title": "GTA 6: Durch die Patch Notes des aktuellen Updates habe ich etwas super Nützliches gelernt, das ich bislang komplett übersehen hatte - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcDlVTlJLOGUtRlFJS2hHb2E4YUlpZEU4NWN0ZFozY1lrOFNBa0N6NFdwQ2Y0ZDNsQ2VUVVlubWRQenUwNDZON3E3bVlRd1VVdWR1R2hMLXVCOGtqNVd5a1ktOTRSZThY?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T18:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtcDlVTlJLOGUtRlFJS2hHb2E4YUlpZEU4NWN0ZFozY1lrOFNBa0N6NFdwQ2Y0ZDNsQ2VUVVlubWRQenUwNDZON3E3bVlRd1VVdWR1R2hMLXVCOGtqNVd5a1ktOTRSZThY?oc=5\" target=\"_blank\">GTA 6: Durch die Patch Notes des aktuellen Updates habe ich etwas super Nützliches gelernt, das ich bislang komplett übersehen hatte</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
+      "id": "aca801957e217dd1",
+      "title": "Someone completed an Ironman race in GTA 6 in just over 12 hours, but laments 'there were few supporters and the roads were not blocked'",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/someone-completed-an-ironman-race-in-gta-6-in-just-over-12-hours-but-laments-there-were-few-supporters-and-the-roads-were-not-blocked/",
+      "source": "PCGamer",
+      "published": "2026-12-01T17:08:42+00:00",
+      "summary": "Unrealistic videogame—it'd take me at least 20 hours, and I still probably wouldn't finish."
+    },
+    {
+      "id": "f992427c3266a9c4",
+      "title": "GTA 6: Verrücktes Crossover in Aussicht? – “nehmt mein Geld” - 4P.de",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM0w4TmQ1Tml0blB2SW9GRkFNY0MwNWFMUlA2Vm5oSTVEWlRwdmRZRXBuLVlPLVlyVHBZdGF2SmxOUEhfSnRPZG1ETHM1c001R25MeVRRTFpKLWJRZTZ2RWJvSUZWa1Nab0pheWR2bkIxZUdoTFByakQ1WmRqdndYd0VLeTVOSldlSzJxSlBORGJ1MUtIZUdKRFZ4NGRGZw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T17:02:29+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxOM0w4TmQ1Tml0blB2SW9GRkFNY0MwNWFMUlA2Vm5oSTVEWlRwdmRZRXBuLVlPLVlyVHBZdGF2SmxOUEhfSnRPZG1ETHM1c001R25MeVRRTFpKLWJRZTZ2RWJvSUZWa1Nab0pheWR2bkIxZUdoTFByakQ1WmRqdndYd0VLeTVOSldlSzJxSlBORGJ1MUtIZUdKRFZ4NGRGZw?oc=5\" target=\"_blank\">GTA 6: Verrücktes Crossover in Aussicht? – “nehmt mein Geld”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">4P.de</font>"
+    },
+    {
+      "id": "bc6205977f51d8d7",
+      "title": "GTA 6 auf der Last Gen spielen, funktioniert laut Tech Experten besser als gedacht - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQjJwN1ZNWm1Nb2dfeG91OHlBak51RFFvNkJaYkZqX2U1TnN6OVJ0WmZ0NTRuWVZrQy03MUlTeWNwZ0JNN29WSDFmaU03UnFVcmlVek5ZZklhTlFzN2R5c2NFZ2VvZVV4WDJVN0gyMA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T17:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1kQjJwN1ZNWm1Nb2dfeG91OHlBak51RFFvNkJaYkZqX2U1TnN6OVJ0WmZ0NTRuWVZrQy03MUlTeWNwZ0JNN29WSDFmaU03UnFVcmlVek5ZZklhTlFzN2R5c2NFZ2VvZVV4WDJVN0gyMA?oc=5\" target=\"_blank\">GTA 6 auf der Last Gen spielen, funktioniert laut Tech Experten besser als gedacht</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
+      "id": "ca0e6b097baf6074",
+      "title": "GTA 6: Es gibt zwei versteckte Radiosender - So bekommt ihr sie - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHlkekl0N3VTaTc3NUF1a3FldW9aOWVma1AyUEZTRVpuYXZGR1Q2Zm5CcExRc3F4cFg5THlWcFA5Vnk5NTZjWWJHbHRLZXBjWXNxMDhXYTFlTkFYN3g1b3paQ0xsM01EYmc3eFlaYTJkNVl5YlZla2tmOWxydEhuU1ZvaUxpZkk1dFoxbDJLS3pHQzhhSERyZ1RBLUlQTmFBVXF0LVNR?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T16:58:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHlkekl0N3VTaTc3NUF1a3FldW9aOWVma1AyUEZTRVpuYXZGR1Q2Zm5CcExRc3F4cFg5THlWcFA5Vnk5NTZjWWJHbHRLZXBjWXNxMDhXYTFlTkFYN3g1b3paQ0xsM01EYmc3eFlaYTJkNVl5YlZla2tmOWxydEhuU1ZvaUxpZkk1dFoxbDJLS3pHQzhhSERyZ1RBLUlQTmFBVXF0LVNR?oc=5\" target=\"_blank\">GTA 6: Es gibt zwei versteckte Radiosender - So bekommt ihr sie</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ga"
+    },
+    {
+      "id": "8234c0e033c2fc46",
+      "title": "GTA 6 iFruit: Test und Features des digitalen iPhone-Klons - Teltarif",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNamROTzhBZUxzSlc2ZU05YmdHdXc3V3VRSUt2M241WVhLWVlRcVI0MzRBZFdaYUhOVzRzdl96NV9acXhrbUY1eU9lLW50d0UtRjh5YXZMQXpKWUhBOWo1aDZlNnM5TGVGVnBIcEU5VE5OMEwySnVEcXlPcXZsM0ZfbF9RR2pPUmlNVTJqS25DVng?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T16:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNamROTzhBZUxzSlc2ZU05YmdHdXc3V3VRSUt2M241WVhLWVlRcVI0MzRBZFdaYUhOVzRzdl96NV9acXhrbUY1eU9lLW50d0UtRjh5YXZMQXpKWUhBOWo1aDZlNnM5TGVGVnBIcEU5VE5OMEwySnVEcXlPcXZsM0ZfbF9RR2pPUmlNVTJqS25DVng?oc=5\" target=\"_blank\">GTA 6 iFruit: Test und Features des digitalen iPhone-Klons</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Teltarif</font>"
+    },
+    {
+      "id": "d51c7ec1783d59c8",
+      "title": "GTA 6: Rockstar macht Xbox-Spielern einen Strich durch die Rechnung - Giga",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEkyMmZGM0l5d2JpRS1yMUUzNHRjQ3RhTWxZSExnV05kdGVmQl9pSHhQMlVPc09mQk9QRDRzZHRQZUdUU0QwTG01a1NfbWxzZUZFbjlPYW1mVUJZTXNEOVNiV29CVWtMS1BJeTEyZzBpamNGT3M2MkszY3hvMGFYMGdpMGp6c0FNOXU2Z0lOV3M5dEZwQU15eXJPSWtuWkNraEc4Tk1BdVhzcTlJZmczMTctT0R5TUpnb05V?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T16:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSEkyMmZGM0l5d2JpRS1yMUUzNHRjQ3RhTWxZSExnV05kdGVmQl9pSHhQMlVPc09mQk9QRDRzZHRQZUdUU0QwTG01a1NfbWxzZUZFbjlPYW1mVUJZTXNEOVNiV29CVWtMS1BJeTEyZzBpamNGT3M2MkszY3hvMGFYMGdpMGp6c0FNOXU2Z0lOV3M5dEZwQU15eXJPSWtuWkNraEc4Tk1BdVhzcTlJZmczMTctT0R5TUpnb05V?oc=5\" target=\"_blank\">GTA 6: Rockstar macht Xbox-Spielern einen Strich durch die Rechnung</a>&nbs"
+    },
+    {
+      "id": "82c0a454d6dcdfe6",
+      "title": "Zu viele Verletzte: FC Bayern beantragt Spielverlegung in GTA 6 - WELT",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXdFVktvTFBKaHdsWWJSMjNGREhCMDRqWl9RR0J2ekx4LVZKWmNELWo0YW9vUll6d19MVkhyNW83amZYMTh6dGN2NXBUSFY3WkJwaWxEcWNaZTlmQTk0bjRjS3p3ZmhqU0hhR2xzRFpiQWRfNks1Tk1DV2UzNl9OWURQekIxRHA1dkZLdTFqaEdzT1JLMmVVZURnbGlMTVBmbV94bmx0c0FISndBTkFxZ1B4a0NiVlBCQTc3OHVWSmtIWS1p?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T16:01:18+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXdFVktvTFBKaHdsWWJSMjNGREhCMDRqWl9RR0J2ekx4LVZKWmNELWo0YW9vUll6d19MVkhyNW83amZYMTh6dGN2NXBUSFY3WkJwaWxEcWNaZTlmQTk0bjRjS3p3ZmhqU0hhR2xzRFpiQWRfNks1Tk1DV2UzNl9OWURQekIxRHA1dkZLdTFqaEdzT1JLMmVVZURnbGlMTVBmbV94bmx0c0FISndBTkFxZ1B4a0NiVlBCQTc3OHVWSmtIWS1p?oc=5\" target=\"_blank\">Zu viele Verletzte: FC Bayern beantragt Spielverlegung in GTA 6"
+    },
+    {
+      "id": "4d2eed276656335b",
+      "title": "Hype um GTA VI: Für wen taugt der Megaseller – und für wen nicht? - swp.de",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3lGRjR2QVFDLXUwUi1WT2YtcDRBRWhCVk5meVFvZkl6VHJ1VzB6dlZuTWJNaXVWSUhLaHM0TzJ2cXdkTGF2YVhzX3AxemVyb2VxUmlBVlFDTHFxczZVTVV3TlBKZzVJWWpROThoOVJFZFp1ejZvRWdDQTh4QUktcHY1cUgycWRLYU13MXV5WkJZRDhvU0xha3dnVWZPWlZmWFJDZGhn?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T15:56:52+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPZ3lGRjR2QVFDLXUwUi1WT2YtcDRBRWhCVk5meVFvZkl6VHJ1VzB6dlZuTWJNaXVWSUhLaHM0TzJ2cXdkTGF2YVhzX3AxemVyb2VxUmlBVlFDTHFxczZVTVV3TlBKZzVJWWpROThoOVJFZFp1ejZvRWdDQTh4QUktcHY1cUgycWRLYU13MXV5WkJZRDhvU0xha3dnVWZPWlZmWFJDZGhn?oc=5\" target=\"_blank\">Hype um GTA VI: Für wen taugt der Megaseller – und für wen nicht?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">"
+    },
+    {
+      "id": "9ecd5a90e3277569",
+      "title": "GTA 6: PC-Port importiert jetzt Spiel­stände von der PS5 - ComputerBase",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXNIb19QcWZMZllVdTZoeWFDX05HUDNCOWpBeUc0LWF5aHFxM2V2WmE5WDJsUkhXY1QzSUEwTTU1OVM5UUtYNkV2cUEzR3Vvcm9XTzMwRDk3Y25CVEgyeF9YaVRudGZGYTJrRHVOYU5LMTdQUVpoUHE5U2NuLVhyWFBSWC1GWGpPYkxLSC1lLWFyOGZOdks3X0E4MWh1TWh4cVJCaGVB?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T15:31:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXNIb19QcWZMZllVdTZoeWFDX05HUDNCOWpBeUc0LWF5aHFxM2V2WmE5WDJsUkhXY1QzSUEwTTU1OVM5UUtYNkV2cUEzR3Vvcm9XTzMwRDk3Y25CVEgyeF9YaVRudGZGYTJrRHVOYU5LMTdQUVpoUHE5U2NuLVhyWFBSWC1GWGpPYkxLSC1lLWFyOGZOdks3X0E4MWh1TWh4cVJCaGVB?oc=5\" target=\"_blank\">GTA 6: PC-Port importiert jetzt Spiel­stände von der PS5</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ComputerB"
+    },
+    {
+      "id": "f051c1724f5ef20e",
+      "title": "GTA 6: Alle 30 Supercars – Fundorte, Werte und Vorbilder von Bugatti, Ferrari und Lamborghini - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjRWYlRIRGNEWFZZdnRxMW16YmR4ZXJoUy1BQkpDYWt4eU53TmN1STJsa0t6R2NvRDEzUDFZRGp5YUFKc3d2UDVqVDlxOV9sbW1mTzBoYkM4YVVMbXNscUNOcU01dmpNUERhRQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T15:23:20+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFA2QjRWYlRIRGNEWFZZdnRxMW16YmR4ZXJoUy1BQkpDYWt4eU53TmN1STJsa0t6R2NvRDEzUDFZRGp5YUFKc3d2UDVqVDlxOV9sbW1mTzBoYkM4YVVMbXNscUNOcU01dmpNUERhRQ?oc=5\" target=\"_blank\">GTA 6: Alle 30 Supercars – Fundorte, Werte und Vorbilder von Bugatti, Ferrari und Lamborghini</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
+    },
+    {
+      "id": "0c9443e73e2f5ee0",
+      "title": "How to steal the Grotti Itali RSX in GTA 6",
+      "link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+      "source": "PCGamer",
+      "published": "2026-12-01T15:19:04+00:00",
+      "summary": "Snatch this fancy vehicle for Randy's list."
+    },
+    {
+      "id": "3256ac0cba533b94",
+      "title": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+      "link": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+      "source": "Eurogamer",
+      "published": "2026-12-01T15:18:20+00:00",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/Pink-Growler-dog-drawing.png?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Yesterday, Rockstar pushed out <a href=\"https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes\">GTA 6's biggest update yet</a>. The patch addressed many issues - including a glitch that sort-of let you play the game in 60FPS mode on Xbox Series X/S -"
+    },
+    {
+      "id": "7b610aa3c34723d9",
+      "title": "Kulturkampf um ein Videogame: Die absurde Kontroverse um GTA 6 - Esquire",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRHRCR3FxOWF5am9Xcm9KZDdhLWYzYUsyeTBMdGJCRG5qMWxYZDUxbU1nSWFWME9WclVfMTJWSzBOcVpyQ3hVeU9jYXU5aldYcHFNRkRKS09tLVJPUnZsWjdjeExlWVl6dFVSdk9NZmxKT1ljd1NjdWJBeWpUN0NTMXc4UXZ1OGxuclpv?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T15:10:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRHRCR3FxOWF5am9Xcm9KZDdhLWYzYUsyeTBMdGJCRG5qMWxYZDUxbU1nSWFWME9WclVfMTJWSzBOcVpyQ3hVeU9jYXU5aldYcHFNRkRKS09tLVJPUnZsWjdjeExlWVl6dFVSdk9NZmxKT1ljd1NjdWJBeWpUN0NTMXc4UXZ1OGxuclpv?oc=5\" target=\"_blank\">Kulturkampf um ein Videogame: Die absurde Kontroverse um GTA 6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Esquire</font>"
+    },
+    {
+      "id": "0b33c288663159c3",
+      "title": "Kein anderes Spiel schaffte mehr als 7 Prozent: GTA 6 dominiert PS5 und Xbox mit über 40 Prozent Spielzeit - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02amRYY3VVTWZ1NnBXYzVTcEEzdnltTjdndHhkZm1SN2JFNExHT3BFanVTdUZxRGFSYlY5MkxiMkxSX0VfSWo0SDhScWdGUTZIYjNlRVctbzRyWGthT3FrSXpEOWhzUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T14:46:10+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE02amRYY3VVTWZ1NnBXYzVTcEEzdnltTjdndHhkZm1SN2JFNExHT3BFanVTdUZxRGFSYlY5MkxiMkxSX0VfSWo0SDhScWdGUTZIYjNlRVctbzRyWGthT3FrSXpEOWhzUQ?oc=5\" target=\"_blank\">Kein anderes Spiel schaffte mehr als 7 Prozent: GTA 6 dominiert PS5 und Xbox mit über 40 Prozent Spielzeit</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
+    },
+    {
+      "id": "7845c37177dc9cb7",
+      "title": "Nur bis morgen: So holt ihr euch den GTA-6-Look gratis auf euer Android-Handy - Netzwelt",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEduSW1fTnR6Q19MUnk1Y194dHBZQW5aVHZSUlVTejVuTmxnRUg4aDU1R2ZYU01JMTUzUTEybi00dmJNT09zUkRLYUluS0RUeXU0anRRRFdWYzlnbzdrRlRZd3lKaEpLMGQ5VEdsTXFuYVhNSTFtVU9heW4yendJQlVwazZPTnpXNDNhY1k2ZDJfZXdTMTNPdHI2MWI?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T14:45:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEduSW1fTnR6Q19MUnk1Y194dHBZQW5aVHZSUlVTejVuTmxnRUg4aDU1R2ZYU01JMTUzUTEybi00dmJNT09zUkRLYUluS0RUeXU0anRRRFdWYzlnbzdrRlRZd3lKaEpLMGQ5VEdsTXFuYVhNSTFtVU9heW4yendJQlVwazZPTnpXNDNhY1k2ZDJfZXdTMTNPdHI2MWI?oc=5\" target=\"_blank\">Nur bis morgen: So holt ihr euch den GTA-6-Look gratis auf euer Android-Handy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">N"
+    },
+    {
+      "id": "151c1ad6c76458b5",
+      "title": "GTA 6: Alle Banken & Banküberfälle – Tresorräume, Fundorte und beste Taktik - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GLU1hTktzb0lLTE5VQWV0SUhad0V2bkFyOGZPeXVDbHJDWlFWN0FyelR5S0NaOVdlN3JtLW5wZnpheE1EbHpadFRYclZPUnYwYlk0Z0g5WWhTNUhGNnRnZUhSS0VLR1NKNVJCVg?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T14:42:10+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9GLU1hTktzb0lLTE5VQWV0SUhad0V2bkFyOGZPeXVDbHJDWlFWN0FyelR5S0NaOVdlN3JtLW5wZnpheE1EbHpadFRYclZPUnYwYlk0Z0g5WWhTNUhGNnRnZUhSS0VLR1NKNVJCVg?oc=5\" target=\"_blank\">GTA 6: Alle Banken & Banküberfälle – Tresorräume, Fundorte und beste Taktik</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
+    },
+    {
+      "id": "fb550f06e28f36f9",
+      "title": "GTA 6 mischt die Musikcharts auf: Diese Songs erleben jetzt ein Comeback - Berliner Zeitung",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFlLbzF5WkNlN21iYm1Vc2RTVFpuU2hBZlUxUjdjVWExNDZuSnlVTDAzNklEbjUyZWcxM3VicHFraHgzMG5qeEk2ZEYwdkVVTTBmdlZvMHdFSzBVZW1GcHprOEJ3TFFOSGJHS05yN1ZVYXVUQ0doVHRQRTdDaG1tSTF5c3NpbmxOVE1YNVNOa3hqWUZFRlRzbjFELXFCeFVWZjlaZi12YlZzRldQWlhtbVVpc1k3ZjI5Q3FxRQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T14:28:30+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQTFlLbzF5WkNlN21iYm1Vc2RTVFpuU2hBZlUxUjdjVWExNDZuSnlVTDAzNklEbjUyZWcxM3VicHFraHgzMG5qeEk2ZEYwdkVVTTBmdlZvMHdFSzBVZW1GcHprOEJ3TFFOSGJHS05yN1ZVYXVUQ0doVHRQRTdDaG1tSTF5c3NpbmxOVE1YNVNOa3hqWUZFRlRzbjFELXFCeFVWZjlaZi12YlZzRldQWlhtbVVpc1k3ZjI5Q3FxRQ?oc=5\" target=\"_blank\">GTA 6 mischt die Musikcharts auf: Diese Songs erleben jetzt ein Comeback<"
+    },
+    {
+      "id": "262b2dcb594eab10",
+      "title": "GTA 6: Der First Person-Glitch geht nach dem neuestem Update nicht mehr, doch Fans haben schon einen neuen gefunden - und der ist herrlich simpel - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TSGVianNrSnFmc3lYcVNDVDUtVlZReWtuSjNlY3pXYjQyWXFxNEpNeUJvM1RKRF9yWXZmWnhoNk55dFpBQTZRaER4aEdJM3YzdGxYVHRKZmphQ29fbkhPNVlHRGNmbEZaelMyM01WUXZoaVp3UkdmaWQ2a1Itdw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T14:22:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5TSGVianNrSnFmc3lYcVNDVDUtVlZReWtuSjNlY3pXYjQyWXFxNEpNeUJvM1RKRF9yWXZmWnhoNk55dFpBQTZRaER4aEdJM3YzdGxYVHRKZmphQ29fbkhPNVlHRGNmbEZaelMyM01WUXZoaVp3UkdmaWQ2a1Itdw?oc=5\" target=\"_blank\">GTA 6: Der First Person-Glitch geht nach dem neuestem Update nicht mehr, doch Fans haben schon einen neuen gefunden - und der ist herrlich simpel</a>&nbsp;&n"
+    },
+    {
+      "id": "6d5901d699e97ddb",
+      "title": "Sieht fast aus wie echt: Filmemacher schneidet aus GTA-6-Fotos einen beeindruckenden Zeitraffer durch Vice City - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VSnFVYXhlYlI0R3JCMmJvMmpleGlrZVQzVF9lMVVMeE9XejJvVGg3ZlQ2MXFXd2czQWFQZ1dWc3RnTWNhQjVUcXpfQ0lvem5mZlJxeFJJc0dRb2tnUWtSUlp6dm5FRkVwX1BwMjF4b2N2azFmUkFpUGZXNA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T14:15:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9VSnFVYXhlYlI0R3JCMmJvMmpleGlrZVQzVF9lMVVMeE9XejJvVGg3ZlQ2MXFXd2czQWFQZ1dWc3RnTWNhQjVUcXpfQ0lvem5mZlJxeFJJc0dRb2tnUWtSUlp6dm5FRkVwX1BwMjF4b2N2azFmUkFpUGZXNA?oc=5\" target=\"_blank\">Sieht fast aus wie echt: Filmemacher schneidet aus GTA-6-Fotos einen beeindruckenden Zeitraffer durch Vice City</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GameStar</fo"
+    },
+    {
+      "id": "dd949a08df37dbfc",
+      "title": "Das GTA 6-Update 1.0.3 hat auf der Xbox Series S zu Leistungsproblemen geführt. - GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQenB1dThQM1k0VlN0UUs0NVp4VGtPaG1RbUlQU2V3LXZDZkpzdmJfRzAzNEVsTEtNRlg0cjRTeVdkanBrMHIySWdBNHJWZ3VIaS1LS2dmaTVCTEtTam1KV1NhS2xmWEw1R0U2alAxblFlbGdhSXl2dFExcEZnMFU1bTlITEROUGFNa3JXMUpheXFhc0JsUEtUZzBEZG5XWnRJQ2Jmd3ZoRFN6MFZjVEhOcGV2bjdyQQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T13:47:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQenB1dThQM1k0VlN0UUs0NVp4VGtPaG1RbUlQU2V3LXZDZkpzdmJfRzAzNEVsTEtNRlg0cjRTeVdkanBrMHIySWdBNHJWZ3VIaS1LS2dmaTVCTEtTam1KV1NhS2xmWEw1R0U2alAxblFlbGdhSXl2dFExcEZnMFU1bTlITEROUGFNa3JXMUpheXFhc0JsUEtUZzBEZG5XWnRJQ2Jmd3ZoRFN6MFZjVEhOcGV2bjdyQQ?oc=5\" target=\"_blank\">Das GTA 6-Update 1.0.3 hat auf der Xbox Series S zu Leistungsproblemen geführt.</"
+    },
+    {
+      "id": "8d53ccc4b6c5cae3",
+      "title": "GTA 6 reportedly captured 40% of all playtime across PS5 and Xbox Series X/S during its launch week",
+      "link": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+      "source": "Eurogamer",
+      "published": "2026-12-01T13:37:20+00:00",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/GTA6_5nov-(1).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>Everyone knows <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> sold incredibly well at launch - it shifted <a href=\"https://www.eurogamer.net/gta-6-biggest-entertainment-launch\">over 32.5m copies by Rockstar's count</a> - but beyond the money and sales, "
+    },
+    {
+      "id": "09ec351af483d3aa",
+      "title": "Weniger als 24 Stunden, nachdem Rockstar den First-Person-Glitch in GTA 6 behoben hat, entdecken Spieler schon einen neuen Loophole - IGN Deutschland",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSmwwN0lwUEpKd3BjU1hyU21zQ1VVX294d01ydHJyTTZjbUltT0puOXcyVnE4emRHNWRiWHNja0xLRnh3SGpmSGhIVENOTjUxS0FreHVGT3VIenZPRHZLSTZzd0EwWkc0bFVUNzRXWURxc0FRMVMxSHhaRXZhU1czSEh4Qkk0cFBRZ1hfX3MtelpUZFBzWmU5b0loZmNjb21JdUhnRlp3MDBKbldFNG94RDBDd3RpVGh2RWU1NFFtMGo3UURISXQ1Y3NBcmNyUExaNGxrZmZVcGxmcEg3em9z?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T13:20:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSmwwN0lwUEpKd3BjU1hyU21zQ1VVX294d01ydHJyTTZjbUltT0puOXcyVnE4emRHNWRiWHNja0xLRnh3SGpmSGhIVENOTjUxS0FreHVGT3VIenZPRHZLSTZzd0EwWkc0bFVUNzRXWURxc0FRMVMxSHhaRXZhU1czSEh4Qkk0cFBRZ1hfX3MtelpUZFBzWmU5b0loZmNjb21JdUhnRlp3MDBKbldFNG94RDBDd3RpVGh2RWU1NFFtMGo3UURISXQ1Y3NBcmNyUExaNGxrZmZVcGxmcEg3em9z?oc=5\" target=\"_blank\">Weniger als 24 Stunden, nac"
+    },
+    {
+      "id": "86d9045650d1c015",
+      "title": "Rockstar macht Hoffnung auf GTA-6-DLCs und erklärt: »Wir haben so viel Fundament für dieses Spiel gebaut« - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEcyM3ktenhrTWJtN3dFT2VVaXREUWZHejNkdmtnNHA2UFAxeE5qcXRSR3VIaFZBLV9jd19GR3dxQUtRdi05aEFDTWxNWi04TXRXSGtERUtCNUIxZTRZRnU2SEFGWmtaRl82Q0RoMEs2Qk9WWlNkMDlGeGRPdklscXNVQ0lhZ0J3c0F5Wl9VUHg?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T12:42:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNcEcyM3ktenhrTWJtN3dFT2VVaXREUWZHejNkdmtnNHA2UFAxeE5qcXRSR3VIaFZBLV9jd19GR3dxQUtRdi05aEFDTWxNWi04TXRXSGtERUtCNUIxZTRZRnU2SEFGWmtaRl82Q0RoMEs2Qk9WWlNkMDlGeGRPdklscXNVQ0lhZ0J3c0F5Wl9VUHg?oc=5\" target=\"_blank\">Rockstar macht Hoffnung auf GTA-6-DLCs und erklärt: »Wir haben so viel Fundament für dieses Spiel gebaut«</a>&nbsp;&nbsp;<font color"
+    },
+    {
+      "id": "a5f3c32ff85e775d",
+      "title": "GTA 6: Diese harmlose Begegnung am Straßenrand bringt euch 25.000 Dollar und eine spektakuläre Geheim-Mission - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcUVWUkpSMDA5TTJUc1hrRUliT1ptenRYYUxzVVUybV9oUUxwZ3FfZ251My00RmtVcWtXb21qQXgyLW1VZVZ0RWNJcWE4U2NLMTVwd051RmFpbU50MHNwMGhqVkZDT3NSZHBlamZ2b1BrY0lhYzd5UHl4YThFanR2b29pbUJTS0xTZnYxUVhQVF9EcEhnRks5V1B2N09mdy1vWHlZWjFHZXg?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T12:39:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcUVWUkpSMDA5TTJUc1hrRUliT1ptenRYYUxzVVUybV9oUUxwZ3FfZ251My00RmtVcWtXb21qQXgyLW1VZVZ0RWNJcWE4U2NLMTVwd051RmFpbU50MHNwMGhqVkZDT3NSZHBlamZ2b1BrY0lhYzd5UHl4YThFanR2b29pbUJTS0xTZnYxUVhQVF9EcEhnRks5V1B2N09mdy1vWHlZWjFHZXg?oc=5\" target=\"_blank\">GTA 6: Diese harmlose Begegnung am Straßenrand bringt euch 25.000 Dollar und eine spektakuläre Gehei"
+    },
+    {
+      "id": "32f066f5a7d157da",
+      "title": "GTA 6-Faulenzer ist 2 Wochen nach Release immer noch im ersten Kapitel - 30.000 Fans feiern es und sagen: \"Wünschte, ich hätte das auch gemacht\" - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0paejdLTDZEbHFSLVN0YWxiV1hkck1zVkt5NU1OU1dINUwydk5SbjJKZENFYlBFM0M0VVItVGI2WkJabFFwcG9hTkV0Qk1veFBGV2NXQndycks3R3NNcXdRNWoweFpfZDVZWS1JVnMwbVFVbEM0WnFEZ2VMc281Yw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T12:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0paejdLTDZEbHFSLVN0YWxiV1hkck1zVkt5NU1OU1dINUwydk5SbjJKZENFYlBFM0M0VVItVGI2WkJabFFwcG9hTkV0Qk1veFBGV2NXQndycks3R3NNcXdRNWoweFpfZDVZWS1JVnMwbVFVbEM0WnFEZ2VMc281Yw?oc=5\" target=\"_blank\">GTA 6-Faulenzer ist 2 Wochen nach Release immer noch im ersten Kapitel - 30.000 Fans feiern es und sagen: \"Wünschte, ich hätte das auch gemacht\"</a>&nbsp"
+    },
+    {
+      "id": "b746f48ad9dfa66b",
+      "title": "GTA 6 im Konsolenvergleich: Welche Konsole überzeugt am meisten? - PC Games Hardware",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHptajFaWG94OGdMcHFQcUJNUkpXVVRTbUlqZWhlUEx0NXJsRkZtaUdlVmVOb3EtdS15azV1cERTYmY0d0pYUlRWbkdkZVNfUDFfWHZVTjd0UkZicncwTzBQNGdULXRDSkxLcG9nckNpMjhieU1UWmstZFItNlFYNWR2dDFyMVZISjJmai1yMk1DZDB5WDhnV3Fmal9sX0dLMGdPMEllZ1ZXekFOY0w0bGowOUlDNFAxM0dBa3dhWV9OeERBZ3FRb2J1VXJyUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOZHptajFaWG94OGdMcHFQcUJNUkpXVVRTbUlqZWhlUEx0NXJsRkZtaUdlVmVOb3EtdS15azV1cERTYmY0d0pYUlRWbkdkZVNfUDFfWHZVTjd0UkZicncwTzBQNGdULXRDSkxLcG9nckNpMjhieU1UWmstZFItNlFYNWR2dDFyMVZISjJmai1yMk1DZDB5WDhnV3Fmal9sX0dLMGdPMEllZ1ZXekFOY0w0bGowOUlDNFAxM0dBa3dhWV9OeERBZ3FRb2J1VXJyUQ?oc=5\" target=\"_blank\">GTA 6 im Konsolenvergleich: Welche Konsole überze"
+    },
+    {
+      "id": "e87209a624dfbd4c",
+      "title": "GTA 6: Seit ich diesen Trick weiß, erkunde ich viel mehr von der Map - PC Games (DE)",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXBBSmJuaE1KUVlKaTAzVnFPdEhjbDdWN29HZnpRcFllVzF0dFhnWGo2NTBMZm1yem83N0ttS21rdGxxM0lIR1pQcm9GYkxHb043VWxpVEd6NEJRWmV5c016M0J4dUJRUTdMMWJ6d2hLSENhQ1hreF9NNFFhMUVJTURqU1pDTXd2WmJuTw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T12:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPdXBBSmJuaE1KUVlKaTAzVnFPdEhjbDdWN29HZnpRcFllVzF0dFhnWGo2NTBMZm1yem83N0ttS21rdGxxM0lIR1pQcm9GYkxHb043VWxpVEd6NEJRWmV5c016M0J4dUJRUTdMMWJ6d2hLSENhQ1hreF9NNFFhMUVJTURqU1pDTXd2WmJuTw?oc=5\" target=\"_blank\">GTA 6: Seit ich diesen Trick weiß, erkunde ich viel mehr von der Map</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC Games (DE)</font>"
+    },
+    {
+      "id": "26e6c0af4af811d0",
+      "title": "Rockstar vs. KI: Warum GTA 6 ein Statement gegen den Automatisierungs-Hype ist - t3n",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGVJbGlSRWV5aTFtVXRST3Q4MmRqMVNmNTVBRnNUcGZlRHRhRWpWbHhpUzVKRGxYaFkxSGR5WV9zYkFGRHFrWEItT2dVSC1Cdk4yQ1NJM095RVdXQlg3Y3FySk9YbDlYU1ZOeHFVSzRoQ3ot?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T11:55:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE4wOGVJbGlSRWV5aTFtVXRST3Q4MmRqMVNmNTVBRnNUcGZlRHRhRWpWbHhpUzVKRGxYaFkxSGR5WV9zYkFGRHFrWEItT2dVSC1Cdk4yQ1NJM095RVdXQlg3Y3FySk9YbDlYU1ZOeHFVSzRoQ3ot?oc=5\" target=\"_blank\">Rockstar vs. KI: Warum GTA 6 ein Statement gegen den Automatisierungs-Hype ist</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">t3n</font>"
+    },
+    {
+      "id": "407bf20f43906be6",
+      "title": "Volle Features, schwacher Akku: In GTA 6 macht der DualSense-Controller schon nach 4,5 Stunden schlapp - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BSF9YaGJoN1RPMHh5aUh1M0JEN1AwTFU3anhIY0NrRzVFclpYa2hWQktJUUstWEY3UGxvdTE1LTM1RUdxNEFUeDRfWXkzeUljQmNlU2s1dkNiNHo3bk16TE1RSkU?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T11:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BSF9YaGJoN1RPMHh5aUh1M0JEN1AwTFU3anhIY0NrRzVFclpYa2hWQktJUUstWEY3UGxvdTE1LTM1RUdxNEFUeDRfWXkzeUljQmNlU2s1dkNiNHo3bk16TE1RSkU?oc=5\" target=\"_blank\">Volle Features, schwacher Akku: In GTA 6 macht der DualSense-Controller schon nach 4,5 Stunden schlapp</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
+    },
+    {
+      "id": "de0a7dfa45c32460",
+      "title": "GTA 6: Begegnungen mit Hunden, Katzen und Co. – Spielen und Mitgefühl für Tiere fördern - PETA Deutschland e.V.",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJcmI5WS04RTlxXzRGY21ORTJ4c1A1YjFWMHdGOFNQUVV5NkNUNzN0dHFBZXlzTjZlOWhhY181NlBmQWowMHdpYmNrQm9jb1k?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T10:52:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJcmI5WS04RTlxXzRGY21ORTJ4c1A1YjFWMHdGOFNQUVV5NkNUNzN0dHFBZXlzTjZlOWhhY181NlBmQWowMHdpYmNrQm9jb1k?oc=5\" target=\"_blank\">GTA 6: Begegnungen mit Hunden, Katzen und Co. – Spielen und Mitgefühl für Tiere fördern</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PETA Deutschland e.V.</font>"
+    },
+    {
+      "id": "bdaa684cd3e9f08e",
+      "title": "Rockstar behebt mit dem neuesten Patch den 60 fps-Glitch bei GTA 6 auf der Xbox - IGN Deutschland",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVQ4aEFwNTF6Z3lHZURqM3RPSURkVW56X0g5YWtYcFBIZWNiMTVDRmdwXzBmYjhOelVTb0lIOVljaHBRdTFEbUhEVkluRlRxOXlreXJ5a0VoSXo2ajdUVF80cFFjWTRLT0JuZ2VjSEdManVDZUc1NGxoRDEzbVNGRDZBeVUyWTN2cGV0RkJWc2pDanpmNnFmdnNRX2RrQUZXektrR0U4cGlMY2RkRnF3Ung5aFFSUzg4YWFSMFlMaGFSMUE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T10:43:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMVQ4aEFwNTF6Z3lHZURqM3RPSURkVW56X0g5YWtYcFBIZWNiMTVDRmdwXzBmYjhOelVTb0lIOVljaHBRdTFEbUhEVkluRlRxOXlreXJ5a0VoSXo2ajdUVF80cFFjWTRLT0JuZ2VjSEdManVDZUc1NGxoRDEzbVNGRDZBeVUyWTN2cGV0RkJWc2pDanpmNnFmdnNRX2RrQUZXektrR0U4cGlMY2RkRnF3Ung5aFFSUzg4YWFSMFlMaGFSMUE?oc=5\" target=\"_blank\">Rockstar behebt mit dem neuesten Patch den 60 fps-Glitch bei GTA"
+    },
+    {
+      "id": "703a406a0e0d91c1",
+      "title": "GTA 6 im Kreißsaal: Sie liegt in den Wehen, der Papa zockt - BILD",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWdTUG9DcWU3RDhERzJkWl9rU3AyZEl3Yi1JYWNuNWxRa2lNOUZ4NEMwTzhKcjNabmMtWjNEbzVmM1ljNXdZQndYRmxMdnI5NWZXcTMwZG41YURoMUE4eFFoSmJxODhja2hmSlV0NjJVc2N2WGxhOTduUHJjWXo2WGlFZTV4aHI2T2lZYll2OFlRNFkzdXVUa0dQZnFxQVlaX242RlkzS2FYTGU5NWoxMVBpTmtmYUdYazRKbU9MTQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T10:37:25+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNOWdTUG9DcWU3RDhERzJkWl9rU3AyZEl3Yi1JYWNuNWxRa2lNOUZ4NEMwTzhKcjNabmMtWjNEbzVmM1ljNXdZQndYRmxMdnI5NWZXcTMwZG41YURoMUE4eFFoSmJxODhja2hmSlV0NjJVc2N2WGxhOTduUHJjWXo2WGlFZTV4aHI2T2lZYll2OFlRNFkzdXVUa0dQZnFxQVlaX242RlkzS2FYTGU5NWoxMVBpTmtmYUdYazRKbU9MTQ?oc=5\" target=\"_blank\">GTA 6 im Kreißsaal: Sie liegt in den Wehen, der Papa zockt</a>&nbsp;&"
+    },
+    {
+      "id": "4229ad19336a89fe",
+      "title": "GTA 6: Erwarten uns endlich wieder Story-DLCs? Vieles spricht dafür - PC Games (DE)",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHpRX0FCbG9nMXRXaEZUaGZOSEE4MTJXZG04amF4SGJlWVJFWERwem1jRk9PRWVYbEpzLTlsa0NGODExejJDazBYTE5MbF9vOGdxd1FGYTNwYkFTajZCWWJ5M2NDTnI5NzJOMzR6QTlrLWZzM0tjZGJ2bzNkSThwOGxvanYwRDFBQUtaMjJydFg1Um1MUDFiTTkzN25fMjNCbkE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T10:15:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNZHpRX0FCbG9nMXRXaEZUaGZOSEE4MTJXZG04amF4SGJlWVJFWERwem1jRk9PRWVYbEpzLTlsa0NGODExejJDazBYTE5MbF9vOGdxd1FGYTNwYkFTajZCWWJ5M2NDTnI5NzJOMzR6QTlrLWZzM0tjZGJ2bzNkSThwOGxvanYwRDFBQUtaMjJydFg1Um1MUDFiTTkzN25fMjNCbkE?oc=5\" target=\"_blank\">GTA 6: Erwarten uns endlich wieder Story-DLCs? Vieles spricht dafür</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC "
+    },
+    {
+      "id": "10792bf34c4e8bdf",
+      "title": "Ich habe GTA 6 bald durch, aber seit Release habe ich meinen Fernseher nicht ein einziges Mal angemacht - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0c4d01zeWZGYzQ0d3plUlNiMzlDdjdTbU90V0FtdFh6QUlkWkhubTJUeVgwZjZxQjdYVXFRTVBoU0tTM2FFM3dCTGZxVmY1UlQ1amVHQUIzdnc0Q1dmc0hsLXgyZmdpeU94VFZicTU3WGlVV24tRWJaMTJLU0x5Zmcxemd3ZU5KVXdDakFiajdwUXJfSXdJUno1cktWNk9KZE5RUjdnVW55SnVlSVdiaA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:59:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOV0c4d01zeWZGYzQ0d3plUlNiMzlDdjdTbU90V0FtdFh6QUlkWkhubTJUeVgwZjZxQjdYVXFRTVBoU0tTM2FFM3dCTGZxVmY1UlQ1amVHQUIzdnc0Q1dmc0hsLXgyZmdpeU94VFZicTU3WGlVV24tRWJaMTJLU0x5Zmcxemd3ZU5KVXdDakFiajdwUXJfSXdJUno1cktWNk9KZE5RUjdnVW55SnVlSVdiaA?oc=5\" target=\"_blank\">Ich habe GTA 6 bald durch, aber seit Release habe ich meinen Fernseher nicht ein einziges"
+    },
+    {
+      "id": "6ae62fcfbcba7190",
+      "title": "GTA 6: Markierte Scheine - Hier könnt ihr sie verkaufen (in allen Kapiteln) - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnZTVFJCSW1fZjZuWjdsM0JPeHozcUtuQmhOall3bmZyXzFaRWxuSExjOUk5SC13VW50TmdkbDg5N2tNaVJmc3JOOERMNTlpWVQxd0JGWll4MUZRMjJUUVVBRnBoWVhrQWJiakE1b3luTGI2SjhnRW00cGphWUphMU1wMVJVVFZ1eFdaRTZpSW9scEFLY3l2cENMT0djR21MUlIteWRaZ0liQ1UzRnBPcnNIeXRvOVE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:56:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxONnZTVFJCSW1fZjZuWjdsM0JPeHozcUtuQmhOall3bmZyXzFaRWxuSExjOUk5SC13VW50TmdkbDg5N2tNaVJmc3JOOERMNTlpWVQxd0JGWll4MUZRMjJUUVVBRnBoWVhrQWJiakE1b3luTGI2SjhnRW00cGphWUphMU1wMVJVVFZ1eFdaRTZpSW9scEFLY3l2cENMT0djR21MUlIteWRaZ0liQ1UzRnBPcnNIeXRvOVE?oc=5\" target=\"_blank\">GTA 6: Markierte Scheine - Hier könnt ihr sie verkaufen (in allen Kapiteln)</a>&"
+    },
+    {
+      "id": "ddaa85fa046e0923",
+      "title": "Rockstar deutet Singleplayer-DLCs für GTA 6 an und sagt: \"Manche Bereiche der Map könnten in Zukunft wichtiger werden\" - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0xYcnZvZ1E3Wkd4d1BadTVYTk5KMVNrN1pYTkxWbHJjaDRDcnlJTGdoUTlIREpycHpnRmk3cmRyR3FJM01OODlXc1pjdDRDTW9Pd3dzS0dkdlZRV09tNm1QQ19QTUdfVm1zV1VISGVDcUM5U2FLYlJ2ZlFmMjdVUkE0UkQtb2c?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:45:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0xYcnZvZ1E3Wkd4d1BadTVYTk5KMVNrN1pYTkxWbHJjaDRDcnlJTGdoUTlIREpycHpnRmk3cmRyR3FJM01OODlXc1pjdDRDTW9Pd3dzS0dkdlZRV09tNm1QQ19QTUdfVm1zV1VISGVDcUM5U2FLYlJ2ZlFmMjdVUkE0UkQtb2c?oc=5\" target=\"_blank\">Rockstar deutet Singleplayer-DLCs für GTA 6 an und sagt: \"Manche Bereiche der Map könnten in Zukunft wichtiger werden\"</a>&nbsp;&nbsp;<font colo"
+    },
+    {
+      "id": "0271d0f130156b3f",
+      "title": "GTA 6: Gerüchte um Singleplayer-DLC - jetzt äußert sich Rockstar zu neuen Inhalten - Netzwelt",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2xTNklKZmZzclNNY3VaUnRLbHEtN091U0FlVjBjSGJCbE5janp0c25oZVhQcDdCdzV0d2RaRFEtYkhpa0o2QVdHcDZkSWtjRHlMd3RoS2lsQ3JmR0dOQUxhVlJZaFFlZjRqZUVpck1hcTRWeUY5UE53ajg4ZGpkZGN0OGM4dWpTM0FCc2tGMHZWaVdtYjc4czB4bGZiWUMyckxsQ2ZJZHV0Zw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:37:58+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2xTNklKZmZzclNNY3VaUnRLbHEtN091U0FlVjBjSGJCbE5janp0c25oZVhQcDdCdzV0d2RaRFEtYkhpa0o2QVdHcDZkSWtjRHlMd3RoS2lsQ3JmR0dOQUxhVlJZaFFlZjRqZUVpck1hcTRWeUY5UE53ajg4ZGpkZGN0OGM4dWpTM0FCc2tGMHZWaVdtYjc4czB4bGZiWUMyckxsQ2ZJZHV0Zw?oc=5\" target=\"_blank\">GTA 6: Gerüchte um Singleplayer-DLC - jetzt äußert sich Rockstar zu neuen Inhalten</a>&nbsp;&nbsp"
+    },
+    {
+      "id": "0a7259b06fa841c4",
+      "title": "Alles, was ihr in GTA 6 vor dem Ende von Kapitel 1 erledigen solltet – vom Revolver bis zur Meditation - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5reWcxRkNYS0MyMzlTT0tMdFgzR0VhMFNkY3lwYlJWazU2cUtCbzNpUFNKdFdlNXJURkZWa2pZVW92WEYtQkZuS0JZay00dzFmRVROYU9MY3FBRWZJYjNoaGZYV3E5amNDUl9iQWRB?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:20:40+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5reWcxRkNYS0MyMzlTT0tMdFgzR0VhMFNkY3lwYlJWazU2cUtCbzNpUFNKdFdlNXJURkZWa2pZVW92WEYtQkZuS0JZay00dzFmRVROYU9MY3FBRWZJYjNoaGZYV3E5amNDUl9iQWRB?oc=5\" target=\"_blank\">Alles, was ihr in GTA 6 vor dem Ende von Kapitel 1 erledigen solltet – vom Revolver bis zur Meditation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
+    },
+    {
+      "id": "93c8a360f9d28f64",
+      "title": "GTA 6 - Rockstar plant Ausbau nach Release per Sideways Expansion - PlayCentral",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NRGtjT1drS0hvQjJteVI5MnU4SFJzckUyNDk3dHFKdUFxT044dzVHemJEYl9HNWRsaXhGNWtKSHFmb2pnWGJEWXU5eG94UHREZEtYVVp2N2RGenRsMFVjSnp5MHR0Ry01ZXkwUklSdXpoSUU?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:04:05+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5NRGtjT1drS0hvQjJteVI5MnU4SFJzckUyNDk3dHFKdUFxT044dzVHemJEYl9HNWRsaXhGNWtKSHFmb2pnWGJEWXU5eG94UHREZEtYVVp2N2RGenRsMFVjSnp5MHR0Ry01ZXkwUklSdXpoSUU?oc=5\" target=\"_blank\">GTA 6 - Rockstar plant Ausbau nach Release per Sideways Expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PlayCentral</font>"
+    },
+    {
+      "id": "c398b142ace57733",
+      "title": "GTA 6: 3,2-GB-Patch behebt zahlreiche Missions- und Spielfehler - ComputerBase",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFpoT1A1VDR6OHROWlk5aUxTcGZxRXJKUm1HWXJIZU96a3ZGQVloTTUzbGRPdm05bGZPSC1reXVqYWVQbl9aQXJIT05Td25xeTBscjdjOExnVExySTltS1JPY0I5Z1lXRjBEYzBKN1pnVlhib21XOUplN2M1SmZHSDBSS0xaQ2R0cmtQTTdhcE1VMkU4V2xIVkR2eDYyTmptekJacXVvei1KZ2xtWUE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T09:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQWFpoT1A1VDR6OHROWlk5aUxTcGZxRXJKUm1HWXJIZU96a3ZGQVloTTUzbGRPdm05bGZPSC1reXVqYWVQbl9aQXJIT05Td25xeTBscjdjOExnVExySTltS1JPY0I5Z1lXRjBEYzBKN1pnVlhib21XOUplN2M1SmZHSDBSS0xaQ2R0cmtQTTdhcE1VMkU4V2xIVkR2eDYyTmptekJacXVvei1KZ2xtWUE?oc=5\" target=\"_blank\">GTA 6: 3,2-GB-Patch behebt zahlreiche Missions- und Spielfehler</a>&nbsp;&nbsp;<font color=\""
+    },
+    {
+      "id": "d964bebcecb4886c",
+      "title": "GTA 6: Fans wollen am liebsten einen Glitch zurück, den Rockstar mit dem letzten Patch behoben hat - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTFNOdzFaU3VzM1BmNTIyZ0I4UVZmYjFHckRKbkFTazZGbmsxMUJIUDRIeExzNHVET2drQUdnLWVENmE1aFBQX1FnQ18xejFEOGVRMnZxaldTNUNJTjRtMmhCRk1mOGJlR05uNF9sdkZHeUplTjdKV18wckQxc2RuXzVFZE95SE1zWjlyOWNQOGZBU2VJakhXVWFkUy0zU0Q1VzF1bmlDVUtPZFVrTmJ1UWRWcmJGcElvd3YxQnBPQ1hTWEEtdmExb29LV2ZydzB3N1U3R0tFMGxPQQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T08:59:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTFNOdzFaU3VzM1BmNTIyZ0I4UVZmYjFHckRKbkFTazZGbmsxMUJIUDRIeExzNHVET2drQUdnLWVENmE1aFBQX1FnQ18xejFEOGVRMnZxaldTNUNJTjRtMmhCRk1mOGJlR05uNF9sdkZHeUplTjdKV18wckQxc2RuXzVFZE95SE1zWjlyOWNQOGZBU2VJakhXVWFkUy0zU0Q1VzF1bmlDVUtPZFVrTmJ1UWRWcmJGcElvd3YxQnBPQ1hTWEEtdmExb29LV2ZydzB3N1U3R0tFMGxPQQ?oc=5\" target=\"_blank\">GTA 6: Fans wollen am liebsten ei"
+    },
+    {
+      "id": "1d127de07ab35289",
+      "title": "GTA 6 komplett durchgespielt: So lange brauchte ein Xbox-Spieler - CHIP",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTNPWi05Rk9DM2dpWkVIckZ1eWZMYTQzSURmYm9pS3FEWHU4WWpFV3AtWGdVUW9ta2R4bi1uMnEzZVVJaWVNazk4MXJLc2dnX1NEYzRXc3NJNk4xTnlrZkdRZkh6cFBBTDc2MmFlZEFLZl9COFZXM1lMWnRoY3lhZEtlTHRDZ09mN1hMOFpPbnB6RmpMWmpxd2l5bzA1UkgwdmU4elREdmx0ZVYwT1NJY2Ntd0lFa1pJSGtyRTZZTUdIcDUzeDZSWkljMmdJcG42LTNQVHpR?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T08:23:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTNPWi05Rk9DM2dpWkVIckZ1eWZMYTQzSURmYm9pS3FEWHU4WWpFV3AtWGdVUW9ta2R4bi1uMnEzZVVJaWVNazk4MXJLc2dnX1NEYzRXc3NJNk4xTnlrZkdRZkh6cFBBTDc2MmFlZEFLZl9COFZXM1lMWnRoY3lhZEtlTHRDZ09mN1hMOFpPbnB6RmpMWmpxd2l5bzA1UkgwdmU4elREdmx0ZVYwT1NJY2Ntd0lFa1pJSGtyRTZZTUdIcDUzeDZSWkljMmdJcG42LTNQVHpR?oc=5\" target=\"_blank\">GTA 6 komplett durchgespielt: So lange "
+    },
+    {
+      "id": "b9915c573a2766a8",
+      "title": "GTA 6: Rockstar hat ein kleines Vermögen in einer abgelegenen Hütte versteckt – so kommt ihr ran - PC Games (DE)",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3VLY18zVGhOWDc3ZXFJT3NEVHFLMURRdkdkZGlKYk1ERUdJVHdVU190dHQ2TFZjZjVhbnlPRndMbGdpcVNtZTRPWVFpOHlhcE9fOWJBd1ZQU3M0RENrR2VyendUbk5pYWJPZVU0WnQ4SHhzQVdTcmwzLXozSUlwdFo0QVFxMjd3RXBBeXJzcWRKV2xHRnEwM3hfT0o4VnMzRnN4Y1F6Y2FJcHh1QXc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNV3VLY18zVGhOWDc3ZXFJT3NEVHFLMURRdkdkZGlKYk1ERUdJVHdVU190dHQ2TFZjZjVhbnlPRndMbGdpcVNtZTRPWVFpOHlhcE9fOWJBd1ZQU3M0RENrR2VyendUbk5pYWJPZVU0WnQ4SHhzQVdTcmwzLXozSUlwdFo0QVFxMjd3RXBBeXJzcWRKV2xHRnEwM3hfT0o4VnMzRnN4Y1F6Y2FJcHh1QXc?oc=5\" target=\"_blank\">GTA 6: Rockstar hat ein kleines Vermögen in einer abgelegenen Hütte versteckt – so kommt ihr"
+    },
+    {
+      "id": "82d3d26d86bfdc87",
+      "title": "GTA 6 bringt die PS5 an ihre Grenzen - techbook",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9jTmFodHFmemIyNDhnOTlOZGJPdGRJZ2ttbDc1aERiZF9FRkVBUUhBVTdnNGw3ZmhtWlJ2ZFBEVUZGS1BLM0RxcU1YWnF1VUkwSTg5ZUkxOUZlZWQzQVlfWVp5MGxhWjNxLVpHNmtKcE1qLXAwbFZv?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T07:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9jTmFodHFmemIyNDhnOTlOZGJPdGRJZ2ttbDc1aERiZF9FRkVBUUhBVTdnNGw3ZmhtWlJ2ZFBEVUZGS1BLM0RxcU1YWnF1VUkwSTg5ZUkxOUZlZWQzQVlfWVp5MGxhWjNxLVpHNmtKcE1qLXAwbFZv?oc=5\" target=\"_blank\">GTA 6 bringt die PS5 an ihre Grenzen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">techbook</font>"
+    },
+    {
+      "id": "0630237c686d1a1e",
+      "title": "GTA 6: Schon das zweite Update nach dem Release – Rockstar behebt über 100 Fehler - PC Games (DE)",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXBiTk9lMGZzVmdMa3E5Tk0xWVhKVWhaQ1hVX1J3TERkNHBtdnVTSkZEM2Ewc0xLa0NHTEhJVDFkdUxRMGJSRzJsQVFMZS0yek96QUlZdWN6RUdYeFZ2QUkxTndGTmhPdzduei1zb1YxelhtUExRRkpQTHppU1JIaWdUTUZSY1ZQTHZFdkhfMF8xSEFvQmc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T07:15:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXBiTk9lMGZzVmdMa3E5Tk0xWVhKVWhaQ1hVX1J3TERkNHBtdnVTSkZEM2Ewc0xLa0NHTEhJVDFkdUxRMGJSRzJsQVFMZS0yek96QUlZdWN6RUdYeFZ2QUkxTndGTmhPdzduei1zb1YxelhtUExRRkpQTHppU1JIaWdUTUZSY1ZQTHZFdkhfMF8xSEFvQmc?oc=5\" target=\"_blank\">GTA 6: Schon das zweite Update nach dem Release – Rockstar behebt über 100 Fehler</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC Ga"
+    },
+    {
+      "id": "f00930ff6e8ae791",
+      "title": "Was kommt nach GTA 6? An diesem Spiel könnte Rockstar Games bereits arbeiten - 4P.de",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORW1sc3AxMURtX3FuekF3dGlpa2kxcS0tUy04VGs4YWJYQ3dSZEplTWswenltUUhKcXlOUnNmX2lIVU9sdUVLWXFOTUZFNnltcTY3N1YybWdXNXJXOEFBbFN6MFJlYzlaUUR4aXdQMGJueWkyRGhLY3ZXckFwX2o3eWlvclZhY25HTEk3b1NQZlJUM1lWSWdPNk82MEZDQ2RjUWVjZzhaS0g?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T07:13:28+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxORW1sc3AxMURtX3FuekF3dGlpa2kxcS0tUy04VGs4YWJYQ3dSZEplTWswenltUUhKcXlOUnNmX2lIVU9sdUVLWXFOTUZFNnltcTY3N1YybWdXNXJXOEFBbFN6MFJlYzlaUUR4aXdQMGJueWkyRGhLY3ZXckFwX2o3eWlvclZhY25HTEk3b1NQZlJUM1lWSWdPNk82MEZDQ2RjUWVjZzhaS0g?oc=5\" target=\"_blank\">Was kommt nach GTA 6? An diesem Spiel könnte Rockstar Games bereits arbeiten</a>&nbsp;&nbsp;<font co"
+    },
+    {
+      "id": "b22b8464d527ba7f",
+      "title": "Update: Rockstar behebt Grafik- und Gameplayfehler in GTA 6 - Golem.de",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmVhbEh0QkdlTXdSaGtSTVhOYlU3WUJoQkZ0dThmTFZId1RlOFJOX2lyaFYyU2d5NEo3Wm5VX1RUVHd1X1huZWl1ZFJyWkZpdW1EbWJLX28wT3dxb2dQem1aMktrYmJFZFM0Nzlnall4M2E0SUZlcnZoRlQxUHVnMDRUV2dyMDZjbUxHNnVVMG1oMlNHMFNNaUQ0d281SlZDWEE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T06:11:02+00:00",
+      "summary": "<ol><li><a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPWmVhbEh0QkdlTXdSaGtSTVhOYlU3WUJoQkZ0dThmTFZId1RlOFJOX2lyaFYyU2d5NEo3Wm5VX1RUVHd1X1huZWl1ZFJyWkZpdW1EbWJLX28wT3dxb2dQem1aMktrYmJFZFM0Nzlnall4M2E0SUZlcnZoRlQxUHVnMDRUV2dyMDZjbUxHNnVVMG1oMlNHMFNNaUQ0d281SlZDWEE?oc=5\" target=\"_blank\">Update: Rockstar behebt Grafik- und Gameplayfehler in GTA 6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gol"
+    },
+    {
+      "id": "fe96f22bf10755d3",
+      "title": "Vice City mit 40+: Warum GTA 6 älteren Fans Skrupel bereitet - PC Games Hardware",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQW5DRVgtcDNVcllYZmdzMXRNTkpyOEM1QWZWVVd2eXBTVWp6dHdmZU1vWW5RYlpjbTNDSm9RR3J1Rl93RFd5TU1NVzE5TjBzN2M2NGlfaTBIblI2MTJXWVh3b2wxUzFpZmJEcWtIVGxJSEwxRUV6QTZoOHlLRV82dDRRbGRSRXltY2NXTUw4QVJ0VjQ5WnlYc0FTaDAyVWRRV0J0MzJxWQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-01T05:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOQW5DRVgtcDNVcllYZmdzMXRNTkpyOEM1QWZWVVd2eXBTVWp6dHdmZU1vWW5RYlpjbTNDSm9RR3J1Rl93RFd5TU1NVzE5TjBzN2M2NGlfaTBIblI2MTJXWVh3b2wxUzFpZmJEcWtIVGxJSEwxRUV6QTZoOHlLRV82dDRRbGRSRXltY2NXTUw4QVJ0VjQ5WnlYc0FTaDAyVWRRV0J0MzJxWQ?oc=5\" target=\"_blank\">Vice City mit 40+: Warum GTA 6 älteren Fans Skrupel bereitet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC "
+    },
     {
       "id": "4b47c1a15b963492",
       "title": "«GTA VI»: Österreicher bricht sich beim Gamen die Wirbelsäule - Blick",
@@ -585,622 +1201,6 @@
       "source": "Google News",
       "published": "2026-11-30T12:21:00+00:00",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3F4cWJkMXIySTlpVGtxS0RpQVlzVS1SUDlheG5KaVVkRXd3RUZ6XzlpbTY2YzA5NkNYbkR4elNZSzBicGZkeDFwY2xQeXFidkE1UHJjclR2SzIwYmh4RmJnWFdKWVZseENDbzkzbmpKaGVKeGEtNHZqWU5wTDhLcDhmbHowaVJKREFTWDdGM0dqanRFakJGdjFDTDRZekkwUHc?oc=5\" target=\"_blank\">Das hat vor GTA 6 noch kein Spiel geschafft: Rockstars Blockbuster schreibt jetzt sogar in den Musik-Charts "
-    },
-    {
-      "id": "31bb2e49b743c9fa",
-      "title": "Cyber Monday Has the Lowest Prices on Every Current Model Apple Watch",
-      "link": "https://www.ign.com/articles/best-apple-watch-deals-cyber-monday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-30T12:20:00+00:00",
-      "summary": "Starting at just $179 for a brand new watch."
-    },
-    {
-      "id": "ad7d854eb354f0b1",
-      "title": "Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community Debate",
-      "link": "https://www.ign.com/articles/rockstar-gta-6-first-person-glitch-patch-update",
-      "source": "IGN",
-      "published": "2026-11-30T12:18:11+00:00",
-      "summary": "The latest GTA 6 patch made a big change to the game: it killed the first-person glitch people had been using ever since the game came out."
-    },
-    {
-      "id": "3a7793ad74e995ae",
-      "title": "GTA 6 - 100 Prozent-Checkliste: Alle Aufgaben, die ihr für die 100% machen müsst - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6cnZqM3pxbGthZDJBemZMSWFDWHVtUjdVRmwwZUZHeHViclN3dVE2Y1k0M3lvMHpISEhVbnBQQ2RwWnowZkZ1OFZPaEc4ZlNQb2dtSkZ1TGR4dHkxU0FVTlktMk5acnBjQy1CbWhraTN3RzhqQUkycGpPbXI?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T12:16:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFB6cnZqM3pxbGthZDJBemZMSWFDWHVtUjdVRmwwZUZHeHViclN3dVE2Y1k0M3lvMHpISEhVbnBQQ2RwWnowZkZ1OFZPaEc4ZlNQb2dtSkZ1TGR4dHkxU0FVTlktMk5acnBjQy1CbWhraTN3RzhqQUkycGpPbXI?oc=5\" target=\"_blank\">GTA 6 - 100 Prozent-Checkliste: Alle Aufgaben, die ihr für die 100% machen müsst</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
-    },
-    {
-      "id": "f0ee11e3dc7775d4",
-      "title": "Take-Two Interactive: Piper Sandler hebt Kursziel nach „GTA 6“-Launch auf 305 Dollar - Investing.com Deutsch",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUhVS0FFQi1Edjl1ZTA4ZkFQWVo0ckJnMTRCVk1IazZKMy1TREJGaVl2UkNjZkNxVTlkYU5FSjRCTU8xbUxxMXRXODdVZF8yM1hkZW9HYmFVN0FmMTJVTEpBRXBhQWpHQjZfZmQwRHJVLXhtemZPVUpVeE5HQ0NEblRXSXdGWUdXdkdOTFl6YUZ5YWw1b2swNi1FRE5aRDZtZHF6UVJLRUtzQ0xvc2Mydm9ZMXhBSzRMT1FyMnViSEstYWVyS1d2RHpha0o3cDdxQ0pIeg?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T12:10:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQUhVS0FFQi1Edjl1ZTA4ZkFQWVo0ckJnMTRCVk1IazZKMy1TREJGaVl2UkNjZkNxVTlkYU5FSjRCTU8xbUxxMXRXODdVZF8yM1hkZW9HYmFVN0FmMTJVTEpBRXBhQWpHQjZfZmQwRHJVLXhtemZPVUpVeE5HQ0NEblRXSXdGWUdXdkdOTFl6YUZ5YWw1b2swNi1FRE5aRDZtZHF6UVJLRUtzQ0xvc2Mydm9ZMXhBSzRMT1FyMnViSEstYWVyS1d2RHpha0o3cDdxQ0pIeg?oc=5\" target=\"_blank\">Take-Two Interactive: Piper Sandler hebt "
-    },
-    {
-      "id": "61248cdc99d91194",
-      "title": "Internet rastet aus: Gamer sorgt mit Geheimmission in GTA 6 für Aufsehen - Express",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVp2UWpRc3FBRVFrWVdCRE1FbGFHRm5xVGdiRTV6LVJVWTNtMmNMZHNQOE1GVXJSZ0EwYUVNQkJoX1FWOEtLWk1NcHo2ZEFTQmFaeXFqWkFLeGozVUVIT1NJR1NNbWFYbjVncG5zcHpnRG9tNk4xRnMtY3N0S293RE5XQVhGazJZNV9YWENzWlFZWmJOUnRTdWVnbG5IaXM?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T12:08:19+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPQVp2UWpRc3FBRVFrWVdCRE1FbGFHRm5xVGdiRTV6LVJVWTNtMmNMZHNQOE1GVXJSZ0EwYUVNQkJoX1FWOEtLWk1NcHo2ZEFTQmFaeXFqWkFLeGozVUVIT1NJR1NNbWFYbjVncG5zcHpnRG9tNk4xRnMtY3N0S293RE5XQVhGazJZNV9YWENzWlFZWmJOUnRTdWVnbG5IaXM?oc=5\" target=\"_blank\">Internet rastet aus: Gamer sorgt mit Geheimmission in GTA 6 für Aufsehen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Ex"
-    },
-    {
-      "id": "25d796379b462987",
-      "title": "GTA-6-Controller fast überall ausverkauft: Hier gibt es sie noch - CHIP",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHFZdUZWWDRFRkR3bmtKa0dMQ1ItX3B1aHJuRm5JeFBReGpTME5qUlB4TEt6QnBEVTRUNUtqSXNwMFpwZTRhaTdFRzlnMTBFQnloR09Qb3R5ZkpsR0hVOWdqVGZVem1iWWVRM1ZleldfYVNVeGRtRjBNZERnX1lndENjUVlNOXBfWHBmemFkS01VTTE2VDRvMFR4eTVuM2Vqd0taRV8zbjN0X3R4TVZBMVMyc053Zzd2U1ZLb1oyczdma2VSRVlRS0RwTnhuMEdJM2kzeHZyYjR4RS02cVE?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T12:05:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSHFZdUZWWDRFRkR3bmtKa0dMQ1ItX3B1aHJuRm5JeFBReGpTME5qUlB4TEt6QnBEVTRUNUtqSXNwMFpwZTRhaTdFRzlnMTBFQnloR09Qb3R5ZkpsR0hVOWdqVGZVem1iWWVRM1ZleldfYVNVeGRtRjBNZERnX1lndENjUVlNOXBfWHBmemFkS01VTTE2VDRvMFR4eTVuM2Vqd0taRV8zbjN0X3R4TVZBMVMyc053Zzd2U1ZLb1oyczdma2VSRVlRS0RwTnhuMEdJM2kzeHZyYjR4RS02cVE?oc=5\" target=\"_blank\">GTA-6-Controller fast überal"
-    },
-    {
-      "id": "c35642e2a7296eb2",
-      "title": "100% durchgespielt: Erster Spieler schafft mythischen Erfolg in GTA 6 - WinFuture",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jWmpFNUZQTDZtUVVsVGJNOXFEQVVTM1l3U0NNNVZDb3loZmIxQ3hVY1JLV2k3OHJlYmQ5SHF5RXBoOU1xZTNnQ2NWY0FMZw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T12:05:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jWmpFNUZQTDZtUVVsVGJNOXFEQVVTM1l3U0NNNVZDb3loZmIxQ3hVY1JLV2k3OHJlYmQ5SHF5RXBoOU1xZTNnQ2NWY0FMZw?oc=5\" target=\"_blank\">100% durchgespielt: Erster Spieler schafft mythischen Erfolg in GTA 6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WinFuture</font>"
-    },
-    {
-      "id": "a6c4deeeda13c569",
-      "title": "GTA 6: Rockstar überarbeitet Fahrzeugsteuerung und macht Fliegen anspruchsvoller - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSnpEM3RmNHBpM0pqNm9fNFpQOUxUNmx4SmZmZzJ6QTFZSTJ0ckNPYzVKYTR3WEpORTV0blYtYlFBMXNYM3dQRk9PY252OUtpekp5UnNqU1NzVmFyX0JzU1IzaGw2U0N2Slo2aThZLWdlT09yandIU0dkek9EQQ?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T12:01:50+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBFSnpEM3RmNHBpM0pqNm9fNFpQOUxUNmx4SmZmZzJ6QTFZSTJ0ckNPYzVKYTR3WEpORTV0blYtYlFBMXNYM3dQRk9PY252OUtpekp5UnNqU1NzVmFyX0JzU1IzaGw2U0N2Slo2aThZLWdlT09yandIU0dkek9EQQ?oc=5\" target=\"_blank\">GTA 6: Rockstar überarbeitet Fahrzeugsteuerung und macht Fliegen anspruchsvoller</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "1eecb87a23a51e71",
-      "title": "Psychologie der Spiele: Wie wir aus und mit Videospielen wie GTA 6 lernen - RP Online",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWZLbC1xeWZyZHB2WUU3cGNsbUwtRHNvMmFvTzB1ZWJwcFV1TnRLb1hYZTh0WExiVmZRWnAyQjgwRTd3bWdzUUYyZE5DS3VWQUdhMTZzMURIZ1E3M1RtV25YMTA2aEpadTZSdjR5RnJjTzZPVW1GdVNKUVk1TmZ5MERTQmJSY1c3X2lRSk9TRGVBdklnWTVMTGhpS0ZYVjBUeXBlaXpGTXMxR19ndmVr?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:58:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWZLbC1xeWZyZHB2WUU3cGNsbUwtRHNvMmFvTzB1ZWJwcFV1TnRLb1hYZTh0WExiVmZRWnAyQjgwRTd3bWdzUUYyZE5DS3VWQUdhMTZzMURIZ1E3M1RtV25YMTA2aEpadTZSdjR5RnJjTzZPVW1GdVNKUVk1TmZ5MERTQmJSY1c3X2lRSk9TRGVBdklnWTVMTGhpS0ZYVjBUeXBlaXpGTXMxR19ndmVr?oc=5\" target=\"_blank\">Psychologie der Spiele: Wie wir aus und mit Videospielen wie GTA 6 lernen</a>&nbsp;&nbsp;<f"
-    },
-    {
-      "id": "359dfbb06f40987f",
-      "title": "Rockstar verschenkt 100 einzigartige GTA-6-Konsolen: Diese PS5 Pro kann niemand kaufen - Netzwelt",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1NHTnRvWk01bmVCemlnUTRvVm1iTVpucWJneE42UVZHREFFQ0t2c2ZROEVDODc3U01RTnIzMmZ6aUpuWk50SlBibmdjOFVjeGhscWFwUWVkWlljazYyQThtaFQydW1oczVUaV9EanhXSEhJRHhmQVMtWVltVG5hTTkxZy1GMVBvTVVUcjRpRjNPZnZHRGRCN0NEcXpIR3gwa1dwX3o2bW5mX2EwekYtcW9oeDhNZw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:45:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQa1NHTnRvWk01bmVCemlnUTRvVm1iTVpucWJneE42UVZHREFFQ0t2c2ZROEVDODc3U01RTnIzMmZ6aUpuWk50SlBibmdjOFVjeGhscWFwUWVkWlljazYyQThtaFQydW1oczVUaV9EanhXSEhJRHhmQVMtWVltVG5hTTkxZy1GMVBvTVVUcjRpRjNPZnZHRGRCN0NEcXpIR3gwa1dwX3o2bW5mX2EwekYtcW9oeDhNZw?oc=5\" target=\"_blank\">Rockstar verschenkt 100 einzigartige GTA-6-Konsolen: Diese PS5 Pro kann niemand k"
-    },
-    {
-      "id": "697cf3973a11a4d8",
-      "title": "GTA 6: So startet ihr „Nur auf Einladung“ bei den Capri-Cops und holt die einzigartige Schrotflinte - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SemRrMnJsUF9mWks0bmxUSWNFVE9zWW1BajRSdHliWm5VTXIzazdySVdXN2xqelVhNFJTTGRXS01DYXdpX1JWTmZiQzVHSEhjTVc5cUItbG81RmlFdXJyYTI3V3NpZw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:40:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SemRrMnJsUF9mWks0bmxUSWNFVE9zWW1BajRSdHliWm5VTXIzazdySVdXN2xqelVhNFJTTGRXS01DYXdpX1JWTmZiQzVHSEhjTVc5cUItbG81RmlFdXJyYTI3V3NpZw?oc=5\" target=\"_blank\">GTA 6: So startet ihr „Nur auf Einladung“ bei den Capri-Cops und holt die einzigartige Schrotflinte</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "81696baa7e9ec9b2",
-      "title": "The Sonos Cyber Monday Sale Is the Best Time of Year to Upgrade Your Home Theater Audio",
-      "link": "https://www.ign.com/articles/sonos-cyber-monday-sale-is-the-best-time-of-year-to-upgrade-your-home-theater-audio",
-      "source": "IGN",
-      "published": "2026-11-30T11:40:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "99b26a609f3f2f59",
-      "title": "GTA 6 Soundtrack the First Video Game Album Ever to Hit Official Billboard Number 1",
-      "link": "https://www.ign.com/articles/gta-6-soundtrack-billboard-number-1",
-      "source": "IGN",
-      "published": "2026-11-30T11:38:09+00:00",
-      "summary": "GTA 6: The Album is officially the first game soundtrack to land at No. 1 on the Billboard 200 albums chart. In fact, it’s the first game soundtrack to even crack the top 20."
-    },
-    {
-      "id": "e9e02546aa814e7a",
-      "title": "GTA 6 Lets You Completely Mess Up One of the Most Hype Parts of the Game",
-      "link": "https://www.ign.com/articles/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts-of-the-game",
-      "source": "IGN",
-      "published": "2026-11-30T11:32:03+00:00",
-      "summary": "A mission in Chapter 2 of GTA 6 can end very differently if you don't know what you're doing, ruining one of the game's key moments."
-    },
-    {
-      "id": "b5e10df53eeee78f",
-      "title": "GTA 6: Neues Update räumt mit zahlreichen Problemen auf - PC Games Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnNuZFFWWUhucXM5dTkwYWZ3Q21yZUxXVUpOOVhsOWtVYndRZnRGc25yQVFsRUlzWUdzN28weTNsYjNMYzEyV1N2SGhnN0xnX0xGYjdNRnVmb1FLLTV1S1ZiVkdwQ1hqNTRWcDBQMUNqWGgwakxfbFhmdWRNMWdlekt3M2E3YVVTSHBkQTVzSFFHQ1JQc2ZWaVBGN3ptTHctYVln?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:30:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxOTnNuZFFWWUhucXM5dTkwYWZ3Q21yZUxXVUpOOVhsOWtVYndRZnRGc25yQVFsRUlzWUdzN28weTNsYjNMYzEyV1N2SGhnN0xnX0xGYjdNRnVmb1FLLTV1S1ZiVkdwQ1hqNTRWcDBQMUNqWGgwakxfbFhmdWRNMWdlekt3M2E3YVVTSHBkQTVzSFFHQ1JQc2ZWaVBGN3ptTHctYVln?oc=5\" target=\"_blank\">GTA 6: Neues Update räumt mit zahlreichen Problemen auf</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PC Games Hardw"
-    },
-    {
-      "id": "00b93f6015487121",
-      "title": "Mitten im GTA-6-Hype erreicht Red Dead Redemption 2 einen neuen Rekord - PC Games Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONnNveFpGMWxtOXRKYTh4V3ZtcGNPbnNya0FxOUdsWkdBMTJKRVhzRHpzeGRXQTloSE9HcWt5Y25LZHl0YUpaa3ZXZ1BzMmxFU0ItWjBCdDdQUElqM2ZwY1Q5TmlzVHplaUU3N2ktWGlXRGVER2VTN1VWTl91di1xZU9lWWx4RW1mMmx5M3RLTzJLVWJRcXVlQTBudmdGaVBDcUo5bHl5WElLNnJ2TWlWNEZzYw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:30:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxONnNveFpGMWxtOXRKYTh4V3ZtcGNPbnNya0FxOUdsWkdBMTJKRVhzRHpzeGRXQTloSE9HcWt5Y25LZHl0YUpaa3ZXZ1BzMmxFU0ItWjBCdDdQUElqM2ZwY1Q5TmlzVHplaUU3N2ktWGlXRGVER2VTN1VWTl91di1xZU9lWWx4RW1mMmx5M3RLTzJLVWJRcXVlQTBudmdGaVBDcUo5bHl5WElLNnJ2TWlWNEZzYw?oc=5\" target=\"_blank\">Mitten im GTA-6-Hype erreicht Red Dead Redemption 2 einen neuen Rekord</a>&nbsp;&nbsp"
-    },
-    {
-      "id": "e5852600081955ab",
-      "title": "GTA 6: Einbrecher entwischt? So meistert ihr Jasons und Lucias Verfolgungsjagd - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zMmhmZkw4NDZEQ05iSTQ3cFFCVEhuYWMtWjhCN1dZbmpHaWE1QXk5cHVOd1NFakdicWtuME1oZ2Y4bW9iaXdpMm9oNzhUdTFaWFJUbHg5MEZXODk0STJVc19QSUV0WVZfYVNQVGJPYXRfZw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:20:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5zMmhmZkw4NDZEQ05iSTQ3cFFCVEhuYWMtWjhCN1dZbmpHaWE1QXk5cHVOd1NFakdicWtuME1oZ2Y4bW9iaXdpMm9oNzhUdTFaWFJUbHg5MEZXODk0STJVc19QSUV0WVZfYVNQVGJPYXRfZw?oc=5\" target=\"_blank\">GTA 6: Einbrecher entwischt? So meistert ihr Jasons und Lucias Verfolgungsjagd</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "0d09a4e1f7907b2f",
-      "title": "GTA 6: Explosiver Empfang nervt? Mit dieser Route spart ihr euch Polizei und Laufwege - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuSXZwSFBIVnJHS3VrRTR0LUcwSWRxNHJobjdORXptN1BQMTA3d3pONk51TlFzVzhjM1QtbkZBWVdrWEd0V2p0TjV0OHdmRU05bVhfUjRBaGs5c212WkJhWFdCRmFhZDFRMVppRjRRQXhRUWVYd1o4?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:20:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBuSXZwSFBIVnJHS3VrRTR0LUcwSWRxNHJobjdORXptN1BQMTA3d3pONk51TlFzVzhjM1QtbkZBWVdrWEd0V2p0TjV0OHdmRU05bVhfUjRBaGs5c212WkJhWFdCRmFhZDFRMVppRjRRQXhRUWVYd1o4?oc=5\" target=\"_blank\">GTA 6: Explosiver Empfang nervt? Mit dieser Route spart ihr euch Polizei und Laufwege</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "ca2bbc5c493b95d2",
-      "title": "GTA 6 Cooties Mission: So glänzt Lucia im Musikvideo und entkommt DWNPLYs Crew - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ09icTVMVl8wREZETzVQTjlEQWQxaWRQZDFZZ2pRT1EwZU5UcDQ1QkM4T2pVbjVBU2VQUDlSd0FOXzlkemtOWFZMa2ZJOFRCTXdqZmwtcDJFdWxSQ0R1OTVNM0VpcEtfdVptUnNQdG1aQ09ySjZDendaM3V1T3huclRVcmYxV2JsQkdsTldoYWQ?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:20:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ09icTVMVl8wREZETzVQTjlEQWQxaWRQZDFZZ2pRT1EwZU5UcDQ1QkM4T2pVbjVBU2VQUDlSd0FOXzlkemtOWFZMa2ZJOFRCTXdqZmwtcDJFdWxSQ0R1OTVNM0VpcEtfdVptUnNQdG1aQ09ySjZDendaM3V1T3huclRVcmYxV2JsQkdsTldoYWQ?oc=5\" target=\"_blank\">GTA 6 Cooties Mission: So glänzt Lucia im Musikvideo und entkommt DWNPLYs Crew</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</fo"
-    },
-    {
-      "id": "34dc3f365297955b",
-      "title": "GTA 6 receives its biggest update yet, and here's what it fixes",
-      "link": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
-      "source": "Eurogamer",
-      "published": "2026-11-30T11:17:20+00:00",
-      "summary": "<img src=\"https://assetsio.gnwcdn.com/GTA6_5nov-(9).jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> has just received a big new patch on PlayStation 5 and Xbox Series X/S.</p> <p><a href=\"https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes\">Read more</a></p>"
-    },
-    {
-      "id": "3c8b34f249ac9974",
-      "title": "GTA 6: Transgressor finden – So findet ihr die 3 Teile für Wymans einzigartiges Muscle Car - GameStar",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnk0aV92Wmx1UEJJZTR6M3hKOXdrRjk0S29uYVVPVlpYT3NiYmxDOG05ZTNnNGNpUm5hZElhUjltSXotdnhhaHNjVjZDbllqR0tqYnI4UUpXT19Ga2RiUGpDYXNYd0FmUkxzbW9faWVBSFpmVjd4Zk1JZ3pub1RXVk0xRUZpTGxE?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:15:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnk0aV92Wmx1UEJJZTR6M3hKOXdrRjk0S29uYVVPVlpYT3NiYmxDOG05ZTNnNGNpUm5hZElhUjltSXotdnhhaHNjVjZDbllqR0tqYnI4UUpXT19Ga2RiUGpDYXNYd0FmUkxzbW9faWVBSFpmVjd4Zk1JZ3pub1RXVk0xRUZpTGxE?oc=5\" target=\"_blank\">GTA 6: Transgressor finden – So findet ihr die 3 Teile für Wymans einzigartiges Muscle Car</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GameStar</font>"
-    },
-    {
-      "id": "1a9b2f6aac7e01f9",
-      "title": "Knochenbrüche nach GTA-Marathon - ooe.ORF.at",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uNHZDMG1sRXFpbzRKRnZNNFVMN2RWRWlGTlFoNjdERTczblNoTGJDWTBsYnE5ME9kX0FOWVRrOXd1TVFPbUdGYkRURQ?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:07:48+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uNHZDMG1sRXFpbzRKRnZNNFVMN2RWRWlGTlFoNjdERTczblNoTGJDWTBsYnE5ME9kX0FOWVRrOXd1TVFPbUdGYkRURQ?oc=5\" target=\"_blank\">Knochenbrüche nach GTA-Marathon</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ooe.ORF.at</font>"
-    },
-    {
-      "id": "28cab77b3601819f",
-      "title": "New Avengers: Doomsday TV Spot Shows Thor, Cyclops, and Gambit Co-Op Versus Sentinels",
-      "link": "https://www.ign.com/articles/new-avengers-doomsday-tv-spot-shows-thor-cyclops-and-gambit-co-op-versus-sentinels",
-      "source": "IGN",
-      "published": "2026-11-30T11:03:35+00:00",
-      "summary": "Marvel Studios has released a new Avengers: Doomsday TV spot that reveals a new look at our heroes fighting the Sentinels."
-    },
-    {
-      "id": "656965e575e6b114",
-      "title": "Das GTA 6-Update 01.003.000 ist auf dem Weg – noch keine Patch-Hinweise - IGN Deutschland",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORXRTRUtIUFhMVDh3cnMtaVpmUHBvTS1henpFQUhsa2l1NndWTU9OTW5rY1FUSXB3VlF1eVpwbVdUVlA5LUFIQ0pya1o1TE92dnc3b1B5RDU5eWJGM3F5ZXJBVGI0bmZHcFIwZ2djdVB6dktzMkJ3dU5FQUdJaGd0RTFCLWcxYU5sSGlaeGM4VW1sNDBCZjZrcmtfLTRDMHVQcERNOUFyTHVRMGdvcGJnSkpIMA?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T11:03:10+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxORXRTRUtIUFhMVDh3cnMtaVpmUHBvTS1henpFQUhsa2l1NndWTU9OTW5rY1FUSXB3VlF1eVpwbVdUVlA5LUFIQ0pya1o1TE92dnc3b1B5RDU5eWJGM3F5ZXJBVGI0bmZHcFIwZ2djdVB6dktzMkJ3dU5FQUdJaGd0RTFCLWcxYU5sSGlaeGM4VW1sNDBCZjZrcmtfLTRDMHVQcERNOUFyTHVRMGdvcGJnSkpIMA?oc=5\" target=\"_blank\">Das GTA 6-Update 01.003.000 ist auf dem Weg – noch keine Patch-Hinweise</a>&nbsp;&nbs"
-    },
-    {
-      "id": "d2897b0720113bcb",
-      "title": "Oberösterreichischer Gamer fiel nach 13 Stunden GTA-Spielen vom Stuhl und brach sich Knochen - derStandard.de",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWw2U0s1T01FTllBYVMwNGVycnNLbVRpaGlkWVdwZ3oyd05ZU0tLM3A3Sno2V0dDSUVhdlRrMURmdlg5Z3JJYlRrQkVIR0ljREUtRTJETXJTblEydnBiLWM3QVZOaFVJV0h3M2xZOE0xdUU5aThTUHY5ck02WVM2dW0yYXhPYWtndm12TDUtem5GXzBibGU1RDJXZjlTVnZXUENUejlZTm1hOVFPTUNELUxVSENJaVlpSWc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:59:46+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWw2U0s1T01FTllBYVMwNGVycnNLbVRpaGlkWVdwZ3oyd05ZU0tLM3A3Sno2V0dDSUVhdlRrMURmdlg5Z3JJYlRrQkVIR0ljREUtRTJETXJTblEydnBiLWM3QVZOaFVJV0h3M2xZOE0xdUU5aThTUHY5ck02WVM2dW0yYXhPYWtndm12TDUtem5GXzBibGU1RDJXZjlTVnZXUENUejlZTm1hOVFPTUNELUxVSENJaVlpSWc?oc=5\" target=\"_blank\">Oberösterreichischer Gamer fiel nach 13 Stunden GTA-Spielen vom Stuhl und br"
-    },
-    {
-      "id": "75a1c6b664e71769",
-      "title": "13 Stunden GTA 6 gespielt: Gamer bricht sich mehrere Knochen - BILD",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVYxbFNEQkJkeVFhcmQ0cWNhcm9fbUFuSEZ6ZFRYSkpULVJtVDIwYzZCNlpsWjdZLUFuVkhVaFptaXEwa3h4RVBlVGJEdW9xVmJ4WlN6TExyWmNfenN6VFFHVGl4RTFJc1kza3hvZUlxLWNjc3U4YmNVclVXSUNTbnFlWWdYa0pfS24yd202YmEybDR4d0tteVFyMWVPZTRhTGJvOWZ5WWphRkVpTTh1Q3U5SmdLUW9y?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:51:51+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVYxbFNEQkJkeVFhcmQ0cWNhcm9fbUFuSEZ6ZFRYSkpULVJtVDIwYzZCNlpsWjdZLUFuVkhVaFptaXEwa3h4RVBlVGJEdW9xVmJ4WlN6TExyWmNfenN6VFFHVGl4RTFJc1kza3hvZUlxLWNjc3U4YmNVclVXSUNTbnFlWWdYa0pfS24yd202YmEybDR4d0tteVFyMWVPZTRhTGJvOWZ5WWphRkVpTTh1Q3U5SmdLUW9y?oc=5\" target=\"_blank\">13 Stunden GTA 6 gespielt: Gamer bricht sich mehrere Knochen</a>&nbsp;&nbsp;<fo"
-    },
-    {
-      "id": "449b85d8586763ec",
-      "title": "GTA 6 - Update 01.003.000 wird jetzt ausgerollt: Bislang größter Patch seit Release bringt haufenweise Verbesserungen - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yNTFkVkJGd1J2eFpxci1vanBBZ0ZGNi05bWxoQWN0Mlk0T0RMYXZ2NDVzXzNLSnI0WVFOSzRBYTNBWFN0SjVhZzFEa3ZBU0piTks1S3pLakZ6T0hHSkxjcnMwRUNsbHRsMWJxWWRhLUtJMFk?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:50:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0yNTFkVkJGd1J2eFpxci1vanBBZ0ZGNi05bWxoQWN0Mlk0T0RMYXZ2NDVzXzNLSnI0WVFOSzRBYTNBWFN0SjVhZzFEa3ZBU0piTks1S3pLakZ6T0hHSkxjcnMwRUNsbHRsMWJxWWRhLUtJMFk?oc=5\" target=\"_blank\">GTA 6 - Update 01.003.000 wird jetzt ausgerollt: Bislang größter Patch seit Release bringt haufenweise Verbesserungen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
-    },
-    {
-      "id": "1cde5320d40812d1",
-      "title": "Im Schatten von GTA 6 bricht Red Dead Redemption 2 Spielerrekorde - PC Games (DE)",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFV5d2tRVzdtb3l6UWZYOUJpWFBXOWtxcDY2a3QwcTJoTWpUODJhR2pQOFFkcFI5OE1DRi1qQWpnVl9jMjBmeDV2OFA5azQ4U24yWTJTUFhEWG1YZmJyQVllSnhKRWRNeVVFaWxSd1BmLWhJTmZPNTZvaFVWbXZqclNseFpYX0wyaEFVSTk4QzhCczB6TVBDa2tvd2Njajc4R1JCMVFVUU1ZSjdz?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:45:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxPRFV5d2tRVzdtb3l6UWZYOUJpWFBXOWtxcDY2a3QwcTJoTWpUODJhR2pQOFFkcFI5OE1DRi1qQWpnVl9jMjBmeDV2OFA5azQ4U24yWTJTUFhEWG1YZmJyQVllSnhKRWRNeVVFaWxSd1BmLWhJTmZPNTZvaFVWbXZqclNseFpYX0wyaEFVSTk4QzhCczB6TVBDa2tvd2Njajc4R1JCMVFVUU1ZSjdz?oc=5\" target=\"_blank\">Im Schatten von GTA 6 bricht Red Dead Redemption 2 Spielerrekorde</a>&nbsp;&nbsp;<font color=\"#"
-    },
-    {
-      "id": "56dfcaa8db4385fd",
-      "title": "Neues Update 01.003.000 für GTA 6: Rockstar verteilt den Patch in mehreren Phasen - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hZ2lHbGxaeWJjLXBlX01KdVptQk1YbTR6czdkMFpDRVIxQ1JEX055SGlhbjAwemNpcGpNWUI1b1ZCSmJyeElWZ1lEYlVrUUY4OHBwdVZtbmdTOUFE?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:44:30+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hZ2lHbGxaeWJjLXBlX01KdVptQk1YbTR6czdkMFpDRVIxQ1JEX055SGlhbjAwemNpcGpNWUI1b1ZCSmJyeElWZ1lEYlVrUUY4OHBwdVZtbmdTOUFE?oc=5\" target=\"_blank\">Neues Update 01.003.000 für GTA 6: Rockstar verteilt den Patch in mehreren Phasen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "2584afb28300be68",
-      "title": "GTA 6: Update 1.003.000 ist da – Rockstar liefert massives Patch-Paket mit über 100 Fixes - PlayFront",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYncwWFhsdmZTQVZKWlBQRUpHWnd2aXdIdW04OXZSQjBHM0pKVkZOUXRDaVVnYk5xYjBFYnlUT24zRzU4THktOTg0Y1R4ZWg1aHZxLTZuVzQ0V1FNem42R0lDZ3NRUE92V0NaVms3VmgySzVPQkp5SnhrcmNGUTBPUG4tMEQxcldSU09WbXA0NFNYLUZ4VU56Mzh2S25MS0VZQ1F3OFRBNzhua21XQWc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:39:35+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNYncwWFhsdmZTQVZKWlBQRUpHWnd2aXdIdW04OXZSQjBHM0pKVkZOUXRDaVVnYk5xYjBFYnlUT24zRzU4THktOTg0Y1R4ZWg1aHZxLTZuVzQ0V1FNem42R0lDZ3NRUE92V0NaVms3VmgySzVPQkp5SnhrcmNGUTBPUG4tMEQxcldSU09WbXA0NFNYLUZ4VU56Mzh2S25MS0VZQ1F3OFRBNzhua21XQWc?oc=5\" target=\"_blank\">GTA 6: Update 1.003.000 ist da – Rockstar liefert massives Patch-Paket mit über 100 Fixes</a"
-    },
-    {
-      "id": "0363da5442bbfd40",
-      "title": "\"Es gibt keine Reset-Taste\": US-Sheriff warnt vor \"GTA 6\" - T-Online",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmd4ZHNQemtRVEdMdmtJUVpxQ0lOZEhtMUI4SXJ6RVk3UnppUWtyeURfT3VBNW1rVkRWcDdUWEtQVndTcnhCTTFwNnp2eXBBdnJvbVNXYU5qY3I3d3FuWW1OblRmclA0ZmtnT3VvMlJyRVhmS2VORXNGb0Q4M2x4OEpHVDEydWZna1l2YVhaQ0xDbDNZMW9rWm5xQnJTemtzMmJwVWhBNkw1dXBxQWVIWHB5UVY?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:38:19+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmd4ZHNQemtRVEdMdmtJUVpxQ0lOZEhtMUI4SXJ6RVk3UnppUWtyeURfT3VBNW1rVkRWcDdUWEtQVndTcnhCTTFwNnp2eXBBdnJvbVNXYU5qY3I3d3FuWW1OblRmclA0ZmtnT3VvMlJyRVhmS2VORXNGb0Q4M2x4OEpHVDEydWZna1l2YVhaQ0xDbDNZMW9rWm5xQnJTemtzMmJwVWhBNkw1dXBxQWVIWHB5UVY?oc=5\" target=\"_blank\">\"Es gibt keine Reset-Taste\": US-Sheriff warnt vor \"GTA 6\"</a>&nbsp;&nbsp;<font color"
-    },
-    {
-      "id": "379a6491af6b1296",
-      "title": "Red Dead Redemption 2: Neuer Steam-Rekord wegen fehlender PC-Version von GTA 6 - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1FVFc4ekxwMWJOUTY3X0dzNUZiWk1iMXpDWENSSGpDNVIxbkZBTWx6MVA4czBqaVNtN2dGMkEyRjhJdHRaRTh4SHdVTklMSmxoWkpFY2ROeURLc05sYnRPYUNwRkx6QnJ2ejBwc3hxTHlBYmhmVEVuU2hR?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:37:50+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE1FVFc4ekxwMWJOUTY3X0dzNUZiWk1iMXpDWENSSGpDNVIxbkZBTWx6MVA4czBqaVNtN2dGMkEyRjhJdHRaRTh4SHdVTklMSmxoWkpFY2ROeURLc05sYnRPYUNwRkx6QnJ2ejBwc3hxTHlBYmhmVEVuU2hR?oc=5\" target=\"_blank\">Red Dead Redemption 2: Neuer Steam-Rekord wegen fehlender PC-Version von GTA 6</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "b55fb0032f67dfd6",
-      "title": "GTA 6 Launch senkt Aufmerksamkeit für Live-Service-Spiele deutlich - PlayCentral",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vc2hCQjN6dE9rZGhrekZOUDI0ZFlXdHdWa0RZc1ZsQXF0T192REZablBrYWhCeTBkMkNuQVlNRGk0em55eHRHZVdYbnJGS3VOdkd2QXhyQ1JQSEJKUVhMWEVOd1hjQVFzWmhsR0JtazRJMjVIWWxVaktrVkc1UXc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:33:04+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE1Vc2hCQjN6dE9rZGhrekZOUDI0ZFlXdHdWa0RZc1ZsQXF0T192REZablBrYWhCeTBkMkNuQVlNRGk0em55eHRHZVdYbnJGS3VOdkd2QXhyQ1JQSEJKUVhMWEVOd1hjQVFzWmhsR0JtazRJMjVIWWxVaktrVkc1UXc?oc=5\" target=\"_blank\">GTA 6 Launch senkt Aufmerksamkeit für Live-Service-Spiele deutlich</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PlayCentral</font>"
-    },
-    {
-      "id": "fada2b8da28f3b29",
-      "title": "GTA 6 Update 01.003.000 Rolling Out Now — Rockstar Releases Official Patch Notes",
-      "link": "https://www.ign.com/articles/gta-6-update-01003000-out-now-patch-notes",
-      "source": "IGN",
-      "published": "2026-11-30T10:30:19+00:00",
-      "summary": "GTA 6’s second post-launch update, 01.003.000, is rolling out now. Check out the official patch notes from Rockstar."
-    },
-    {
-      "id": "f0712d183a51c4f7",
-      "title": "GTA 6: Alle 4 Mamba-GT-Fundorte - giga.de",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5V1Y4LUt2cDcxNVJTR2VtQUk0bW96dXVtdFliMV9aUVQ0WjVMXzN5enRsM1FlTlBnRnN1QVI3S0d3R29pVThCdkI3YWIzZVVDaTQ1Nlg0RDVHeFFUVG5qZ1lR?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:29:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5V1Y4LUt2cDcxNVJTR2VtQUk0bW96dXVtdFliMV9aUVQ0WjVMXzN5enRsM1FlTlBnRnN1QVI3S0d3R29pVThCdkI3YWIzZVVDaTQ1Nlg0RDVHeFFUVG5qZ1lR?oc=5\" target=\"_blank\">GTA 6: Alle 4 Mamba-GT-Fundorte</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">giga.de</font>"
-    },
-    {
-      "id": "344e6d7fe8f36835",
-      "title": "GTA 6: Spieler erreicht 100 % nach 152 Stunden - Hardwareluxx",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmFTZ1E2OC04dlVMZk05S3pyT0hzS1YwTjI2S1p2eXVva0lMVHc0VzkwZnl4Mm5YWHZMSzEtSk00Wl9kTnBfWUZTSk9aeDJ5TmNMU3B3Y3dTOXFLanFid2NhV3FHTVVQNUVYeW5IUWRVLV9BeTRqSm1NemNYR2lVMlBUUV9FQ19iRFNHb0xfZDVmTHpEdUVPUTNjWGg1X1R1WVBmYktwM1JnQkxkcmpuNkhlcw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:25:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNWmFTZ1E2OC04dlVMZk05S3pyT0hzS1YwTjI2S1p2eXVva0lMVHc0VzkwZnl4Mm5YWHZMSzEtSk00Wl9kTnBfWUZTSk9aeDJ5TmNMU3B3Y3dTOXFLanFid2NhV3FHTVVQNUVYeW5IUWRVLV9BeTRqSm1NemNYR2lVMlBUUV9FQ19iRFNHb0xfZDVmTHpEdUVPUTNjWGg1X1R1WVBmYktwM1JnQkxkcmpuNkhlcw?oc=5\" target=\"_blank\">GTA 6: Spieler erreicht 100 % nach 152 Stunden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">H"
-    },
-    {
-      "id": "673944383ab1b5f7",
-      "title": "GTA 6 The Album - Offizielle Tracklist mit 34 Songs - PlayCentral",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4b3VPaGp2RGRRZml2TlQ0S09xdHBLQy1PcUMteDZtOWtFRkRCZDU3ZHN4dm9CRzhhMW1IbW0tOTR0NHpKYU52d1hJVkxXSDhYZU1Da3E4WmxkaHFpTVZHbzZvdjZ1VTB6MFZlaDNQYw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:22:38+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTFB4b3VPaGp2RGRRZml2TlQ0S09xdHBLQy1PcUMteDZtOWtFRkRCZDU3ZHN4dm9CRzhhMW1IbW0tOTR0NHpKYU52d1hJVkxXSDhYZU1Da3E4WmxkaHFpTVZHbzZvdjZ1VTB6MFZlaDNQYw?oc=5\" target=\"_blank\">GTA 6 The Album - Offizielle Tracklist mit 34 Songs</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PlayCentral</font>"
-    },
-    {
-      "id": "35994a659135baf8",
-      "title": "The Asus ROG Flow Z13 Ultra-Portable Gaming Laptop Cyber Monday Deal Is Better Than Black Friday",
-      "link": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-cyber-monday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-30T10:20:00+00:00",
-      "summary": "Save $500 off this 2.56 pound convertible with impressive gaming chops."
-    },
-    {
-      "id": "8061bd3034ea7c64",
-      "title": "GTA 6: Sony gewährt seltene Rückerstattungen wegen CE-108255-1-Abstürzen - PlayFront",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYjVvNWRLaVJfSjd3VlUzWXdFdy1Gd0JoV1NNUG1hdzJXbFhxTW1ubm1Cb0pmajZPaVg2UjZ2c2o5SHkzcmN0Q3FCOURXTXpxVzlycGxlRlM0MWV3emJUZ2RNQlhNVllZRTJlSExvUUtod2JvVXBodzVLY1ZMWVZEOHdrWi1xSVhYRVZsMlNzS29GUFBLRWI5UzJLSUc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:08:34+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxOYjVvNWRLaVJfSjd3VlUzWXdFdy1Gd0JoV1NNUG1hdzJXbFhxTW1ubm1Cb0pmajZPaVg2UjZ2c2o5SHkzcmN0Q3FCOURXTXpxVzlycGxlRlM0MWV3emJUZ2RNQlhNVllZRTJlSExvUUtod2JvVXBodzVLY1ZMWVZEOHdrWi1xSVhYRVZsMlNzS29GUFBLRWI5UzJLSUc?oc=5\" target=\"_blank\">GTA 6: Sony gewährt seltene Rückerstattungen wegen CE-108255-1-Abstürzen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PlayFr"
-    },
-    {
-      "id": "c4820e3d3a3ce284",
-      "title": "GTA 6 saugt den PS5-Controller leer: DualSense hält nur halb so lang wie bei anderen Games und daran liegt's - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTBWNHdrQzdZZTl2Sk9NLTRTSnh3S0JPS0Y4b1ZvYml5X1NxN0EzTDYySzUzSGp5SGNiLXZoTFo4RDd2cGZxTHlETE0wQnJMZV94X0dqMHRsVkd3b3I2bXR5MUJJMDlXcEpvRXVWVFFmQ2dvWWVWVDRaaldOeUd5d2Q3TzhEaXQtWFhZZmRyU1kwZjg?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:08:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNUTBWNHdrQzdZZTl2Sk9NLTRTSnh3S0JPS0Y4b1ZvYml5X1NxN0EzTDYySzUzSGp5SGNiLXZoTFo4RDd2cGZxTHlETE0wQnJMZV94X0dqMHRsVkd3b3I2bXR5MUJJMDlXcEpvRXVWVFFmQ2dvWWVWVDRaaldOeUd5d2Q3TzhEaXQtWFhZZmRyU1kwZjg?oc=5\" target=\"_blank\">GTA 6 saugt den PS5-Controller leer: DualSense hält nur halb so lang wie bei anderen Games und daran liegt's</a>&nbsp;&nbsp;<fon"
-    },
-    {
-      "id": "82c0a454d6dcdfe6",
-      "title": "Zu viele Verletzte: FC Bayern beantragt Spielverlegung in GTA 6 - WELT",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXdFVktvTFBKaHdsWWJSMjNGREhCMDRqWl9RR0J2ekx4LVZKWmNELWo0YW9vUll6d19MVkhyNW83amZYMTh6dGN2NXBUSFY3WkJwaWxEcWNaZTlmQTk0bjRjS3p3ZmhqU0hhR2xzRFpiQWRfNks1Tk1DV2UzNl9OWURQekIxRHA1dkZLdTFqaEdzT1JLMmVVZURnbGlMTVBmbV94bmx0c0FISndBTkFxZ1B4a0NiVlBCQTc3OHVWSmtIWS1p?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T10:01:26+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOaXdFVktvTFBKaHdsWWJSMjNGREhCMDRqWl9RR0J2ekx4LVZKWmNELWo0YW9vUll6d19MVkhyNW83amZYMTh6dGN2NXBUSFY3WkJwaWxEcWNaZTlmQTk0bjRjS3p3ZmhqU0hhR2xzRFpiQWRfNks1Tk1DV2UzNl9OWURQekIxRHA1dkZLdTFqaEdzT1JLMmVVZURnbGlMTVBmbV94bmx0c0FISndBTkFxZ1B4a0NiVlBCQTc3OHVWSmtIWS1p?oc=5\" target=\"_blank\">Zu viele Verletzte: FC Bayern beantragt Spielverlegung in GTA 6"
-    },
-    {
-      "id": "baedb8370f95158a",
-      "title": "PC players missing out on GTA 6 flock to Red Dead Redemption 2 on Steam, pushing it to its highest concurrent player-count ever",
-      "link": "https://www.eurogamer.net/red-dead-redemption-2-steam-peak-concurrent-record-grand-theft-auto-6",
-      "source": "Eurogamer",
-      "published": "2026-11-30T09:25:50+00:00",
-      "summary": "<img src=\"https://assetsio.gnwcdn.com/rdr2476298253_epic_games_wishlist_rdr2_2560x1440_v01_2560x1440_2a9ebe1f7ee202102555be202d5632ec.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The focus might be on <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">Grand Theft Auto 6</a> at the moment, but <a href=\"https://www.eurogamer.net/red-dead-redemption-2-walkthrough-guide-4975\">Re"
-    },
-    {
-      "id": "902bc739442f3cec",
-      "title": "First Look at Sam Heughan as One of the Last Woodmen of Mirkwood in The Lord of the Rings: The Hunt for Gollum",
-      "link": "https://www.ign.com/articles/first-look-at-sam-heughan-as-one-of-the-last-woodmen-of-mirkwood-in-the-lord-of-the-rings-the-hunt-for-gollum",
-      "source": "IGN",
-      "published": "2026-11-30T09:23:24+00:00",
-      "summary": "Warner Bros. has revealed a first look at Outlander star Sam Heughan as Berric in The Lord of the Rings: The Hunt for Gollum."
-    },
-    {
-      "id": "783815c32caf4499",
-      "title": "GTA 6: Alle Missionen und Items, die ihr in Kapitel 3 verpassen könnt - GameStar",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXRucGdOSzFiUWF0VEc1SEtZbHB0cE80OGUwNGh2azlCTVJRZ0FNRUxjV3hWTjlDdVFDZkdJU3ZKZXdIWnpqVWIxQ00zZDZrTzVnd2M5NWtBVVpqZUVrR0FFeXA2N29pM3lqMFVzMHVVaGU1VGJtRWJWRXNZaXI0Nk1kNEFiWVJINll6bFgxTXhITEtIc0ZCNFIwdmIzSGN2NWUzS0dZakdEbTJDeFZreUxHRHczMVpBSGQ3dlBDcHRIdGM?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T09:22:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTXRucGdOSzFiUWF0VEc1SEtZbHB0cE80OGUwNGh2azlCTVJRZ0FNRUxjV3hWTjlDdVFDZkdJU3ZKZXdIWnpqVWIxQ00zZDZrTzVnd2M5NWtBVVpqZUVrR0FFeXA2N29pM3lqMFVzMHVVaGU1VGJtRWJWRXNZaXI0Nk1kNEFiWVJINll6bFgxTXhITEtIc0ZCNFIwdmIzSGN2NWUzS0dZakdEbTJDeFZreUxHRHczMVpBSGQ3dlBDcHRIdGM?oc=5\" target=\"_blank\">GTA 6: Alle Missionen und Items, die ihr in Kapitel 3 verpassen "
-    },
-    {
-      "id": "ed2400908b65342d",
-      "title": "GTA 6: Soundtrack auf Platz 1 der Billboard 200 - destroy all fanboys!",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMnpjcU5iMmxURUg5c29UODU1UnFfaXlacUJ2ZTdrazV1UlQ2QTYwbnJMb3BkbVczRUx6RXZSVE5WUW5WLXhQdkw0TDdIa2RYWFZjRWYzNTJUNlNUWldrRzNxSV84VGdaaGVXcTBwYWNNWDRnMzFTbjFLVHhOMEU?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T09:16:50+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMnpjcU5iMmxURUg5c29UODU1UnFfaXlacUJ2ZTdrazV1UlQ2QTYwbnJMb3BkbVczRUx6RXZSVE5WUW5WLXhQdkw0TDdIa2RYWFZjRWYzNTJUNlNUWldrRzNxSV84VGdaaGVXcTBwYWNNWDRnMzFTbjFLVHhOMEU?oc=5\" target=\"_blank\">GTA 6: Soundtrack auf Platz 1 der Billboard 200</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">destroy all fanboys!</font>"
-    },
-    {
-      "id": "a7810b49aff11396",
-      "title": "Mit der günstigen PlayStation Portal GTA 6 ohne PS5 streamen - PC Games Hardware",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXNvWmNTbnlESmFPNndkYzA5ZkxZYU5UeDdTQVBocDV6QTV6ak14dDlVRlhPQTE3OTRZVFEzdzllYlVnbTBYR2ZBNUhvNHRPWjAwY1l2YXlQZVRHb2swN3E1UE1jQmxWYUsxR2pvRWMwOWVFMGU1eDB0NElMTzdDM1pNOTJzNm9MT004NVlZQm1rT2ozZUo1Uk9hZ2xYdjFLZEtvcnBhYlBEcmtRN2Fxbnl3Y3Y0WW5LbFE3cmJFM1pRS19XeDRDOTBYel8wdE1JcXVjNU4wMTc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T09:15:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMXNvWmNTbnlESmFPNndkYzA5ZkxZYU5UeDdTQVBocDV6QTV6ak14dDlVRlhPQTE3OTRZVFEzdzllYlVnbTBYR2ZBNUhvNHRPWjAwY1l2YXlQZVRHb2swN3E1UE1jQmxWYUsxR2pvRWMwOWVFMGU1eDB0NElMTzdDM1pNOTJzNm9MT004NVlZQm1rT2ozZUo1Uk9hZ2xYdjFLZEtvcnBhYlBEcmtRN2Fxbnl3Y3Y0WW5LbFE3cmJFM1pRS19XeDRDOTBYel8wdE1JcXVjNU4wMTc?oc=5\" target=\"_blank\">Mit der günstigen PlayStation Portal"
-    },
-    {
-      "id": "c020b9fcc4bc7fd8",
-      "title": "The Official Nintendo Switch 2 Pro Controller Drops to $72, But Only for Cyber Monday",
-      "link": "https://www.ign.com/articles/nintendo-switch-2-pro-controller-deal-cyber-monday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-30T09:15:00+00:00",
-      "summary": "Worth the upgrade over the original Switch Pro controller."
-    },
-    {
-      "id": "853bda524453e9be",
-      "title": "The Best Cyber Monday TV Deals Include Several That We Never Saw During Black Friday",
-      "link": "https://www.ign.com/articles/best-cyber-monday-tv-deals-2026",
-      "source": "IGN",
-      "published": "2026-11-30T09:05:00+00:00",
-      "summary": "Best prices of the year on LG and Samsung OLED TVs"
-    },
-    {
-      "id": "2356565b062f9f1a",
-      "title": "The Most Impressive Official LEGO Pokémon Set Ever Produced Is on Sale for Cyber Monday",
-      "link": "https://www.ign.com/articles/lego-pokemon-venusaur-charizard-blastoise-deal-cyber-monday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-30T09:05:00+00:00",
-      "summary": "Save 20% off LEGO Pokémon Venusaur, Charizard and Blastoise 72153."
-    },
-    {
-      "id": "64ba910dfd5519d0",
-      "title": "Spielerrekord: Weil's auf Steam kein GTA 6 gibt, stürzen sich Fans auf das Spiel, das am nächsten dran ist - GameStar",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOemNHNlI5QVlUOGF2bUxPQzQ4VFhQOG4wYllfSl9jR04zRXo5OGxqSWRSRmM0RVdoSVY3cG9qTl9xbWdxa1pxTkprRC1heHBwWFZsc29nMjRqbXlQRWZpX2cyNnBzRURPTFVwcDFBZlNCOUxKR2xOb1hlRjQySUtFU1FrVmF2UkZhWUtPdkxYTnp3ZWk1US1Ja1NsYzhLUFNkaEp2eThKcUJ3YXVSajBGWUlROWZ1dGVCVVMzOVRFdk5pTmsxRzRKMzNhejVFUlRqeXVxVFVEXzZfU0FvZWN5d29LWQ?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T08:54:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOemNHNlI5QVlUOGF2bUxPQzQ4VFhQOG4wYllfSl9jR04zRXo5OGxqSWRSRmM0RVdoSVY3cG9qTl9xbWdxa1pxTkprRC1heHBwWFZsc29nMjRqbXlQRWZpX2cyNnBzRURPTFVwcDFBZlNCOUxKR2xOb1hlRjQySUtFU1FrVmF2UkZhWUtPdkxYTnp3ZWk1US1Ja1NsYzhLUFNkaEp2eThKcUJ3YXVSajBGWUlROWZ1dGVCVVMzOVRFdk5pTmsxRzRKMzNhejVFUlRqeXVxVFVEXzZfU0FvZWN5d29LWQ?oc=5\" target=\"_blank\">Spielerrekord: Weil's"
-    },
-    {
-      "id": "424d5a5b9b4d7f13",
-      "title": "152 Stunden: Spieler absolviert \"GTA 6\" in neun Tagen zu 100 Prozent - derStandard.de",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlREYU80TGVKdjVyRXJzU2RwaER2Z1g1T3FXd1VBSHdnNUwxOWFJVEV2azdDYTFUWlllODF4bUFzVl85N1Vjd1RGQkl1VkhBZ3pQYUo5OHJma1gtYnJqamo0VEUtV2stc1ZzTUVEVURldTNFVHI5Vm1VeVlyQnVjR2xfcUFTZTVjcU1BdkRBTGw3NjBMeE1pMHRYMVZ0YlVjZ1ZMeDFoXzNCY19QT3FoeEZB?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T08:29:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOQlREYU80TGVKdjVyRXJzU2RwaER2Z1g1T3FXd1VBSHdnNUwxOWFJVEV2azdDYTFUWlllODF4bUFzVl85N1Vjd1RGQkl1VkhBZ3pQYUo5OHJma1gtYnJqamo0VEUtV2stc1ZzTUVEVURldTNFVHI5Vm1VeVlyQnVjR2xfcUFTZTVjcU1BdkRBTGw3NjBMeE1pMHRYMVZ0YlVjZ1ZMeDFoXzNCY19QT3FoeEZB?oc=5\" target=\"_blank\">152 Stunden: Spieler absolviert \"GTA 6\" in neun Tagen zu 100 Prozent</a>&nbsp;&nbsp;<fo"
-    },
-    {
-      "id": "575e605a8e0c7479",
-      "title": "The Newest Amazon Kindle Gets Its First Discount for Cyber Monday",
-      "link": "https://www.ign.com/articles/the-newest-amazon-kindle-gets-its-first-discount-for-cyber-monday-2026",
-      "source": "IGN",
-      "published": "2026-11-30T08:22:50+00:00",
-      "summary": ""
-    },
-    {
-      "id": "ee1add83397cc173",
-      "title": "GTA 6: Schalldämpfer kaufen – So geht's - GameStar",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5OX2ZnMlNmNFh4Ti11elFwR2s0WHJUaEFRZUkwN2l0YjBSbkZhVmtXWWhvY0lsTGZFQ3RiNjlNVHhFS0dsVWREVXk0UGYzVGJEejBVZDVSaWhfTFc0d1hhdEwyNV9aUW5jejlIR3VTT3ptLWFkRGpTVnN6NHQ?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T08:16:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE5OX2ZnMlNmNFh4Ti11elFwR2s0WHJUaEFRZUkwN2l0YjBSbkZhVmtXWWhvY0lsTGZFQ3RiNjlNVHhFS0dsVWREVXk0UGYzVGJEejBVZDVSaWhfTFc0d1hhdEwyNV9aUW5jejlIR3VTT3ptLWFkRGpTVnN6NHQ?oc=5\" target=\"_blank\">GTA 6: Schalldämpfer kaufen – So geht's</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GameStar</font>"
-    },
-    {
-      "id": "65570f1fa099ee97",
-      "title": "Amazon Saved Its Best LEGO Deals for Cyber Monday This Year",
-      "link": "https://www.ign.com/articles/amazon-cyber-monday-lego-deals-for-2026",
-      "source": "IGN",
-      "published": "2026-11-30T08:00:41+00:00",
-      "summary": ""
-    },
-    {
-      "id": "5f7dbff7a8b8caad",
-      "title": "13 Stunden GTA gespielt: Oberösterreicher (31) fiel vom Sessel und brach sich Knochen - Kurier",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFRLbEhRUUF4TUhOdTZMTHhqNDlCUjZ6a1h0bnFiem5tNTNERzVOMHFWaXRFZkwyN2JGWDY4Y3d2WWZEa3ZBMGpnbmVQY194WXdzOU5ralpGcGY2RmJhM09xOS01S3I5X0RWZTFhWm5WLU82VEhEb1dFMFktLUkzM2dCaFZQSV9GcXBLVzlPZjh6Zw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T07:42:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFRLbEhRUUF4TUhOdTZMTHhqNDlCUjZ6a1h0bnFiem5tNTNERzVOMHFWaXRFZkwyN2JGWDY4Y3d2WWZEa3ZBMGpnbmVQY194WXdzOU5ralpGcGY2RmJhM09xOS01S3I5X0RWZTFhWm5WLU82VEhEb1dFMFktLUkzM2dCaFZQSV9GcXBLVzlPZjh6Zw?oc=5\" target=\"_blank\">13 Stunden GTA gespielt: Oberösterreicher (31) fiel vom Sessel und brach sich Knochen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Kurier"
-    },
-    {
-      "id": "5c96036173f9b259",
-      "title": "Kein GTA 6 auf dem PC? Dann eben Wilder Westen: Red Dead Redemption 2 knackt Steam-Rekord - TestingBuddies",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWl0NUZ5empRS0ExeVhXZkNLZ1FmSVM2VTF0bnRIM2FEVlNIUF8yeGdJbDBmbGhydWpxZm5LOHFvZ1FLSWlNWlZuR2VpQVhWcUFwVVFJOXhuRzNRODZwa211NUJNTU9KNDExVDM3OXF3Wk8yd2I3a2d6SFBjUVJ5VGV6TmdsN1R3akhVTnI5VlUzR2w5OGlub0Z5cVo2WUw0ZThlMmtYZ2F4MWlGajEtRnB5OA?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T07:30:17+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWl0NUZ5empRS0ExeVhXZkNLZ1FmSVM2VTF0bnRIM2FEVlNIUF8yeGdJbDBmbGhydWpxZm5LOHFvZ1FLSWlNWlZuR2VpQVhWcUFwVVFJOXhuRzNRODZwa211NUJNTU9KNDExVDM3OXF3Wk8yd2I3a2d6SFBjUVJ5VGV6TmdsN1R3akhVTnI5VlUzR2w5OGlub0Z5cVo2WUw0ZThlMmtYZ2F4MWlGajEtRnB5OA?oc=5\" target=\"_blank\">Kein GTA 6 auf dem PC? Dann eben Wilder Westen: Red Dead Redemption 2 knackt Steam-Re"
-    },
-    {
-      "id": "de69fc90d6ff311f",
-      "title": "16 Stunden GTA 6 täglich: So lange braucht man für 100-prozentiges Durchspielen - Futurezone",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjFLZzFxaVdSVF9NVHhRZk5qc1VqZnQzbF91QnZ5U2h2Yk5RTmFRODJiWHl5WmlwalUwelBqRUgyc0ZTUWNWdTlOZXNfcHpLLVpZV3p5LUt4MlFoRGVUN1FVZjRGc2ViSUlrdFZBRXJST2sxU3JDVUJ4SG14ZTQ2OWt2c3Zuc2laVjh3ZjNkWDFlVXAxdW9RV1l0TdIBoAFBVV95cUxPNG1KdHdmWE45RVpoYy1CVG5Pd0hmeEFDdHdFa2RpX1F3Qlc1UklhQ1lfTGRVZ1l0MkRBeXgyX0RmeTVRb04xTUVzVTQ4Zm1ZTm16Z0FCNkNXZ3BDWnBMRVFQMXhLcGtwUkpDVE5jT1JmSVpOejNreVRWNjdfc0FyV0drYnhjRnlZMktwRVAtVTloQ2Z1VVM4UVl6UkhMYlAt?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T07:20:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjFLZzFxaVdSVF9NVHhRZk5qc1VqZnQzbF91QnZ5U2h2Yk5RTmFRODJiWHl5WmlwalUwelBqRUgyc0ZTUWNWdTlOZXNfcHpLLVpZV3p5LUt4MlFoRGVUN1FVZjRGc2ViSUlrdFZBRXJST2sxU3JDVUJ4SG14ZTQ2OWt2c3Zuc2laVjh3ZjNkWDFlVXAxdW9RV1l0TdIBoAFBVV95cUxPNG1KdHdmWE45RVpoYy1CVG5Pd0hmeEFDdHdFa2RpX1F3Qlc1UklhQ1lfTGRVZ1l0MkRBeXgyX0RmeTVRb04xTUVzVTQ4Zm1ZTm16Z0FCNkNXZ3BDWnBMRVFQMXhLcG"
-    },
-    {
-      "id": "03ab595a5ec2d48b",
-      "title": "GTA 6: Verrücktes Crossover in Aussicht? – “nehmt mein Geld” - 4P.de",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd01kU0lqV0R4MVN0NXNPQTlDcU5yZ3d3TFF6YkIyMnFSRWpJZUdFWDF6c0V2X0hDMTd1c2o3SktYMk85R2NxZGZRY2RYX1lSaW9kcExPVjlNOW10UnlaR0E5NXRxTzdXb1VyR3R2ZTlGVkVwVDdYSUtsRk5PWkJfQ2hST3U3MWE2Rk5peWFVdkVSdkVIbGNz?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T07:12:43+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNd01kU0lqV0R4MVN0NXNPQTlDcU5yZ3d3TFF6YkIyMnFSRWpJZUdFWDF6c0V2X0hDMTd1c2o3SktYMk85R2NxZGZRY2RYX1lSaW9kcExPVjlNOW10UnlaR0E5NXRxTzdXb1VyR3R2ZTlGVkVwVDdYSUtsRk5PWkJfQ2hST3U3MWE2Rk5peWFVdkVSdkVIbGNz?oc=5\" target=\"_blank\">GTA 6: Verrücktes Crossover in Aussicht? – “nehmt mein Geld”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">4P.de</font>"
-    },
-    {
-      "id": "02605751f04c3905",
-      "title": "GTA 6 Taschen-Glitch - Mit diesem neuen Exploit verdient ihr einfach schnell ordentlich Kohle - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2xXMmFJY1FBT2tmYjFWN3BGcFk0UDR4YmZ0LWtCemdKak5vOFA3bFlhTDFTbFJUS212eWx5bXZHU1ZOUlFGNDFRZVRYbHRFc3pfN3pyd29FS3VoamtONmY5akdhbGpLYVJ6OTk2ai0yTzFLZ1dGblU5RW5oaDhXUmczaVJCQQ?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T06:50:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2xXMmFJY1FBT2tmYjFWN3BGcFk0UDR4YmZ0LWtCemdKak5vOFA3bFlhTDFTbFJUS212eWx5bXZHU1ZOUlFGNDFRZVRYbHRFc3pfN3pyd29FS3VoamtONmY5akdhbGpLYVJ6OTk2ai0yTzFLZ1dGblU5RW5oaDhXUmczaVJCQQ?oc=5\" target=\"_blank\">GTA 6 Taschen-Glitch - Mit diesem neuen Exploit verdient ihr einfach schnell ordentlich Kohle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
-    },
-    {
-      "id": "e529bf9ea0b89eee",
-      "title": "GTA 6 für PC: Wartezeit sorgt für Rekord bei Red Dead Redemption 2 - WinFuture",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvVTFPSjBzMEJlbHBPTDJxbkNaT3lzOFNIMDIzSDNNOEtYLUUwNlpEZ0V1TnZFWEdPWUhaTjU4ajdDSVNnZ2I4aW9OTFJ0Zw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T06:45:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvVTFPSjBzMEJlbHBPTDJxbkNaT3lzOFNIMDIzSDNNOEtYLUUwNlpEZ0V1TnZFWEdPWUhaTjU4ajdDSVNnZ2I4aW9OTFJ0Zw?oc=5\" target=\"_blank\">GTA 6 für PC: Wartezeit sorgt für Rekord bei Red Dead Redemption 2</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">WinFuture</font>"
-    },
-    {
-      "id": "40708a207b0d4479",
-      "title": "Was kommt nach GTA 6? An diesem Spiel könnte Rockstar Games bereits arbeiten - 4P.de",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGIxdDZXS094eXF4OTgzTWZiVm9PSi1VdUl4VmE3ZkdVZ2o2Q19DVlpvaFppWTNtTF9aZnhnaldBYjh6T1pUWnZKcktFU1AxRFoweWVhVmstSkpQR3hwWFNWYjVYdGNadVpiTThULUNoRVNBZGpHeFQ1OEgyUW9zUTMxakhUdTdTVkhmclBiVFU5X0hVLVlwN25DUEVHUktkSzk0VnhoaDdfNFk?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T06:38:39+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVGIxdDZXS094eXF4OTgzTWZiVm9PSi1VdUl4VmE3ZkdVZ2o2Q19DVlpvaFppWTNtTF9aZnhnaldBYjh6T1pUWnZKcktFU1AxRFoweWVhVmstSkpQR3hwWFNWYjVYdGNadVpiTThULUNoRVNBZGpHeFQ1OEgyUW9zUTMxakhUdTdTVkhmclBiVFU5X0hVLVlwN25DUEVHUktkSzk0VnhoaDdfNFk?oc=5\" target=\"_blank\">Was kommt nach GTA 6? An diesem Spiel könnte Rockstar Games bereits arbeiten</a>&nbsp;&nbsp;<fon"
-    },
-    {
-      "id": "891187d4681d35cc",
-      "title": "Spiele im Dezember: Es gibt auch noch ein Leben nach GTA 6 - ComputerBase",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQW5wcXAwbHVuVGhodzZqYm5IX04tcDI3QjJTWXJGX2lBYzhCakxoWHJUWUxXeDFnbDl1enA0cnJwVF8tb0xFQmFoZl83QUtRanlmNGZNVnFvMHJKTjVsS1Vlelk5Vks3dW9rRHg4V0toOWNxdGF1Q0xzMjQ3Yy14R1NVNFlGS1NSOUtUQmgwQi13MlEyTmRIcEFGYmJtSW5hc1pIb2NmZ21QU2hKNFdpOXI2MXEtLUE?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T06:30:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOQW5wcXAwbHVuVGhodzZqYm5IX04tcDI3QjJTWXJGX2lBYzhCakxoWHJUWUxXeDFnbDl1enA0cnJwVF8tb0xFQmFoZl83QUtRanlmNGZNVnFvMHJKTjVsS1Vlelk5Vks3dW9rRHg4V0toOWNxdGF1Q0xzMjQ3Yy14R1NVNFlGS1NSOUtUQmgwQi13MlEyTmRIcEFGYmJtSW5hc1pIb2NmZ21QU2hKNFdpOXI2MXEtLUE?oc=5\" target=\"_blank\">Spiele im Dezember: Es gibt auch noch ein Leben nach GTA 6</a>&nbsp;&nbsp;<font "
-    },
-    {
-      "id": "8b3e3db6b72094e8",
-      "title": "Bethesda Says 'Nobody's Forcing Anybody to Build Anything They Don't Want to' Amid Focus on Major Franchises Like Fallout",
-      "link": "https://www.ign.com/articles/bethesda-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-amid-focus-on-major-franchises-like-fallout",
-      "source": "IGN",
-      "published": "2026-11-30T06:24:02+00:00",
-      "summary": "Bethesda Softworks has declared \"nobody's forcing anybody to build anything they don't want to build\" after the studio promised to deliver a range of new Fallout games earlier this year."
-    },
-    {
-      "id": "ab62e3934b661cd8",
-      "title": "GTA 6 sprengt die Grenzen von Rockstar und läuft auf der PS5 Pro mit fast 120 FPS. - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWx2NmtGV29YbW9oSEduQmtLdndWak02RDY3MExqQkIyby1id0RHakFheElwdV9rY0FPSXVyaXZOMFVHWXhwZ0g3UnhLdFFfdTJqejhGclBHRXk5UmIzV0pwMUZwSG5PZ3dKVFNBYjdobmpEbFBJVWpXYnhnd2xaZzNuWXJWNTYzOG83NnU3LWxqaXl2?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T06:21:21+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWx2NmtGV29YbW9oSEduQmtLdndWak02RDY3MExqQkIyby1id0RHakFheElwdV9rY0FPSXVyaXZOMFVHWXhwZ0g3UnhLdFFfdTJqejhGclBHRXk5UmIzV0pwMUZwSG5PZ3dKVFNBYjdobmpEbFBJVWpXYnhnd2xaZzNuWXJWNTYzOG83NnU3LWxqaXl2?oc=5\" target=\"_blank\">GTA 6 sprengt die Grenzen von Rockstar und läuft auf der PS5 Pro mit fast 120 FPS.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam"
-    },
-    {
-      "id": "af301383f8c9abfc",
-      "title": "Rockstar Games: Spieler absolviert GTA 6 in neun Tagen zu 100 Prozent - Golem",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZnhmcDQwTDFJc0FyX0tfWkwzVHk2S0p2REtaZDNTYS00RU9vdnBXTDdOdFdHOFpiYk5QcFRsTmdzaXQwRGpYWllsTUcxMkowWUplcU5iRjhsWVJkV1hGcnpoanJER2dJWmY0cnFvX3NLTjg2U3JXRTB5OHFlUFdidnQ2V3JuY3llVk9BWE90ME9mZ2xXeWRESnZhTEc3U1pieGdZQ1QwSlR4T0k3bWo2Ng?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T06:14:02+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOZnhmcDQwTDFJc0FyX0tfWkwzVHk2S0p2REtaZDNTYS00RU9vdnBXTDdOdFdHOFpiYk5QcFRsTmdzaXQwRGpYWllsTUcxMkowWUplcU5iRjhsWVJkV1hGcnpoanJER2dJWmY0cnFvX3NLTjg2U3JXRTB5OHFlUFdidnQ2V3JuY3llVk9BWE90ME9mZ2xXeWRESnZhTEc3U1pieGdZQ1QwSlR4T0k3bWo2Ng?oc=5\" target=\"_blank\">Rockstar Games: Spieler absolviert GTA 6 in neun Tagen zu 100 Prozent</a>&nbsp;&nbsp;<fon"
-    },
-    {
-      "id": "f2397353d0cebb60",
-      "title": "GTA 6: Diese eine Einstellung solltet ihr unbedingt noch vor Spielstart ändern - 4P.de",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMklURUVTc0RtUHR0Yi1WeUZ5eDRpSkw5YnNCYWg4T2stY3VmM1ZSRV8zR1VsaGxnaGhMR1hLZHI0UGVpZGNJd3l3dXVIWlFsTzNVcWlvMFJRbEE3TkhaN2Q5U3NRcVFwMFFrc1FHb1J6aXcxUmJCdFZnaG1KRHRJbzZNZlFBT2xYbnc?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T05:39:39+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPMklURUVTc0RtUHR0Yi1WeUZ5eDRpSkw5YnNCYWg4T2stY3VmM1ZSRV8zR1VsaGxnaGhMR1hLZHI0UGVpZGNJd3l3dXVIWlFsTzNVcWlvMFJRbEE3TkhaN2Q5U3NRcVFwMFFrc1FHb1J6aXcxUmJCdFZnaG1KRHRJbzZNZlFBT2xYbnc?oc=5\" target=\"_blank\">GTA 6: Diese eine Einstellung solltet ihr unbedingt noch vor Spielstart ändern</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">4P.de</font>"
-    },
-    {
-      "id": "b0447a214022a37a",
-      "title": "GTA 6-Spieler verprügelt NPC - Tage später taucht der in einer Bar wieder auf und rächt sich mit einer Klatsche: \"Next Level-Immersion\" - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT01scDZaNGktMHIxWjBaOWZHMmlBRlo4eDlJYVpYam9OS0kwcVRHaWluQ0JlaE1Hb1ctSkJ0OUtnVkRkdGxpeElfRkVHeFFST1E3SEZMSFR6b3VleFFhYVhwaE1VV2hCWUQ0blpNbm4yckJnWUZHb2VlVVd0UW00SWFIdVd6cnQ2OWRwLUlYMl9ZckpSVzl5eWZXQmthT28?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T03:00:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxPT01scDZaNGktMHIxWjBaOWZHMmlBRlo4eDlJYVpYam9OS0kwcVRHaWluQ0JlaE1Hb1ctSkJ0OUtnVkRkdGxpeElfRkVHeFFST1E3SEZMSFR6b3VleFFhYVhwaE1VV2hCWUQ0blpNbm4yckJnWUZHb2VlVVd0UW00SWFIdVd6cnQ2OWRwLUlYMl9ZckpSVzl5eWZXQmthT28?oc=5\" target=\"_blank\">GTA 6-Spieler verprügelt NPC - Tage später taucht der in einer Bar wieder auf und rächt sich mit einer Klatsche:"
-    },
-    {
-      "id": "a7802211fad2bb60",
-      "title": "Save $100 Off the Apple MacBook Neo Laptop for Black Friday, Drops Back Down to Pre-Price Hike MSRP",
-      "link": "https://www.ign.com/articles/apple-macbook-neo-laptop-deal-black-friday-2026",
-      "source": "IGN",
-      "published": "2026-11-30T02:20:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "390e151f3a7ed23c",
-      "title": "Every Current Model Apple Watch Has Dropped to New Price Lows for Black Friday",
-      "link": "https://www.ign.com/articles/best-apple-watch-deals-black-friday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-30T02:10:00+00:00",
-      "summary": "Starts at just $179 for a brand new watch."
-    },
-    {
-      "id": "ad8bdbfcbfb50e06",
-      "title": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever for Black Friday",
-      "link": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-30T02:10:00+00:00",
-      "summary": "Saving the best Black Friday OLED TV deal for after Black Friday."
-    },
-    {
-      "id": "91e0d0c8aa99492a",
-      "title": "Liberty City könnte im Rahmen einer größeren Erweiterung in GTA 6 auftauchen. - GameGPU",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnl1UHpUeUJjYkp6aDIydTBpUkhmZ1R0c0F2T09BZ0xBRzRTc250NHRlRHdsV0tWMVhSdnpsc29oOHpDb0E2VkRvb18xelFkVmRNSGdXMVdQUG8xc05WT1lGQ2tqRExCUjA1MmFUSVFZb2l3ZENiVUw4SW9TVENSblZBRTNBdjZYdXowLUdabHBtUFFJNTdBaldJTXlFUnAzc24wUw?oc=5",
-      "source": "Google News",
-      "published": "2026-11-30T00:39:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnl1UHpUeUJjYkp6aDIydTBpUkhmZ1R0c0F2T09BZ0xBRzRTc250NHRlRHdsV0tWMVhSdnpsc29oOHpDb0E2VkRvb18xelFkVmRNSGdXMVdQUG8xc05WT1lGQ2tqRExCUjA1MmFUSVFZb2l3ZENiVUw4SW9TVENSblZBRTNBdjZYdXowLUdabHBtUFFJNTdBaldJTXlFUnAzc24wUw?oc=5\" target=\"_blank\">Liberty City könnte im Rahmen einer größeren Erweiterung in GTA 6 auftauchen.</a>&nbsp;&nbsp;<font color="
-    },
-    {
-      "id": "f66ac47e6c393b12",
-      "title": "Save on Some of the Best Drones and Action Cameras During DJI's 2026 Cyber Monday Sale",
-      "link": "https://www.ign.com/articles/save-on-drones-cameras-and-more-during-djis-cyber-monday-sale",
-      "source": "IGN",
-      "published": "2026-11-30T00:16:00+00:00",
-      "summary": "Featuring Osmo Pocket 3, DJI Flip, and more."
-    },
-    {
-      "id": "bcb8248f17a8c5b4",
-      "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
-      "link": "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
-      "source": "IGN",
-      "published": "2026-11-29T23:28:22+00:00",
-      "summary": "Cary Rae Jepsen said she is ready to be a \"late-in-life gamer\" after GTA 6 helped her song, 'Run Away With Me,' find a new audience."
-    },
-    {
-      "id": "45e2a0afb90dc55e",
-      "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
-      "link": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-      "source": "PCGamer",
-      "published": "2026-11-29T23:16:08+00:00",
-      "summary": "Is it realism or is it hard mode?"
-    },
-    {
-      "id": "194305c3ddb92f1c",
-      "title": "Wireless gaming fans can grab the HyperX - Cloud III at its lowest Best Buy price ever — $85 off for Black Friday",
-      "link": "https://www.ign.com/articles/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal",
-      "source": "IGN",
-      "published": "2026-11-29T22:20:00+00:00",
-      "summary": "Save $85 on the HyperX Cloud III S Wireless Gaming Headset at Best Buy this Cyber Monday, with up to 200 hours of battery life and a record-low price after Black Friday."
-    },
-    {
-      "id": "87856a90f96509bc",
-      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-      "link": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-      "source": "IGN",
-      "published": "2026-11-29T22:05:00+00:00",
-      "summary": "Worth it for Grand Theft Auto 6."
-    },
-    {
-      "id": "76447255e3b681cf",
-      "title": "GTA-6-Grafikvergleich: Trailer und Retail-Version - NeoTeo",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR0o2LUdEczdYWTZYR0NWR3FuRGVYREVMNENNeW9lUmVUSnM3OTY0dDBsb1NseW9RYUFiMm83T285QmUwZGpmeEY2LWVfMGdmWTg2bXlqRGxXZmJpZXRnM3g0YThjQmRIU1ZSeWJVTHUwTXlQZkc0QVZmeXBfQnk2TXd3?oc=5",
-      "source": "Google News",
-      "published": "2026-11-29T22:03:35+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxNR0o2LUdEczdYWTZYR0NWR3FuRGVYREVMNENNeW9lUmVUSnM3OTY0dDBsb1NseW9RYUFiMm83T285QmUwZGpmeEY2LWVfMGdmWTg2bXlqRGxXZmJpZXRnM3g0YThjQmRIU1ZSeWJVTHUwTXlQZkc0QVZmeXBfQnk2TXd3?oc=5\" target=\"_blank\">GTA-6-Grafikvergleich: Trailer und Retail-Version</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeoTeo</font>"
     }
   ]
 }
