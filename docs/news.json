@@ -1,14 +1,286 @@
 {
-  "updated_at": "2026-12-04T14:07:59.433615+00:00",
+  "updated_at": "2026-12-04T22:14:27.281384+00:00",
   "count": 150,
   "items": [
     {
+      "id": "c3bef5aeb0a2518a",
+      "title": "Rockstar Games und CircoLoco Records haben das GTA 6-Themenalbum Vice City Dreamin' angekündigt. - GameGPU",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnFOaFYxX2NReUlVSTFuRm1IVzM0Q2tVeTFXeGw1bkNEUjNNVkpUNFhieFcxbmhRUDJtclM3cFBEUDUtRGRVNjRwZU5zTl9MMWhqWXNuekUzdGVMRC0tRTBSWGpRZTF1YXdWQktFNXY0NTAyZFpCeHFXaDdWcTJneVhOdzBfZzZtT1RXYnk3UHNZNW5iU24wWkFUT2lRNmxXOUxzSnRCWm8yWEgzQ2lGV0F5b2FQSkZmN0VGSTFBSTdGUUg4WjJpMWZ1NDE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T21:48:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNNnFOaFYxX2NReUlVSTFuRm1IVzM0Q2tVeTFXeGw1bkNEUjNNVkpUNFhieFcxbmhRUDJtclM3cFBEUDUtRGRVNjRwZU5zTl9MMWhqWXNuekUzdGVMRC0tRTBSWGpRZTF1YXdWQktFNXY0NTAyZFpCeHFXaDdWcTJneVhOdzBfZzZtT1RXYnk3UHNZNW5iU24wWkFUT2lRNmxXOUxzSnRCWm8yWEgzQ2lGV0F5b2FQSkZmN0VGSTFBSTdGUUg4WjJpMWZ1NDE?oc=5\" target=\"_blank\">Rockstar Games und CircoLoco Records haben das GTA 6"
+    },
+    {
+      "id": "f555a7a2a4a2baa4",
+      "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings",
+      "link": "https://www.ign.com/articles/first-trailer-for-spider-man-beyond-the-spider-verse-showing-in-certain-spider-man-brand-new-day-screenings",
+      "source": "IGN",
+      "published": "2026-12-04T21:29:56+00:00",
+      "summary": "The first official trailer for Spider-Man: Beyond the Spider-Verse is set to show in select theaters and IMAX screenings of Spider-Man: Brand New Day’s theatrical re-release."
+    },
+    {
+      "id": "eb2eef6f6114a3ac",
+      "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+      "link": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+      "source": "IGN",
+      "published": "2026-12-04T21:15:28+00:00",
+      "summary": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions."
+    },
+    {
+      "id": "a5b2dc799cf32c68",
+      "title": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
+      "link": "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
+      "source": "IGN",
+      "published": "2026-12-04T20:36:33+00:00",
+      "summary": "Italian luxury streetwear brand GCDS is bringing the heat this winter with a special capsule collection in celebration of Pokémon’s 30th anniversary."
+    },
+    {
+      "id": "0510bc81a15fe91e",
+      "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
+      "link": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
+      "source": "IGN",
+      "published": "2026-12-04T20:30:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "a22a4587c644f493",
+      "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
+      "link": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
+      "source": "IGN",
+      "published": "2026-12-04T20:17:04+00:00",
+      "summary": "Epic Games has officially confirmed Extended Treasure Hours after Fortnite players begged for higher drop rates for the elusive Pirate Token."
+    },
+    {
+      "id": "f9b328cec8812287",
+      "title": "Hasbro Recreates the Iconic Sky Hawk Vehicle for G.I. Joe: Classified Series",
+      "link": "https://www.ign.com/articles/hasbro-recreates-the-iconic-sky-hawk-vehicle-for-gi-joe-classified-series",
+      "source": "IGN",
+      "published": "2026-12-04T20:15:00+00:00",
+      "summary": "One of the most iconic toys of 1984 is making a comeback, as Hasbro adds the Sky Hawk vehicle to the long-running G.I. Joe: Classified Series line."
+    },
+    {
+      "id": "6239c255a2fab285",
+      "title": "GTA 6: Cool Dog finden – so entdeckt ihr ein Geheimnis und bekommt Gratis-Kohle - 4P.de",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWlpXNFFNY0J3azJZN19SQ085UVZWTTBFMHY2WlQwY09mMHRzXzFZbV9LRHZTMzlyaV9aay10TWFDZmNhTlRzRHdsck9Pc2JYeFVUTWY2ZmNnenFFdUhYckYyLVVIcERISHRVUU1SekFBQmlrTUpyZjhocFFITENYM3BB?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T19:51:29+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQWlpXNFFNY0J3azJZN19SQ085UVZWTTBFMHY2WlQwY09mMHRzXzFZbV9LRHZTMzlyaV9aay10TWFDZmNhTlRzRHdsck9Pc2JYeFVUTWY2ZmNnenFFdUhYckYyLVVIcERISHRVUU1SekFBQmlrTUpyZjhocFFITENYM3BB?oc=5\" target=\"_blank\">GTA 6: Cool Dog finden – so entdeckt ihr ein Geheimnis und bekommt Gratis-Kohle</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">4P.de</font>"
+    },
+    {
+      "id": "6c9507109c9776c9",
+      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
+      "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
+      "source": "IGN",
+      "published": "2026-12-04T19:30:00+00:00",
+      "summary": "Get two years for 70% off."
+    },
+    {
+      "id": "0b551e25ef2eca36",
+      "title": "The Eureka Ergonomic Black Friday / Cyber Monday Sale Ends December 6",
+      "link": "https://www.ign.com/articles/the-eureka-ergonomic-black-friday-cyber-monday-sale-ends-december-6",
+      "source": "IGN",
+      "published": "2026-12-04T19:30:00+00:00",
+      "summary": "Professional office or gamer vibes? The choice is yours."
+    },
+    {
+      "id": "aff5abe26ecac97f",
+      "title": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "link": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "source": "Eurogamer",
+      "published": "2026-12-04T19:12:30+00:00",
+      "summary": "<img src=\"https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p><a href=\"https://www.eurogamer.net/gta-6-walkthrough\">GTA 6</a> players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting s"
+    },
+    {
+      "id": "af0c5a72880c2d3e",
+      "title": "Save 20% Off the Most Impressive LEGO Pokémon Set Ever Produced Just in Time for the Holidays",
+      "link": "https://www.ign.com/articles/lego-pokemon-venusaur-charizard-blastoise-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-04T19:05:00+00:00",
+      "summary": "This Cyber Monday deal is back for one last hurrah."
+    },
+    {
+      "id": "63da68284c49c2ec",
+      "title": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
+      "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+      "source": "IGN",
+      "published": "2026-12-04T19:00:00+00:00",
+      "summary": "Lowest price ever."
+    },
+    {
+      "id": "b699d55c8dd1b183",
+      "title": "Today’s Best Deals: AirPods 5, PS5 DualSense Controllers, and Magic:The Gathering",
+      "link": "https://www.ign.com/articles/best-deals-for-december-4-2026",
+      "source": "IGN",
+      "published": "2026-12-04T19:00:00+00:00",
+      "summary": "Black Friday and Cyber Monday may be over, but the savings just got better."
+    },
+    {
+      "id": "cd5d27d8bbf4dc81",
+      "title": "Denis Villeneuve Prays Dunesday Will Be a 'Celebration of Cinema' After Dune: Part 3's Release Date Was Crashed by Avengers: Doomsday",
+      "link": "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday",
+      "source": "IGN",
+      "published": "2026-12-04T18:51:33+00:00",
+      "summary": "Director Denis Villeneuve has made peace with Dune: Part 3 sharing a release date with Marvel's Avengers: Doomsday, saying he's at least hoping that the \"weekend will be a celebration of cinema.\""
+    },
+    {
+      "id": "3a7793ad74e995ae",
+      "title": "GTA 6 - 100 Prozent-Checkliste: Alle Aufgaben, die ihr für die 100% machen müsst - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6cnZqM3pxbGthZDJBemZMSWFDWHVtUjdVRmwwZUZHeHViclN3dVE2Y1k0M3lvMHpISEhVbnBQQ2RwWnowZkZ1OFZPaEc4ZlNQb2dtSkZ1TGR4dHkxU0FVTlktMk5acnBjQy1CbWhraTN3RzhqQUkycGpPbXI?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T18:20:47+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFB6cnZqM3pxbGthZDJBemZMSWFDWHVtUjdVRmwwZUZHeHViclN3dVE2Y1k0M3lvMHpISEhVbnBQQ2RwWnowZkZ1OFZPaEc4ZlNQb2dtSkZ1TGR4dHkxU0FVTlktMk5acnBjQy1CbWhraTN3RzhqQUkycGpPbXI?oc=5\" target=\"_blank\">GTA 6 - 100 Prozent-Checkliste: Alle Aufgaben, die ihr für die 100% machen müsst</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
+      "id": "d302a2bdb352f8b5",
+      "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+      "link": "https://www.ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-04T18:10:00+00:00",
+      "summary": "The speaker is in pristine condition with the exact same warranty as buying new."
+    },
+    {
+      "id": "5b2a286a0ee5fb06",
+      "title": "Last Chance to Save on These Samsung Nintendo Switch 2 Memory Card Deals During Cyber Week",
+      "link": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-cyber-monday-2026",
+      "source": "IGN",
+      "published": "2026-12-04T18:00:00+00:00",
+      "summary": "You will need extra storage space for your Switch 2 eventually, so get it while it's on sale."
+    },
+    {
+      "id": "1c5cf29eb7b594de",
+      "title": "GTA 6: Diese 3 Dinge sind nach Kapitel 4 für immer weg - letzte Mission, Point of no Return und verpassbare Quests - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlhLM1JLQzBjcmtfZ2FoSzFnelpnZGdJSk12OThrQmprOFgyZjg2dlBkXzJKdHFTa1dWYW5HVlBtdmVrWkhranN1NEN1T3pYZW1aRkRpOVJ5aFZGczRFRS1XN0tENXFEbGVrQVZ3YXJ6TVVFS1FCa0NsendreUx4ay11al94X0FE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T18:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdlhLM1JLQzBjcmtfZ2FoSzFnelpnZGdJSk12OThrQmprOFgyZjg2dlBkXzJKdHFTa1dWYW5HVlBtdmVrWkhranN1NEN1T3pYZW1aRkRpOVJ5aFZGczRFRS1XN0tENXFEbGVrQVZ3YXJ6TVVFS1FCa0NsendreUx4ay11al94X0FE?oc=5\" target=\"_blank\">GTA 6: Diese 3 Dinge sind nach Kapitel 4 für immer weg - letzte Mission, Point of no Return und verpassbare Quests</a>&nbsp;&nbsp;<font color=\""
+    },
+    {
+      "id": "c2882e4a2898a8e9",
+      "title": "Militante Veganerin: „GTA 6 verkörpert die Gewalt gegen Tiere“ - BILD",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExIWEdieW93S2lVQzlLM1FTRU5sOWt0TDYzNEpvMGt2MDJPVkQ3Yjk2WVpSbFBjcnFNa21PUlFRbG54MXBoM1ltRlFNeUFTanU0WVM0LUVMbkdJaWM3UDUyaXZVYi02V092RWtaTmpld2pwWWpjMm5SUkxRY1U1cExydW9ncnQ3dFJERm1oSEJnOThCZ2NKdC1JaVhRdC02T2E1ODFfS293bnRjaDZ5UHFycjA2VDRVMTQ0RDJUZFFKVU0zY1BaUHN1dw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T17:59:39+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExIWEdieW93S2lVQzlLM1FTRU5sOWt0TDYzNEpvMGt2MDJPVkQ3Yjk2WVpSbFBjcnFNa21PUlFRbG54MXBoM1ltRlFNeUFTanU0WVM0LUVMbkdJaWM3UDUyaXZVYi02V092RWtaTmpld2pwWWpjMm5SUkxRY1U1cExydW9ncnQ3dFJERm1oSEJnOThCZ2NKdC1JaVhRdC02T2E1ODFfS293bnRjaDZ5UHFycjA2VDRVMTQ0RDJUZFFKVU0zY1BaUHN1dw?oc=5\" target=\"_blank\">Militante Veganerin: „GTA 6 verkörpert die Gewalt geg"
+    },
+    {
+      "id": "9cf72169ea0a9dfb",
+      "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
+      "link": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
+      "source": "IGN",
+      "published": "2026-12-04T17:45:00+00:00",
+      "summary": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible."
+    },
+    {
+      "id": "2c6e76bef360f77b",
+      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
+      "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-04T17:45:00+00:00",
+      "summary": "Catch up on the complete first season of Avatar: Seven Havens."
+    },
+    {
+      "id": "971ed1c9f679629a",
+      "title": "GTA 6 PC Release Date: Everything We Know So Far",
+      "link": "https://www.ign.com/articles/gta-6-pc-release-date",
+      "source": "IGN",
+      "published": "2026-12-04T17:09:27+00:00",
+      "summary": "GTA 6 is out on PS5 and Xbox, but PC players are still waiting: What Rockstar has said, what history suggests and when a PC version could arrive."
+    },
+    {
+      "id": "5284df47a28dc92d",
+      "title": "Sorry, GTA 6! Aber mein Wochenende gehört dem neuen Remaster eines 28 Jahre alten Klassikers - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OUWp6b3MtR3BTVllsOFpRclVHd3k1eHQ4NVFuSzlrUnhnUzlKaUdKSUhlYkxvUlo0TFYwRWVRYmY3ZmplN0RxeHExb3dCWHBlSmF5V1BUUHVjQXJicGU4YUt6aG0wbUhJRS10U2lURDRFTHRJQlJoRHRn?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9OUWp6b3MtR3BTVllsOFpRclVHd3k1eHQ4NVFuSzlrUnhnUzlKaUdKSUhlYkxvUlo0TFYwRWVRYmY3ZmplN0RxeHExb3dCWHBlSmF5V1BUUHVjQXJicGU4YUt6aG0wbUhJRS10U2lURDRFTHRJQlJoRHRn?oc=5\" target=\"_blank\">Sorry, GTA 6! Aber mein Wochenende gehört dem neuen Remaster eines 28 Jahre alten Klassikers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
+      "id": "8abf46a38d1ded0a",
+      "title": "Tony Gilroy Reveals the Star Wars Filming Technique He Lent to Behemoth!",
+      "link": "https://www.ign.com/articles/star-wars-andor-tony-gilroy-behemoth-filming-technique",
+      "source": "IGN",
+      "published": "2026-12-04T17:00:00+00:00",
+      "summary": "Tony Gilroy reveals how the no-storyboard technique he used on Andor shaped Behemoth!, from writing the music first to staging Pedro Pascal's toothbrush heist."
+    },
+    {
+      "id": "ffdeec371db9c0de",
+      "title": "WoW Forever Gets Pirate Raid Teaser — Check Out a First Look",
+      "link": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
+      "source": "IGN",
+      "published": "2026-12-04T16:56:31+00:00",
+      "summary": "WoW Forever's raids don't open until December 9, but Blizzard has already teased the first post-launch raid that'll be added to the game, and it seems to be all about pirates. Check out a first look."
+    },
+    {
+      "id": "4880d9bc7cca5507",
+      "title": "Marvel's Wolverine Update Adds Expanded Combat Options, New Suit, Nightmare Trials, and More",
+      "link": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
+      "source": "IGN",
+      "published": "2026-12-04T16:47:18+00:00",
+      "summary": "Marvel's Wolverine just got a free new update, revealing a new suit, a permadeath mode, and even \"expanded combat\" options."
+    },
+    {
+      "id": "c2546603b4026d35",
+      "title": "Welche 70 Muscle Cars in GTA 6 lohnen sich – und wo stecken die stärksten V8-Boliden - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUUhEYWc3VWZWMmF3N2NsRjcyZ2NSQ0hVc1pNQVN0dGhTdFg5c2dKYWxZUkFURmF4ZVJqb0h2ajdTdzE3VExHa2dUb0NnNzNlSXZhUDVTWTZBSmROb0lNRFJIU1hKWXNFdGlzbUVObHp6c3lGQW9lR29iUDNwZzcxeVVCaE1JREhTLVBXNDZ4LTk?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T16:07:10+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQUUhEYWc3VWZWMmF3N2NsRjcyZ2NSQ0hVc1pNQVN0dGhTdFg5c2dKYWxZUkFURmF4ZVJqb0h2ajdTdzE3VExHa2dUb0NnNzNlSXZhUDVTWTZBSmROb0lNRFJIU1hKWXNFdGlzbUVObHp6c3lGQW9lR29iUDNwZzcxeVVCaE1JREhTLVBXNDZ4LTk?oc=5\" target=\"_blank\">Welche 70 Muscle Cars in GTA 6 lohnen sich – und wo stecken die stärksten V8-Boliden</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer."
+    },
+    {
+      "id": "a8c5dc7b8ea13584",
+      "title": "Dieses geheime Gadget in GTA 6 habt ihr bestimmt noch nicht im Inventar - Giga",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzYxNEVLa1hsUmIwZU5Ud2xjbnJ5VDBMLWtPY0ZwVjFnREl1a0lLckNvbmVZQXJ4N2o5MFpyNDY2cTlIOFFPODFlQWR4U3NnQ1ZSSFJrTjdGU25XYnVRZG9iZkkxR0hCQjYyd1BWXzJHRHNtR2JRREFkdDFORkg4ZVJTRkcyR3Y4MGJKQTFPanliaEY1TE05cGFsbTl5WTNsTnNYYzBwV1E0ZXE0ZVlkc3dlNms2OVFJNlgzNWxobUVjV3M?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T15:32:41+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMzYxNEVLa1hsUmIwZU5Ud2xjbnJ5VDBMLWtPY0ZwVjFnREl1a0lLckNvbmVZQXJ4N2o5MFpyNDY2cTlIOFFPODFlQWR4U3NnQ1ZSSFJrTjdGU25XYnVRZG9iZkkxR0hCQjYyd1BWXzJHRHNtR2JRREFkdDFORkg4ZVJTRkcyR3Y4MGJKQTFPanliaEY1TE05cGFsbTl5WTNsTnNYYzBwV1E0ZXE0ZVlkc3dlNms2OVFJNlgzNWxobUVjV3M?oc=5\" target=\"_blank\">Dieses geheime Gadget in GTA 6 habt ihr bestimmt noch nicht im I"
+    },
+    {
+      "id": "d9f00c1919b9b4fa",
+      "title": "Ich habe meine größte Enttäuschung in GTA 6 gefunden und gerade von Rockstar wiegt sie richtig schwer - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQy1vUlNiZlQzTTA5WFRKU1g2dVVBczJvcjlsUXkzM3NuMUtDN1gwdVZmOVB0al9Hc005QTdla0p3eGpfcERjTlVoMXhXZnowQWttSW4xNmNmUnMwanBRQTFaaFhnMzlEMlhEemthUW44Uk9WcWlTdnlGa003OUx4U0pCZTd0ZUpCLWQxc2g1N2l6bGRGR1RNUktaTm1xY2k2YmJXeEo5UXBSSWx5V2hwYzF5bVdmNE5oSDJEM0ZEQjJVUXAwTFN5SFJlbWpFa1gxVGxFTTF1RWZhb2hCSFNfUXRhdw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T15:16:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQy1vUlNiZlQzTTA5WFRKU1g2dVVBczJvcjlsUXkzM3NuMUtDN1gwdVZmOVB0al9Hc005QTdla0p3eGpfcERjTlVoMXhXZnowQWttSW4xNmNmUnMwanBRQTFaaFhnMzlEMlhEemthUW44Uk9WcWlTdnlGa003OUx4U0pCZTd0ZUpCLWQxc2g1N2l6bGRGR1RNUktaTm1xY2k2YmJXeEo5UXBSSWx5V2hwYzF5bVdmNE5oSDJEM0ZEQjJVUXAwTFN5SFJlbWpFa1gxVGxFTTF1RWZhb2hCSFNfUXRhdw?oc=5\" target=\"_blank\">Ich habe meine größte"
+    },
+    {
+      "id": "4b73475336b0d8ee",
+      "title": "GTA 6: Ihr dachtet, Jasons erstes Auto ist für immer verloren? Hier bekommt ihr es wieder - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOHR0ZndwWThpMjE2MGtSVDl1WXJuMU5wQ0Z0UzEzZm1wNXRsRDNJMkJnT3I4VnQ0djRWVnFUV0REZGlhVEdZV01HaW9aQ0lOM1VQOTN3TjZMbWVBdGpVZzhxZGo3MmhOd0YyR2lNdk1yajBydlh5SFQxQnViY01SdkY4N292dWM?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T15:10:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOOHR0ZndwWThpMjE2MGtSVDl1WXJuMU5wQ0Z0UzEzZm1wNXRsRDNJMkJnT3I4VnQ0djRWVnFUV0REZGlhVEdZV01HaW9aQ0lOM1VQOTN3TjZMbWVBdGpVZzhxZGo3MmhOd0YyR2lNdk1yajBydlh5SFQxQnViY01SdkY4N292dWM?oc=5\" target=\"_blank\">GTA 6: Ihr dachtet, Jasons erstes Auto ist für immer verloren? Hier bekommt ihr es wieder</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
+      "id": "bf221832078df3c8",
+      "title": "Kein Red Dead Redemption 2 in GTA 6: Als Pferde-Fans blutet uns hier das Herz - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONW1Ed28zS1JkbTR2MDNrQ2xBVlhsWmlnZXZZYklZdXJhNXh5LW16Z2ZyYTQ3VUVYMU5wY1lzZllzR1RNeXdyNWU0cHljbGZBMjRxa0pmSnhMdkdyc0NhdkF5VDVwVlA1YjFYX3N5bTVVRWxjQ3RwNUdMYjgtcHFPenlvRXVNNGQ2cUxxZmtGb2diTUdiQVNCeHNtSkFabFpDaG5WbTVWYS0temhMMkhFR0JKTm5LTjVnSHlr?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T15:02:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxONW1Ed28zS1JkbTR2MDNrQ2xBVlhsWmlnZXZZYklZdXJhNXh5LW16Z2ZyYTQ3VUVYMU5wY1lzZllzR1RNeXdyNWU0cHljbGZBMjRxa0pmSnhMdkdyc0NhdkF5VDVwVlA1YjFYX3N5bTVVRWxjQ3RwNUdMYjgtcHFPenlvRXVNNGQ2cUxxZmtGb2diTUdiQVNCeHNtSkFabFpDaG5WbTVWYS0temhMMkhFR0JKTm5LTjVnSHlr?oc=5\" target=\"_blank\">Kein Red Dead Redemption 2 in GTA 6: Als Pferde-Fans blutet uns hier das He"
+    },
+    {
+      "id": "e2aea652c23d8f6a",
+      "title": "Mythos „lebendige Stadt“ in GTA 6: Was hinter den 33.000 NPCs steckt – PlayFront-Interview - PlayFront",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXkxNFRLUWpPb0FOdEJRbGZUbjExZ2hJMkRWckFCOUhIdXNPQmNzZ25JUGQybC1hYmh5ZXdEVGQ1WUgzUndsU3dRU2dSYVRLNmZYQlNyN193Tmo1RFkyUUxWcTBrbEVpbXhrUXQ4a1Z2SnpLRTNTZTBKU1ZydGx2THctTFFVenFlNm13QmI5bERjMEU0Y29lNEpvaWVwcENpVmctSzRWS2lSUQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T15:00:14+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXkxNFRLUWpPb0FOdEJRbGZUbjExZ2hJMkRWckFCOUhIdXNPQmNzZ25JUGQybC1hYmh5ZXdEVGQ1WUgzUndsU3dRU2dSYVRLNmZYQlNyN193Tmo1RFkyUUxWcTBrbEVpbXhrUXQ4a1Z2SnpLRTNTZTBKU1ZydGx2THctTFFVenFlNm13QmI5bERjMEU0Y29lNEpvaWVwcENpVmctSzRWS2lSUQ?oc=5\" target=\"_blank\">Mythos „lebendige Stadt“ in GTA 6: Was hinter den 33.000 NPCs steckt – PlayFront-Interview</a>&nb"
+    },
+    {
+      "id": "01a9564f08779b44",
+      "title": "Fehlzeiten und übermüdetete Schüler - \"Anlass zur Sorge\" an Schule nach GTA-6-Release - SWR",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmlLVUJKbTYtQVN1bjlBRzlvYjJGc1pLeTNSQ01pcF9pd1pBS3pqaDRTeG9qdUdlY0NiUFVydjdyNTEtT1dmSUJXQnIzWnpzNjh2UXpJcWpZaVJTM3hwVlpxcnBSM2R0QjVVT1d2VHdGdXgxRWJuNGJVTUFlTTg1U0lwQmx4SVNCcWNmZ1E5RXE5WTVpTjhoODVyOHg3ZGJ0cVljZTUxMHRaWlFvTG5UMTd5aWFBYVBlSDdMR3R0U1BLZXU0VlE?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T15:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmlLVUJKbTYtQVN1bjlBRzlvYjJGc1pLeTNSQ01pcF9pd1pBS3pqaDRTeG9qdUdlY0NiUFVydjdyNTEtT1dmSUJXQnIzWnpzNjh2UXpJcWpZaVJTM3hwVlpxcnBSM2R0QjVVT1d2VHdGdXgxRWJuNGJVTUFlTTg1U0lwQmx4SVNCcWNmZ1E5RXE5WTVpTjhoODVyOHg3ZGJ0cVljZTUxMHRaWlFvTG5UMTd5aWFBYVBlSDdMR3R0U1BLZXU0VlE?oc=5\" target=\"_blank\">Fehlzeiten und übermüdetete Schüler - \"Anlass zur Sorge\" an "
+    },
+    {
       "id": "d3e64898a1be30df",
-      "title": "GTA 6 Uhren verkaufen - ob das geht und warum der Schmuck nützlicher ist, als ihr denkt - GamePro",
+      "title": "GTA 6: Uhren verkaufen - ob das geht und warum der Schmuck nützlicher ist, als ihr denkt - GamePro",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNjRMc0psTGJzYWV5MHlFUDh4Q2FKY0c2WmQ0bnlacHVfdVltXzVjdm5ENDFaY2dFLXNhUC01X2daZnBONTNGWHBobkFaNnZKaFN6amxycjdqb0pWbEhKNmg1Q2ZISkJaVzdYRkFHVFFzMUU?oc=5",
       "source": "Google News",
       "published": "2026-12-04T13:50:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNjRMc0psTGJzYWV5MHlFUDh4Q2FKY0c2WmQ0bnlacHVfdVltXzVjdm5ENDFaY2dFLXNhUC01X2daZnBONTNGWHBobkFaNnZKaFN6amxycjdqb0pWbEhKNmg1Q2ZISkJaVzdYRkFHVFFzMUU?oc=5\" target=\"_blank\">GTA 6 Uhren verkaufen - ob das geht und warum der Schmuck nützlicher ist, als ihr denkt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBWNjRMc0psTGJzYWV5MHlFUDh4Q2FKY0c2WmQ0bnlacHVfdVltXzVjdm5ENDFaY2dFLXNhUC01X2daZnBONTNGWHBobkFaNnZKaFN6amxycjdqb0pWbEhKNmg1Q2ZISkJaVzdYRkFHVFFzMUU?oc=5\" target=\"_blank\">GTA 6: Uhren verkaufen - ob das geht und warum der Schmuck nützlicher ist, als ihr denkt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
     },
     {
       "id": "ee7e3d8fd988d98a",
@@ -27,12 +299,12 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQM3kwYm9VRzY4bnlIRHEzUkdBSDhsZnB1VHRxbXJ1Nk1sRHlKT1dQWGxad2FOOXFjOHVwandILVFzd1lyVWQyUnpGMDB1OHI5cFdRY05XYjZpT1VPdlR6Uzh0cHBpUGhLMUNRSUU0ZnlKYUxaRUx2UnJ6QnFaZThycHBMRzI1R1NESnZRUG1SQkxzUjVsRTFVOXdOMA?oc=5\" target=\"_blank\">Detailwahn in GTA 6: Zombie-Minispiel entfacht große Debatte um Mieten und neue Horror-DLCs</a>&nbsp;&nbsp;<font colo"
     },
     {
-      "id": "c2882e4a2898a8e9",
-      "title": "Reality-News: Militante Veganerin: „GTA 6 verkörpert die Gewalt gegen Tiere“ - BILD",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExIWEdieW93S2lVQzlLM1FTRU5sOWt0TDYzNEpvMGt2MDJPVkQ3Yjk2WVpSbFBjcnFNa21PUlFRbG54MXBoM1ltRlFNeUFTanU0WVM0LUVMbkdJaWM3UDUyaXZVYi02V092RWtaTmpld2pwWWpjMm5SUkxRY1U1cExydW9ncnQ3dFJERm1oSEJnOThCZ2NKdC1JaVhRdC02T2E1ODFfS293bnRjaDZ5UHFycjA2VDRVMTQ0RDJUZFFKVU0zY1BaUHN1dw?oc=5",
+      "id": "e723c88bc768f2a1",
+      "title": "GTA 6 DLC: Alle Infos und Hinweise zu möglichen Story- und Singleplayer-Erweiterungen - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2tzZTVfVGtMMDhEbmIwX0FEQm5ITFBDaTZvWjZJQ2x4bVJGSFpJeHUzcnhQcjFiY3JWOENucTZCS0JXZ29sV05LVFpLYUY3WUJFUzBJN0t3WkNDUko0NlFGb2JPVnVCU0dqSGRQaWJ1WXlmQVVjeHplQ0FIMWluWUxPdw?oc=5",
       "source": "Google News",
-      "published": "2026-12-04T13:29:14+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExIWEdieW93S2lVQzlLM1FTRU5sOWt0TDYzNEpvMGt2MDJPVkQ3Yjk2WVpSbFBjcnFNa21PUlFRbG54MXBoM1ltRlFNeUFTanU0WVM0LUVMbkdJaWM3UDUyaXZVYi02V092RWtaTmpld2pwWWpjMm5SUkxRY1U1cExydW9ncnQ3dFJERm1oSEJnOThCZ2NKdC1JaVhRdC02T2E1ODFfS293bnRjaDZ5UHFycjA2VDRVMTQ0RDJUZFFKVU0zY1BaUHN1dw?oc=5\" target=\"_blank\">Reality-News: Militante Veganerin: „GTA 6 verkörpert "
+      "published": "2026-12-04T13:30:23+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQS2tzZTVfVGtMMDhEbmIwX0FEQm5ITFBDaTZvWjZJQ2x4bVJGSFpJeHUzcnhQcjFiY3JWOENucTZCS0JXZ29sV05LVFpLYUY3WUJFUzBJN0t3WkNDUko0NlFGb2JPVnVCU0dqSGRQaWJ1WXlmQVVjeHplQ0FIMWluWUxPdw?oc=5\" target=\"_blank\">GTA 6 DLC: Alle Infos und Hinweise zu möglichen Story- und Singleplayer-Erweiterungen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
     },
     {
       "id": "07a25308181bd8da",
@@ -60,11 +332,11 @@
     },
     {
       "id": "daaf42545dcf925f",
-      "title": "GTA 6 auf PC: Take-Two lässt nun auch Xbox-Projekte sperren - PC Games Hardware",
+      "title": "GTA 6: Take-Two lässt fast 14.000 PC-Port-Repositorys auf GitHub sperren - PC Games Hardware",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTJXREtEWTBmRUxxTUR5QjhwOERjMHdLLVlWOEViUS1EaThIQ0ZFMENXZ2pIaVhzcnhrUWJWVDZzT2xHeWpWcTVUbmdZTk9DM0g4NDJSUVVjT2J3UFhQQi1LVlVaMURJNVZjOHprcWZVVHRpVE81ZVI1LTd1R1loSGhhNUhDcEE5VUQwc2M2VkRvcW93U0N4ekJXNlloanJudGhVcW5xS05vQQ?oc=5",
       "source": "Google News",
       "published": "2026-12-04T13:00:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTJXREtEWTBmRUxxTUR5QjhwOERjMHdLLVlWOEViUS1EaThIQ0ZFMENXZ2pIaVhzcnhrUWJWVDZzT2xHeWpWcTVUbmdZTk9DM0g4NDJSUVVjT2J3UFhQQi1LVlVaMURJNVZjOHprcWZVVHRpVE81ZVI1LTd1R1loSGhhNUhDcEE5VUQwc2M2VkRvcW93U0N4ekJXNlloanJudGhVcW5xS05vQQ?oc=5\" target=\"_blank\">GTA 6 auf PC: Take-Two lässt nun auch Xbox-Projekte sperren</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">"
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTJXREtEWTBmRUxxTUR5QjhwOERjMHdLLVlWOEViUS1EaThIQ0ZFMENXZ2pIaVhzcnhrUWJWVDZzT2xHeWpWcTVUbmdZTk9DM0g4NDJSUVVjT2J3UFhQQi1LVlVaMURJNVZjOHprcWZVVHRpVE81ZVI1LTd1R1loSGhhNUhDcEE5VUQwc2M2VkRvcW93U0N4ekJXNlloanJudGhVcW5xS05vQQ?oc=5\" target=\"_blank\">GTA 6: Take-Two lässt fast 14.000 PC-Port-Repositorys auf GitHub sperren</a>&nbsp;&nbsp;<font col"
     },
     {
       "id": "d60ba098e6b22e42",
@@ -156,7 +428,7 @@
     },
     {
       "id": "a7f36087269521f2",
-      "title": "Wegen GTA 6? Sony schon wieder mit PS5-Update - PCGH",
+      "title": "Wegen GTA 6? Sony schon wieder mit PS5-Update - PC Games Hardware",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOHdlZDhLZDA2SkoyT2dYdVBmdHpIdXlkYWZ5eE1TQXBUTFpqdWVNamFDMWh4RmNUcnBQWkxzWFMwT1p1d18wUzQ3SXJLTV9MdHRVX0NzQmxYUXlscHFMZjFteTZfSDNfM0hFXzNtbDRqUy1vdWNieWhzRTFJaEFiUjZkLXl3V29Oa0M3anhIcVJUb3BjcG5LZWxoVjNfcDZsRUxNUTdWT2tQUDhvdV94WFBuSFJNV0IwS3p3TUZZT1o5QklvUm5PX24zVkM0dk9iN0xvcHdn?oc=5",
       "source": "Google News",
       "published": "2026-12-04T11:15:00+00:00",
@@ -169,14 +441,6 @@
       "source": "IGN",
       "published": "2026-12-04T11:09:55+00:00",
       "summary": "The house from Home Alone will be available in the Disney Dreamlight Valley store very soon."
-    },
-    {
-      "id": "01a9564f08779b44",
-      "title": "Fehlzeiten und übermüdetete Schüler - \"Anlass zur Sorge\" an Schule nach GTA-6-Release - SWR",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmlLVUJKbTYtQVN1bjlBRzlvYjJGc1pLeTNSQ01pcF9pd1pBS3pqaDRTeG9qdUdlY0NiUFVydjdyNTEtT1dmSUJXQnIzWnpzNjh2UXpJcWpZaVJTM3hwVlpxcnBSM2R0QjVVT1d2VHdGdXgxRWJuNGJVTUFlTTg1U0lwQmx4SVNCcWNmZ1E5RXE5WTVpTjhoODVyOHg3ZGJ0cVljZTUxMHRaWlFvTG5UMTd5aWFBYVBlSDdMR3R0U1BLZXU0VlE?oc=5",
-      "source": "Google News",
-      "published": "2026-12-04T11:00:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNZmlLVUJKbTYtQVN1bjlBRzlvYjJGc1pLeTNSQ01pcF9pd1pBS3pqaDRTeG9qdUdlY0NiUFVydjdyNTEtT1dmSUJXQnIzWnpzNjh2UXpJcWpZaVJTM3hwVlpxcnBSM2R0QjVVT1d2VHdGdXgxRWJuNGJVTUFlTTg1U0lwQmx4SVNCcWNmZ1E5RXE5WTVpTjhoODVyOHg3ZGJ0cVljZTUxMHRaWlFvTG5UMTd5aWFBYVBlSDdMR3R0U1BLZXU0VlE?oc=5\" target=\"_blank\">Fehlzeiten und übermüdetete Schüler - \"Anlass zur Sorge\" an "
     },
     {
       "id": "24f92efc3407ff3f",
@@ -193,14 +457,6 @@
       "source": "Google News",
       "published": "2026-12-04T10:23:14+00:00",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTE03d3ZNZ2t6cThxRldEajFzRXM5dkdHNVdMSWVsQldPS0UyTkZ2MjBieGhZN0pfdWwwb3RxM21GSl9nVTR1cHhQZGVQdDlTb0xiRUJmQ01rby12bjFrYXZQazA5LTBKRV8yMWdkOTA2YkQ4MHpZTTAtMXExU0Y?oc=5\" target=\"_blank\">GTA 6: Frame Generation auf der PS5 Pro erklärt</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeoTeo</font>"
-    },
-    {
-      "id": "7533e6b3fef1a30d",
-      "title": "GTA 6: Hurrikane freischalten - Diese Nebenmission müsst ihr dafür erledigen - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UOW5Ld1J6VDdJcGpMWTF5dERPNktpTk8zSi0zSGRwbEpOZkJGdUp1cmdJcFV3bE1HUDk3NkVTUklvTk1paXJORlpvZGJtSnZjTDhmN3JMZXdycTdjR3FnRVZVTDIyWjh6RUdZ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-04T10:21:21+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1UOW5Ld1J6VDdJcGpMWTF5dERPNktpTk8zSi0zSGRwbEpOZkJGdUp1cmdJcFV3bE1HUDk3NkVTUklvTk1paXJORlpvZGJtSnZjTDhmN3JMZXdycTdjR3FnRVZVTDIyWjh6RUdZ?oc=5\" target=\"_blank\">GTA 6: Hurrikane freischalten - Diese Nebenmission müsst ihr dafür erledigen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
     },
     {
       "id": "020527de8d595c69",
@@ -259,6 +515,22 @@
       "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories."
     },
     {
+      "id": "3df5cee7b519ec39",
+      "title": "GTA 6: Wem vertrauen in Dubiose Herkunft? So schnappt ihr den dubiosen Kunsthändler garantiert - Eurogamer.de",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zRWpwaTRkd1pQNGJiODdSOFRBaWd6alkzQzdtRXhuUjQ2RU9TQkpUaG9UU3FBb1JJd1Q0U2dkNG1NTzR4U1dTemRQcHJwblhkVXNVMlQyaHZ0ckVlMUV3d1dqRTlQaFg2QXNnYkRSaHo?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T09:00:50+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5zRWpwaTRkd1pQNGJiODdSOFRBaWd6alkzQzdtRXhuUjQ2RU9TQkpUaG9UU3FBb1JJd1Q0U2dkNG1NTzR4U1dTemRQcHJwblhkVXNVMlQyaHZ0ckVlMUV3d1dqRTlQaFg2QXNnYkRSaHo?oc=5\" target=\"_blank\">GTA 6: Wem vertrauen in Dubiose Herkunft? So schnappt ihr den dubiosen Kunsthändler garantiert</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
+    },
+    {
+      "id": "624ac22e4d34da68",
+      "title": "GTA 6 begeistert alle Tester – soll ich dafür meine PS5 entstauben? - Computer Bild",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNsVWFJOU1NRk4xSldWOG9obGlhOW9MakhhN0ZOd1RJTWNSOWN6SzFiSHotSTFfMEFYdjlpMl9sSUpXa21pVFlNdXZvNnVNTk5mY3FBdjcyS1pTMF9mU2NQVzlqUVloTGVRRWlGMWRHcWRWTUxHNTg2bC1kaUcxbWgtTGs5RXZyYjZ0S2FXVHNsVjNLV1JERnllUFd1UkxiMjRJTTl4dzMyMWgtcmRnaDlHV0t2cnZFZmdUY2UtUGpQR3VQRFIyTmZpZFdQSVR1?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T09:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzNsVWFJOU1NRk4xSldWOG9obGlhOW9MakhhN0ZOd1RJTWNSOWN6SzFiSHotSTFfMEFYdjlpMl9sSUpXa21pVFlNdXZvNnVNTk5mY3FBdjcyS1pTMF9mU2NQVzlqUVloTGVRRWlGMWRHcWRWTUxHNTg2bC1kaUcxbWgtTGs5RXZyYjZ0S2FXVHNsVjNLV1JERnllUFd1UkxiMjRJTTl4dzMyMWgtcmRnaDlHV0t2cnZFZmdUY2UtUGpQR3VQRFIyTmZpZFdQSVR1?oc=5\" target=\"_blank\">GTA 6 begeistert alle Tester – soll ich dafür m"
+    },
+    {
       "id": "7a09fded0a5bef54",
       "title": "GTA 6 - Rockstar UK stimmt gegen Gewerkschafts-Anerkennung - PlayCentral",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ZN2gtc1NXWUxRTlhFWGt3bUxFLTlZQkR1ZG1tclpRVGpta0hZeFBLVDlBc05QQk14SHNLQ0t1aXI2bHczTGtkY1IzeWdydTAzWjJjU3c1a0ltY0NRVmRJa2hMZkswaU9LRXZWSzg5SjY0ekprYkVSVw?oc=5",
@@ -305,6 +577,14 @@
       "source": "Google News",
       "published": "2026-12-04T07:45:00+00:00",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNcmRoUnAtLV9QRlNRT0lONTBjcnZ5bkRwNGs4bHZGWEd3dE10cjloSm9vc3l4UTgzX20tV29laU5sQ2dCWVpnZWNKLTREdG1xekJQcmUyenZHRU9za1VoSEpXc0VyWGczbk9LYThtdE02SW9GNW5udW9PbnFMaUxhQS1KbkFxU3BhYVBIdnhsbkx4Tk5ScDY2NnBVellHWVZ4bDVwb19MSnNidWduaXVnZXNwNUk5Y09lOEsyWFo5aEFRbHZpTXc?oc=5\" target=\"_blank\">GTA 6: Rockstar Games spricht über krasse Superlative im Spi"
+    },
+    {
+      "id": "0d80f1e569fa2a3d",
+      "title": "Dank GTA 6: Xbox-Konsolenverkäufe gehen 263% durch die Decke - Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3Y5T0theDZrSWIxZkVGbHM2R0tkeVFBUHliSU9iS2I4dmJnZkFUVXpEQ2ppRjhPdXBXUnQ2UjZxQTRfdUEwbWVWYURRbmNqb21MUHVNYXhZZjBEaGhGM2k0T2JfV0hhWkRncjd5aW84d0drRGVMbDYxUU5aRW1rRDFEbWczUUtCbWd6Z0ZkaVVtdXF0aXFjaEhiNXJBUnYtWmVpak4tMA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-04T07:30:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPV3Y5T0theDZrSWIxZkVGbHM2R0tkeVFBUHliSU9iS2I4dmJnZkFUVXpEQ2ppRjhPdXBXUnQ2UjZxQTRfdUEwbWVWYURRbmNqb21MUHVNYXhZZjBEaGhGM2k0T2JfV0hhWkRncjd5aW84d0drRGVMbDYxUU5aRW1rRDFEbWczUUtCbWd6Z0ZkaVVtdXF0aXFjaEhiNXJBUnYtWmVpak4tMA?oc=5\" target=\"_blank\">Dank GTA 6: Xbox-Konsolenverkäufe gehen 263% durch die Decke</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Not"
     },
     {
       "id": "e53053c1ef6a713b",
@@ -435,14 +715,6 @@
       "summary": "Developer Flames Studio has announced Fourteen Years of Flames, a new cinematic, linear, narrative-driven single-player first-person shooter set during Japan's invasion of China during the 1930s and '40s. Players will experience 16 battles through the eyes of seven different protagonists. It's in development for PC and consoles and it will be published by 2P Games."
     },
     {
-      "id": "3c1fbb1ed1df5c90",
-      "title": "„GTA 6“: Vermisste Touristen finden – alle drei Foto-Fundorte - Neue Westfälische",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0FRUVBUNlJaZ1NCWVNiTUtNUGFSeEpXMEppaFcxN3dnZXhoSDBxZVlUb210aDJKZm9sNmNtX1NyV2dSaEV4ZUNuemZMZVhGbWVzVVZfVWpRSGd4NWtobHVKeFhLNWo2ZW8zTHRVMmFURXVQUHl0cmJIWjNWSkxIVjhRUlNTcTR1UmUtVDVHU1VDRUlfYnpFN3VkR3FMVVl4YmZYX25xQnRNWFk?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T23:38:18+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0FRUVBUNlJaZ1NCWVNiTUtNUGFSeEpXMEppaFcxN3dnZXhoSDBxZVlUb210aDJKZm9sNmNtX1NyV2dSaEV4ZUNuemZMZVhGbWVzVVZfVWpRSGd4NWtobHVKeFhLNWo2ZW8zTHRVMmFURXVQUHl0cmJIWjNWSkxIVjhRUlNTcTR1UmUtVDVHU1VDRUlfYnpFN3VkR3FMVVl4YmZYX25xQnRNWFk?oc=5\" target=\"_blank\">„GTA 6“: Vermisste Touristen finden – alle drei Foto-Fundorte</a>&nbsp;&nbsp;<font color=\"#6f6f6"
-    },
-    {
       "id": "7e30af53ce18dfbb",
       "title": "Sony Opens Refurbished PS5 Slim Model Bundles for Pre-Order as Console Demand Soars",
       "link": "https://www.ign.com/articles/sony-opens-refurbished-ps5-slim-model-bundles-for-pre-order-as-console-demand-soars",
@@ -523,36 +795,12 @@
       "summary": "Over the last year, the price of RAM and SSDs have skyrocketed as companies funnel loads of cash into Hyperscale data centers for AI. And, now, it seems like Nintendo Switch game carts are the next bystander."
     },
     {
-      "id": "5b2a286a0ee5fb06",
-      "title": "Last Chance to Save on These Samsung Nintendo Switch 2 Memory Card Deals During Cyber Week",
-      "link": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-cyber-monday-2026",
-      "source": "IGN",
-      "published": "2026-12-03T21:20:00+00:00",
-      "summary": "You will need extra storage space for your Switch 2 eventually, so get it while it's on sale."
-    },
-    {
-      "id": "9cf72169ea0a9dfb",
-      "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
-      "link": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
-      "source": "IGN",
-      "published": "2026-12-03T21:15:00+00:00",
-      "summary": "Both Amazon Prime and non-Prime members, new and previous subscribers are eligible."
-    },
-    {
-      "id": "63da68284c49c2ec",
-      "title": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
-      "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
-      "source": "IGN",
-      "published": "2026-12-03T21:10:00+00:00",
-      "summary": "Lowest price ever."
-    },
-    {
-      "id": "2c6e76bef360f77b",
-      "title": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
-      "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-      "source": "IGN",
-      "published": "2026-12-03T21:10:00+00:00",
-      "summary": "Catch up on the complete first season of Avatar: Seven Havens."
+      "id": "9a03eb66bd1e9727",
+      "title": "In GTA 6 könnt ihr Furries vor der Polizei retten - IGN Deutschland",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3M1YTk3dGxTUk9ZZVoyNzlURHhuUWtVZVZCVC01VEExd2NGMUR1LTBDTFVnWEFvQ19Ccll3bElSSlk2dzJzdG5JdU5udkxwWkxqWjJxVWhnRG1IQUZLdjVqZnAxNTA2N3NIZEh6d2RxMmVVUFkteDQ3RWVuSmp1Y0ZEVWphcXFfamlsYkhZa2lSb1lZdVJWOC10OA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T21:07:28+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3M1YTk3dGxTUk9ZZVoyNzlURHhuUWtVZVZCVC01VEExd2NGMUR1LTBDTFVnWEFvQ19Ccll3bElSSlk2dzJzdG5JdU5udkxwWkxqWjJxVWhnRG1IQUZLdjVqZnAxNTA2N3NIZEh6d2RxMmVVUFkteDQ3RWVuSmp1Y0ZEVWphcXFfamlsYkhZa2lSb1lZdVJWOC10OA?oc=5\" target=\"_blank\">In GTA 6 könnt ihr Furries vor der Polizei retten</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN Deutschland</font>"
     },
     {
       "id": "4fb5cb0e6472ac3d",
@@ -593,30 +841,6 @@
       "source": "IGN",
       "published": "2026-12-03T19:45:00+00:00",
       "summary": "The speaker is in pristine condition with the exact same warranty as buying new."
-    },
-    {
-      "id": "d302a2bdb352f8b5",
-      "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
-      "link": "https://www.ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
-      "source": "IGN",
-      "published": "2026-12-03T19:40:00+00:00",
-      "summary": "The speaker is in pristine condition with the exact same warranty as buying new."
-    },
-    {
-      "id": "6c9507109c9776c9",
-      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
-      "link": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
-      "source": "IGN",
-      "published": "2026-12-03T19:40:00+00:00",
-      "summary": "Get two years for 70% off."
-    },
-    {
-      "id": "9a03eb66bd1e9727",
-      "title": "In GTA 6 könnt ihr Furries vor der Polizei retten - IGN Deutschland",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3M1YTk3dGxTUk9ZZVoyNzlURHhuUWtVZVZCVC01VEExd2NGMUR1LTBDTFVnWEFvQ19Ccll3bElSSlk2dzJzdG5JdU5udkxwWkxqWjJxVWhnRG1IQUZLdjVqZnAxNTA2N3NIZEh6d2RxMmVVUFkteDQ3RWVuSmp1Y0ZEVWphcXFfamlsYkhZa2lSb1lZdVJWOC10OA?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T19:04:57+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3M1YTk3dGxTUk9ZZVoyNzlURHhuUWtVZVZCVC01VEExd2NGMUR1LTBDTFVnWEFvQ19Ccll3bElSSlk2dzJzdG5JdU5udkxwWkxqWjJxVWhnRG1IQUZLdjVqZnAxNTA2N3NIZEh6d2RxMmVVUFkteDQ3RWVuSmp1Y0ZEVWphcXFfamlsYkhZa2lSb1lZdVJWOC10OA?oc=5\" target=\"_blank\">In GTA 6 könnt ihr Furries vor der Polizei retten</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN Deutschland</font>"
     },
     {
       "id": "788a763bdd1e2c0c",
@@ -923,6 +1147,30 @@
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUVFTWmVUTkl2UVhFb1dWWFVITUJoZHMyRjBkc0RoUjlRVzNvVGdONGFkSVU4Q2VYTURhT0VyZEJIdFNQVXhUXzk4ckVxM0dMWG5LWTZjRXp5Yy01QWtzOGFpdXpueFg4YVM2eEFPT1BCSGtPcXhyVXhQZ256dFhDQzBSbU8tT2hETTNVMlhTN1hrSVlLSVdDYWdRSnY0NmZsUkhNRUo2aWxGVEllLXJPdWMtSzJwRjhXWTVoNlBjeUJYUGdwMzd5amVpcW9pN0pOMG1CYVhXZkJtUQ?oc=5\" target=\"_blank\">GTA 6: Säuberungsaktion um PC-Por"
     },
     {
+      "id": "7533e6b3fef1a30d",
+      "title": "GTA 6: Hurrikane freischalten - Diese Nebenmission müsst ihr dafür erledigen - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UOW5Ld1J6VDdJcGpMWTF5dERPNktpTk8zSi0zSGRwbEpOZkJGdUp1cmdJcFV3bE1HUDk3NkVTUklvTk1paXJORlpvZGJtSnZjTDhmN3JMZXdycTdjR3FnRVZVTDIyWjh6RUdZ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE1UOW5Ld1J6VDdJcGpMWTF5dERPNktpTk8zSi0zSGRwbEpOZkJGdUp1cmdJcFV3bE1HUDk3NkVTUklvTk1paXJORlpvZGJtSnZjTDhmN3JMZXdycTdjR3FnRVZVTDIyWjh6RUdZ?oc=5\" target=\"_blank\">GTA 6: Hurrikane freischalten - Diese Nebenmission müsst ihr dafür erledigen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
+      "id": "3c1fbb1ed1df5c90",
+      "title": "„GTA 6“: Vermisste Touristen finden – alle drei Foto-Fundorte - Neue Westfälische",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0FRUVBUNlJaZ1NCWVNiTUtNUGFSeEpXMEppaFcxN3dnZXhoSDBxZVlUb210aDJKZm9sNmNtX1NyV2dSaEV4ZUNuemZMZVhGbWVzVVZfVWpRSGd4NWtobHVKeFhLNWo2ZW8zTHRVMmFURXVQUHl0cmJIWjNWSkxIVjhRUlNTcTR1UmUtVDVHU1VDRUlfYnpFN3VkR3FMVVl4YmZYX25xQnRNWFk?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0FRUVBUNlJaZ1NCWVNiTUtNUGFSeEpXMEppaFcxN3dnZXhoSDBxZVlUb210aDJKZm9sNmNtX1NyV2dSaEV4ZUNuemZMZVhGbWVzVVZfVWpRSGd4NWtobHVKeFhLNWo2ZW8zTHRVMmFURXVQUHl0cmJIWjNWSkxIVjhRUlNTcTR1UmUtVDVHU1VDRUlfYnpFN3VkR3FMVVl4YmZYX25xQnRNWFk?oc=5\" target=\"_blank\">„GTA 6“: Vermisste Touristen finden – alle drei Foto-Fundorte</a>&nbsp;&nbsp;<font color=\"#6f6f6"
+    },
+    {
+      "id": "a345b49d38b74628",
+      "title": "GTA 6 - Waymans Autos: Alle Wrack-Fundorte für die 4 einzigartigen Autos - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jenl6M21tN182a01Yb0FKOWU3UUpGc2E1OGF4QWNjYUFFY2FkOURsOEo2UUJLWHQ2aXlWQXcyMDhlM3g1dWUzbEpTQnNEcVJfZ29sUUFCOHJKM3FsMlZtNzNNMEJVandwb29FV3haZ1ExeXVRaFd0VQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1Jenl6M21tN182a01Yb0FKOWU3UUpGc2E1OGF4QWNjYUFFY2FkOURsOEo2UUJLWHQ2aXlWQXcyMDhlM3g1dWUzbEpTQnNEcVJfZ29sUUFCOHJKM3FsMlZtNzNNMEJVandwb29FV3haZ1ExeXVRaFd0VQ?oc=5\" target=\"_blank\">GTA 6 - Waymans Autos: Alle Wrack-Fundorte für die 4 einzigartigen Autos</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
+    },
+    {
       "id": "3e3e2e59a59f823c",
       "title": "„GTA 6“: Die Spiele im Spiel - heise online",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1tdFVLdXIzZld2WWxDUVRpMERGTWc2RVdia2tsSUFZQURESmdSQ2dPUDdjVWRGUzZwNEpnNVAzdDN2MnktUzRUTzJhbEVwbmZfZmtfcUtmOXRiVHNKbmNWNmNUcWZfbmViUC0yeDlyRkZJOXR0SEdLR1gxU1c?oc=5",
@@ -953,254 +1201,6 @@
       "source": "Google News",
       "published": "2026-12-03T05:02:32+00:00",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNTThURjBZUks2VUlGVDZXbkFiR2REMHpULUYyXzljbXFQRGRDZThjVzFMMGdhWnd3d3g3R0g4aGhON2JQN1o0SmpSby1wWFl0TXNoRUxyQWNIaXQzandyTGJsMUVqSUZIS2RLeUFWSThXdDJ5OTR2YTZqNGtKa29mcXlINDg0YW9VVVFpc1h3MFczNlZZSnY3TWtlOVFJdGluV1VwUGs1M3dQMzhfQWdqN0cwbjE?oc=5\" target=\"_blank\">Adventskalender : Türchen 3 – GTA 6 Ultimate Edition, Rollenspiele, Abenteuer und me"
-    },
-    {
-      "id": "0ed2ec3834a2ad15",
-      "title": "GTA 6 Trophies & Achievements at a Glance - Red Bull",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KRW0yQU5TLUo2dmFXT1ZHRS00R21La1JLWVVJNXRmX3otNWwteVQ1YnhjazJKNTJoQlNFXzBUQmF1SXFSUS1tME42aVpMNUREVFRpUURoSm9oZ0NNVFAwMnBMWVo3Yzd4dEtvZDJXZFNMQS1k?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T04:29:09+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5KRW0yQU5TLUo2dmFXT1ZHRS00R21La1JLWVVJNXRmX3otNWwteVQ1YnhjazJKNTJoQlNFXzBUQmF1SXFSUS1tME42aVpMNUREVFRpUURoSm9oZ0NNVFAwMnBMWVo3Yzd4dEtvZDJXZFNMQS1k?oc=5\" target=\"_blank\">GTA 6 Trophies & Achievements at a Glance</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Red Bull</font>"
-    },
-    {
-      "id": "6389b58ef7b39ef1",
-      "title": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
-      "link": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
-      "source": "IGN",
-      "published": "2026-12-03T00:11:29+00:00",
-      "summary": "Former staff at id Software who were laid off as part of Xbox’s massive internal restructuring efforts spoke out about the experience, recalling how unexpected it was due to the team’s already small size at the time."
-    },
-    {
-      "id": "1a1785d39564d4e4",
-      "title": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
-      "link": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
-      "source": "IGN",
-      "published": "2026-12-02T23:18:43+00:00",
-      "summary": "Turtle Beach has announced a scavenger hunt within GTA 6, and the winner will get $25,000 in real, cold, hard cash."
-    },
-    {
-      "id": "a4e7c163bb5998bf",
-      "title": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
-      "link": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
-      "source": "IGN",
-      "published": "2026-12-02T23:08:40+00:00",
-      "summary": "A 103-year-old woman is going viral after announcing her intentions to compete in a Tekken 8 tournament against fellow seniors."
-    },
-    {
-      "id": "0d7a84949fbb5e2a",
-      "title": "GTA 6: Mit Papa Audacity könnt ihr über 35.000 Dollar verdienen – doch beim letzten Stunt müsst ihr aufpassen - Eurogamer.de",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95dHJkR2M2bWVNR1BEX19OSUFpTUE5UzJZcTdJUVVIVGhOeXoydlJOZThoTWttUERfNjRMcUxmTFdmeFktcGVFQlN3eTVSaUdYRVJaSmMya1FlNWEteEhNY1pkZk1pU0J4eldhTg?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T22:25:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE95dHJkR2M2bWVNR1BEX19OSUFpTUE5UzJZcTdJUVVIVGhOeXoydlJOZThoTWttUERfNjRMcUxmTFdmeFktcGVFQlN3eTVSaUdYRVJaSmMya1FlNWEteEhNY1pkZk1pU0J4eldhTg?oc=5\" target=\"_blank\">GTA 6: Mit Papa Audacity könnt ihr über 35.000 Dollar verdienen – doch beim letzten Stunt müsst ihr aufpassen</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Eurogamer.de</font>"
-    },
-    {
-      "id": "4f49b8d8c5639341",
-      "title": "GTA 6: Was kann man im Spiel tun, wenn man die Hauptgeschichte abgeschlossen hat? - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUlJmWHRYUWZta1Bac0J0cmpGR3BKM2ZkSm5uQmFDNk9zQW5NTE96ZjZMbzZ2MFhZUkVjclhjWGdNZmQzSERLYTA2SWJZdnZFLXBsY2JxMU1ERlVtUDVRREtqU095WE5XU3ZndlJqVzFSYnlBQ1k2THdNQXc4VEFIVHFGWDdRajVYQlJnbTJvRDJsdGptNVRXUk81S0xLVnl1RVA2akd3WF9KRVFnc3JXZk53ZXVtbmFLQUxYNmZMbkhJbmZ1a2FCVVFRdEFnVENfT0VDTm1DZ0VJMi1pODBuUWJYcVZYU2JrdXNkSQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T22:18:17+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUlJmWHRYUWZta1Bac0J0cmpGR3BKM2ZkSm5uQmFDNk9zQW5NTE96ZjZMbzZ2MFhZUkVjclhjWGdNZmQzSERLYTA2SWJZdnZFLXBsY2JxMU1ERlVtUDVRREtqU095WE5XU3ZndlJqVzFSYnlBQ1k2THdNQXc4VEFIVHFGWDdRajVYQlJnbTJvRDJsdGptNVRXUk81S0xLVnl1RVA2akd3WF9KRVFnc3JXZk53ZXVtbmFLQUxYNmZMbkhJbmZ1a2FCVVFRdEFnVENfT0VDTm1DZ0VJMi1pODBuUWJYcVZYU2JrdXNkSQ?oc=5\" target=\"_blank\">GTA 6: Wa"
-    },
-    {
-      "id": "ec1591089089d1bb",
-      "title": "Get a 1,000W Peak 48V Electric Bike With 28mph Top Speed and 80-Mile Range for $254 This Holiday",
-      "link": "https://www.ign.com/articles/urlife-e20-1000w-48v-adult-electric-bike-deal-december-2026",
-      "source": "IGN",
-      "published": "2026-12-02T22:05:00+00:00",
-      "summary": "Outstanding price I've seen on a powerful ebike that will satisfy most of your commuter needs."
-    },
-    {
-      "id": "b72a46bcb9c0c756",
-      "title": "Why Is Captain Marvel the Latest Omega-Level Threat Kidnapped by Doctor Doom in Avengers: Doomsday?",
-      "link": "https://www.ign.com/articles/why-is-captain-marvel-the-latest-omega-level-threat-kidnapped-by-doctor-doom-in-avengers-doomsday",
-      "source": "IGN",
-      "published": "2026-12-02T21:49:54+00:00",
-      "summary": "For some reason, Captain Marvel is the latest Omega-level threat kidnapped by Doctor Doom in Avengers: Doomsday."
-    },
-    {
-      "id": "2bcdb003a85c96ca",
-      "title": "Origins of Light: A Final Fantasy Board Game Preview",
-      "link": "https://www.ign.com/articles/origins-of-light-a-final-fantasy-board-game-preview",
-      "source": "IGN",
-      "published": "2026-12-02T21:30:00+00:00",
-      "summary": ""
-    },
-    {
-      "id": "7a3bebddf1431aac",
-      "title": "Upcoming Cozy Pet Sim Stars a Real Dog, and Was Inspired by Persona 5",
-      "link": "https://www.ign.com/articles/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-persona-5",
-      "source": "IGN",
-      "published": "2026-12-02T21:29:26+00:00",
-      "summary": "Simple Life Golden Retriever is a new cozy pet sim starring a real-life dog, blending wholesome daily routines with gameplay inspired by Persona 5."
-    },
-    {
-      "id": "3e3f43bcf8592a1a",
-      "title": "This Skyrim Mod Manages to Make Killing NPCs Uncomfortably Awkward",
-      "link": "https://www.ign.com/articles/this-skyrim-mod-manages-to-make-killing-npcs-uncomfortably-awkward",
-      "source": "IGN",
-      "published": "2026-12-02T21:21:16+00:00",
-      "summary": "A new Skyrim mod transforms routine NPC murders into deeply awkward encounters, adding realistic reactions and lingering consequences that change how you play."
-    },
-    {
-      "id": "8c537fd3d95922a8",
-      "title": "GTA 6 Cheats: Alle Cheatcodes für PS5 und Xbox Series X/S im Überblick - DVD-Forum.at",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wYk1ocEhjV2lZSGtOUG9ZbVZYWEdPN0ViYkkzd1o0ZWVtcWpDUmd4ZUpHdzk1LUtVZU1sa0daMVV6RGVEYjZHRVVPVFhoU1JjZHN1Z3FHNzAtMGpZ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T21:17:05+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wYk1ocEhjV2lZSGtOUG9ZbVZYWEdPN0ViYkkzd1o0ZWVtcWpDUmd4ZUpHdzk1LUtVZU1sa0daMVV6RGVEYjZHRVVPVFhoU1JjZHN1Z3FHNzAtMGpZ?oc=5\" target=\"_blank\">GTA 6 Cheats: Alle Cheatcodes für PS5 und Xbox Series X/S im Überblick</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DVD-Forum.at</font>"
-    },
-    {
-      "id": "73ecf16c652f893f",
-      "title": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
-      "link": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
-      "source": "IGN",
-      "published": "2026-12-02T21:16:08+00:00",
-      "summary": "Rockstar Games spent an eye-watering amount of money licensing music for GTA 6, according to leaked details."
-    },
-    {
-      "id": "fa60bdc6c5c44362",
-      "title": "\"Einer der seltensten Tode in GTA 6\" - Spieler hat unfassbare Pechsträhne und erlebt den witzigsten Bildschirmtod, den wir bislang gesehen haben - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVUzZXNFQ3VCNFlZSVFzYzV6T3AtNndEQ19xNVd2djE2U21vT3dVT1NVcjE1aEUxUWdrdHZmeFA2NWFmRWwzQzNySUpCclpYR2tjQ21rSDcxTFl0R19oMzJGbEx0T2RJTEo2UUhCLURlT1NtNXRreXlPa0tUUmdBLU9kMlZQLTJ5YVNkd05FZDY?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T20:28:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNZVUzZXNFQ3VCNFlZSVFzYzV6T3AtNndEQ19xNVd2djE2U21vT3dVT1NVcjE1aEUxUWdrdHZmeFA2NWFmRWwzQzNySUpCclpYR2tjQ21rSDcxTFl0R19oMzJGbEx0T2RJTEo2UUhCLURlT1NtNXRreXlPa0tUUmdBLU9kMlZQLTJ5YVNkd05FZDY?oc=5\" target=\"_blank\">\"Einer der seltensten Tode in GTA 6\" - Spieler hat unfassbare Pechsträhne und erlebt den witzigsten Bildschirmtod, den wir bislang g"
-    },
-    {
-      "id": "62f4ad1b563bb3bb",
-      "title": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "link": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "source": "Eurogamer",
-      "published": "2026-12-02T20:26:20+00:00",
-      "summary": "<img src=\"https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=690&amp;quality=85&amp;format=jpg&amp;auto=webp\" /> <p>The enormously popular and unfortunately disc-less <a href=\"https://www.eurogamer.net/gta-6-walkthrough\">GTA 6</a> continues to set records, this time by becoming the best-selling physical game of the year in the US.</p> <p><a href=\"https://www.eurogamer.net/gta-6-best-selling"
-    },
-    {
-      "id": "e232d1bc86d9d7c5",
-      "title": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
-      "link": "https://www.ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3",
-      "source": "IGN",
-      "published": "2026-12-02T19:29:16+00:00",
-      "summary": "Through roughly two hours of hands-on play, it was clear that the signature character charm and mystery-filled scenario of the Fate series have been faithfully translated into modern graphics and a modern combat system in Fate/Extra Record. It shows great promise as a remake that can be enjoyed even by Fate fans who haven't played the original or players unfamiliar with deck-building battles."
-    },
-    {
-      "id": "f2fcee0ae95e534f",
-      "title": "Get a Brand New USA Model Nintendo Switch 2 Console for Just $413 During the AliExpress Holiday Sale",
-      "link": "https://www.ign.com/articles/nintendo-switch-2-console-deal-december-2026",
-      "source": "IGN",
-      "published": "2026-12-02T19:20:00+00:00",
-      "summary": "Just in time to play the recently released The Legend of Zelda: Ocarina of Time."
-    },
-    {
-      "id": "ec0572ac4d3e2b5f",
-      "title": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
-      "link": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
-      "source": "IGN",
-      "published": "2026-12-02T18:58:20+00:00",
-      "summary": "GTA 6 is already the best-selling physical game of the year in the United States, even though it doesn't have a disc."
-    },
-    {
-      "id": "908f171c964737d5",
-      "title": "Hunting Wives Gets New Desperate Housewife Cast Member for Season 3",
-      "link": "https://www.ign.com/articles/hunting-wives-gets-new-desperate-housewife-cast-member-for-season-3",
-      "source": "IGN",
-      "published": "2026-12-02T18:53:32+00:00",
-      "summary": "Felicity Huffman is joining the cast of The Hunting Wives Season 3 on Netflix as a recurring guest star following the show's explosive Season 2 finale."
-    },
-    {
-      "id": "c352a5780a6d9951",
-      "title": "Dan Clancy Steps Down as Twitch CEO to Focus on His Own Streams and Challenges of the 'Rise of AI and Social Media'",
-      "link": "https://www.ign.com/articles/dan-clancy-stepping-down-as-twitch-ceo-to-focus-on-his-own-streams-and-issues-he-cares-deeply-about",
-      "source": "IGN",
-      "published": "2026-12-02T18:49:13+00:00",
-      "summary": "Dan Clancy has left his post as CEO of Twitch after four years in the role, saying he hopes to focus on other issues he “cares deeply about.”"
-    },
-    {
-      "id": "115e6bb5731468b2",
-      "title": "The LEGO Disney Lady and the Tramp Set Brings Spaghetti and Meatballs to a Brick-built World",
-      "link": "https://www.ign.com/articles/lego-disney-lady-and-the-tramp-set-43324-where-to-buy",
-      "source": "IGN",
-      "published": "2026-12-02T18:42:47+00:00",
-      "summary": ""
-    },
-    {
-      "id": "c993de1d79782560",
-      "title": "Cyber Week Is Your Last Chance to Score the Lowest Prices Ever on Alienware OLED Gaming Monitors",
-      "link": "https://www.ign.com/articles/alienware-gaming-monitor-deals-cyber-monday-sale-2026",
-      "source": "IGN",
-      "published": "2026-12-02T18:30:00+00:00",
-      "summary": "Backed by a 3 year warranty that covers OLED burn-in."
-    },
-    {
-      "id": "7191088fb81cf646",
-      "title": "GTA 6-Spieler hat über 150 Stunden gegrindet, um als erster Mensch weltweit das Mythic Achievement auf der Xbox freizuschalten - GamePro",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzFxdlFYQkltLWtfMF9teWJ3WmpYS2xadm9fYXZOT3czd3dnODZkMkw4WkFBSzhoUWVibWxFWVdDclRZUHB4dldxZEwxaHdoMTE1LXRWT0d1M01laXE0Yk1EYjBpMHdkQjdHaVVqQ0drVk05aGVzQ192NTVkamZnMkctRVhrQ0k?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T18:20:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQXzFxdlFYQkltLWtfMF9teWJ3WmpYS2xadm9fYXZOT3czd3dnODZkMkw4WkFBSzhoUWVibWxFWVdDclRZUHB4dldxZEwxaHdoMTE1LXRWT0d1M01laXE0Yk1EYjBpMHdkQjdHaVVqQ0drVk05aGVzQ192NTVkamZnMkctRVhrQ0k?oc=5\" target=\"_blank\">GTA 6-Spieler hat über 150 Stunden gegrindet, um als erster Mensch weltweit das Mythic Achievement auf der Xbox freizuschalten</a>&nbsp;&nbsp;<f"
-    },
-    {
-      "id": "d5a26f036c2ede5a",
-      "title": "Today’s Top Deals: Ryzen 7 9800X3D CPU Pokémon Character Guide, and Xbox Gift Cards",
-      "link": "https://www.ign.com/articles/best-deals-for-december-2-2026",
-      "source": "IGN",
-      "published": "2026-12-02T18:00:00+00:00",
-      "summary": "See new Pokémon TCG drawings, score three-for-two video games, enjoy free Walmart cash with LEGO, and more, too."
-    },
-    {
-      "id": "958dd622ab107003",
-      "title": "GTA 6: Digital Foundry findet keinen Grafik-Downgrade, schuld ist das Wetter - TestingBuddies",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXg5akxVWXphWTBhRmFPR0xPdGRUTHhMLVgzd0gwMU1YSlNUTnFZdTdVQzNkbUw0MEhzR3E2ZG83VU5JYVJKczVRUHF2M1ZOVWwwQWs5bmtydFRWTW9IOUdVUjNZVEIyME51RVFUckItQ28wMmRycW5KSWtTc0pVSTlTOC0xcnprV0cwaWZHem5HVHZNNTRuNzdZV3dULU1GOUE?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T17:40:24+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXg5akxVWXphWTBhRmFPR0xPdGRUTHhMLVgzd0gwMU1YSlNUTnFZdTdVQzNkbUw0MEhzR3E2ZG83VU5JYVJKczVRUHF2M1ZOVWwwQWs5bmtydFRWTW9IOUdVUjNZVEIyME51RVFUckItQ28wMmRycW5KSWtTc0pVSTlTOC0xcnprV0cwaWZHem5HVHZNNTRuNzdZV3dULU1GOUE?oc=5\" target=\"_blank\">GTA 6: Digital Foundry findet keinen Grafik-Downgrade, schuld ist das Wetter</a>&nbsp;&nbsp;<font color=\"#6f"
-    },
-    {
-      "id": "a77234ecc6d3dcde",
-      "title": "WoW Forever December 1 Hotfix Is Showing the Cracks in Blizzard's Reboot",
-      "link": "https://www.ign.com/articles/wow-forever-december-1-hotfix-is-showing-the-cracks-in-blizzards-reboot",
-      "source": "IGN",
-      "published": "2026-12-02T17:31:41+00:00",
-      "summary": "Now that WoW Forever has been around for about a month, with raids poised to open in the next week, Blizzard continues to update the game, trying to dial everything in to the dev team's vision of what the game should be long-term. But, for the community, it seems like these updates are showing cracks in Forever's design."
-    },
-    {
-      "id": "eceaa87f20613cd7",
-      "title": "Frauenbild in »GTA VI«: Ein echter Gangster hält seiner Frau die Tür auf - DIE ZEIT",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVp2TVJDMERFN1R2bkR0c3dLYVpENV9PR1N2WU5vQjg5andHT0VYMjN4M3pHYVFncVJVRWUwZUluVERLOGgyUGxKNVVaLWc5TEpxLWkwUWdhRG9MZUxiMHRvRDFzeXowMUhRT0lCV2lmeFZrSUFuNXdCVkIwN3JDOUYzYjBzWnM5YVdSYjMtQWk0WW1wcXdpWGk4Zw?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T17:28:14+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVp2TVJDMERFN1R2bkR0c3dLYVpENV9PR1N2WU5vQjg5andHT0VYMjN4M3pHYVFncVJVRWUwZUluVERLOGgyUGxKNVVaLWc5TEpxLWkwUWdhRG9MZUxiMHRvRDFzeXowMUhRT0lCV2lmeFZrSUFuNXdCVkIwN3JDOUYzYjBzWnM5YVdSYjMtQWk0WW1wcXdpWGk4Zw?oc=5\" target=\"_blank\">Frauenbild in »GTA VI«: Ein echter Gangster hält seiner Frau die Tür auf</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">DIE ZEI"
-    },
-    {
-      "id": "ced3bf01ef243997",
-      "title": "GTA 6 komplett durchgespielt: So schnell hat es ein Xbox-Spieler geschafft - CHIP",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVE9aWEo0S3JBay1aMlNFb1ltM3d3bFFEREg2eWpxZnlneEx4dEVQX2Q0ZmpfSFQ5cXlBbmZRZjBBRzdRWGpCd0lPdHRDUlE0NjlLN0w5NXQ3RFFCYndWOVY4SnE4YTJiRzREMmRYckpnUDQwLU9jQl9HVUdvZXRJSUZhOEJyUExhTHpLNWJycjhqVWNRZzNqYjhMTmtzY1dmbS03Uk1WSkhwbjJzYVpibjNlLW9mTldsTXY3ejZsek42T2JyOFljSVhfU0pudmlIb3NGVFJUZl9RbHg0RFg3cTk5Zw?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T17:20:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVE9aWEo0S3JBay1aMlNFb1ltM3d3bFFEREg2eWpxZnlneEx4dEVQX2Q0ZmpfSFQ5cXlBbmZRZjBBRzdRWGpCd0lPdHRDUlE0NjlLN0w5NXQ3RFFCYndWOVY4SnE4YTJiRzREMmRYckpnUDQwLU9jQl9HVUdvZXRJSUZhOEJyUExhTHpLNWJycjhqVWNRZzNqYjhMTmtzY1dmbS03Uk1WSkhwbjJzYVpibjNlLW9mTldsTXY3ejZsek42T2JyOFljSVhfU0pudmlIb3NGVFJUZl9RbHg0RFg3cTk5Zw?oc=5\" target=\"_blank\">GTA 6 komplett durchg"
-    },
-    {
-      "id": "45b25353e1f1d38b",
-      "title": "Grand Theft Auto VI : Verrät Radiowerbung neue Feiertagspläne in GTA 6? - XboxDynasty",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkNpWlJXV2VRZmp0ZkQ2RkM0VWQ0WmFTYkpMT2NxV3Z0SWVNaUVUMHlrZTNBdW9fTjlpV2lGbEtYZ3ZNNWt1Z0VPUjM2QXlZU2NJRUpSRHN1dVREUjRsYjdkQVZacXQwNmlwWUgtc3BnNGhQN2dmSkVNS1JzWVF6NUVTTmVrcW83TC1kT1E1T1VKOW9SclBWY0FicW80eDdlU1AyNExR?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T17:15:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOWkNpWlJXV2VRZmp0ZkQ2RkM0VWQ0WmFTYkpMT2NxV3Z0SWVNaUVUMHlrZTNBdW9fTjlpV2lGbEtYZ3ZNNWt1Z0VPUjM2QXlZU2NJRUpSRHN1dVREUjRsYjdkQVZacXQwNmlwWUgtc3BnNGhQN2dmSkVNS1JzWVF6NUVTTmVrcW83TC1kT1E1T1VKOW9SclBWY0FicW80eDdlU1AyNExR?oc=5\" target=\"_blank\">Grand Theft Auto VI : Verrät Radiowerbung neue Feiertagspläne in GTA 6?</a>&nbsp;&nbsp;<font color=\"#6f"
-    },
-    {
-      "id": "3c8b34f249ac9974",
-      "title": "GTA 6 Wymans Autos finden: Alle 15 Wrack-Fundorte für 5 einzigartige Fahrzeuge - GameStar",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnk0aV92Wmx1UEJJZTR6M3hKOXdrRjk0S29uYVVPVlpYT3NiYmxDOG05ZTNnNGNpUm5hZElhUjltSXotdnhhaHNjVjZDbllqR0tqYnI4UUpXT19Ga2RiUGpDYXNYd0FmUkxzbW9faWVBSFpmVjd4Zk1JZ3pub1RXVk0xRUZpTGxE?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T17:08:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSnk0aV92Wmx1UEJJZTR6M3hKOXdrRjk0S29uYVVPVlpYT3NiYmxDOG05ZTNnNGNpUm5hZElhUjltSXotdnhhaHNjVjZDbllqR0tqYnI4UUpXT19Ga2RiUGpDYXNYd0FmUkxzbW9faWVBSFpmVjd4Zk1JZ3pub1RXVk0xRUZpTGxE?oc=5\" target=\"_blank\">GTA 6 Wymans Autos finden: Alle 15 Wrack-Fundorte für 5 einzigartige Fahrzeuge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GameStar</font>"
-    },
-    {
-      "id": "afe9e37a3c0b9800",
-      "title": "„GTA 6“: So nutzt ihr die 15 Speicherplätze richtig - Neue Westfälische",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ09LdEpHTXdxZFJRV0RveWFoYnRQT0RVSG85bUpoRlUwWFFJZmpJcHVtWG5PSTAzN0YyREtTS2hHM21CSlVmcmdpTWJfVnQtVlBDVkR4T0dPeGRKbTBjSFAwOGVndmw0MGR0N1hTaXB2NVhvS2otaURLM0dWbWcyM2ZtbWhqS3BvdUJ6d0czYXZyTzRMa2ZoVDQ3RTl0Ym4zY2c?oc=5",
-      "source": "Google News",
-      "published": "2026-12-02T17:00:00+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNZ09LdEpHTXdxZFJRV0RveWFoYnRQT0RVSG85bUpoRlUwWFFJZmpJcHVtWG5PSTAzN0YyREtTS2hHM21CSlVmcmdpTWJfVnQtVlBDVkR4T0dPeGRKbTBjSFAwOGVndmw0MGR0N1hTaXB2NVhvS2otaURLM0dWbWcyM2ZtbWhqS3BvdUJ6d0czYXZyTzRMa2ZoVDQ3RTl0Ym4zY2c?oc=5\" target=\"_blank\">„GTA 6“: So nutzt ihr die 15 Speicherplätze richtig</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Neue Westfälische</"
     }
   ]
 }
