@@ -1,10 +1,82 @@
 {
-  "updated_at": "2026-12-16T23:37:19.459930+00:00",
+  "updated_at": "2026-12-17T03:43:46.943704+00:00",
   "count": 150,
   "items": [
     {
+      "id": "712a0df6a9c0b465",
+      "title": "Wall Street Analyst Fears Avengers: Doomsday's Reception May Damage Performance of Future MCU Projects",
+      "link": "https://www.ign.com/articles/wall-street-analyst-fears-avengers-doomsdays-reception-may-damage-performance-of-future-mcu-projects",
+      "source": "IGN",
+      "published": "2026-12-17T01:04:08+00:00",
+      "summary": "Avengers: Doomsday's negative critical reception has caused one analyst to express concern over how this will impact Marvel's brand going forward."
+    },
+    {
+      "id": "7552ec363ac25db4",
+      "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
+      "link": "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie",
+      "source": "IGN",
+      "published": "2026-12-17T01:01:08+00:00",
+      "summary": "Early reviews for Avengers: Doomsday have painted the latest Marvel movie in a less-than-flattering light, to the point where fans are flocking to Google for help refunding their tickets."
+    },
+    {
+      "id": "5001126698ec3c7c",
+      "title": "These $12 Roller Blade Style Caster Wheels Are a Big Upgrade For Your Gaming Chair",
+      "link": "https://www.ign.com/articles/roller-blade-style-gaming-chair-caster-wheels-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-17T00:35:00+00:00",
+      "summary": "Easy and affordable drop-in solution for your Secretlab, Razerm Herman Miller, Steelcase, and more"
+    },
+    {
+      "id": "10a888cfa795688f",
+      "title": "'The EA of Movies' — Marvel Fans Aren't Happy With Avengers: Doomsday's Exclusive Infinity Vision Post-Credits Scene",
+      "link": "https://www.ign.com/articles/the-ea-of-movies-marvel-fans-arent-happy-with-avengers-doomsdays-exclusive-infinity-vision-post-credits-scene",
+      "source": "IGN",
+      "published": "2026-12-17T00:26:34+00:00",
+      "summary": "Disney confirmed to IGN that the post-credits scene in Avengers: Doomsday is limited to Infinity Vision screenings only, and it’s safe to say that fans aren’t exactly happy about this news."
+    },
+    {
+      "id": "c19712663bc689bf",
+      "title": "Channing Tatum Has One Requirement for Inde Navarrette’s Rogue",
+      "link": "https://www.ign.com/articles/channing-tatum-has-one-requirement-for-inde-navarrettes-rogue",
+      "source": "IGN",
+      "published": "2026-12-16T23:45:06+00:00",
+      "summary": "Channing Tatum revealed how he feels about Inde Navarrette getting cast as Rogue in Marvel’s upcoming X-Men reboot film, and there’s one thing he hopes she nails about the part."
+    },
+    {
+      "id": "797ad15807e27928",
+      "title": "The $1,399 MSI Claw 8 EX AI+ Intel Arc G3 Extreme Is the Most Powerful Handheld Gaming PC You Can Get",
+      "link": "https://www.ign.com/articles/msi-claw-8-ex-ai-intel-arc-g3-extreme-handheld-gaming-pc-december-2026",
+      "source": "IGN",
+      "published": "2026-12-16T23:35:00+00:00",
+      "summary": "Intel's new Arc G3 Extreme APU is noticeablly better at gaming than AMD's Ryzen Z2 Extreme."
+    },
+    {
+      "id": "b2fa5b6c82974dd6",
+      "title": "Adam Scott Lands Voice Over Role for Droid in Star Wars: Starfighter",
+      "link": "https://www.ign.com/articles/adam-scott-lands-voice-over-role-for-droid-in-star-wars-starfighter",
+      "source": "IGN",
+      "published": "2026-12-16T23:21:22+00:00",
+      "summary": "Beloved comedy actor Adam Scott will join Ryan Gosling in Star Wars: Starfighter."
+    },
+    {
+      "id": "9b8a9a868c2ef7ef",
+      "title": "Blizzard Nerfs WoW Forever Raids and Acknowledges Skyrocketing Consumable Costs",
+      "link": "https://www.ign.com/articles/blizzard-nerfs-wow-forever-raids-and-acknowledges-skyrocketing-consumable-costs",
+      "source": "IGN",
+      "published": "2026-12-16T23:18:41+00:00",
+      "summary": "World of Warcraft Forever's first raids opened last week, and now that players are further into its true endgame, Blizzard is trying to tone down the difficulty."
+    },
+    {
+      "id": "15f2858694665f98",
+      "title": "Get a $16 Cordless Electric Air Duster and Say Goodbye to Diposable Compressed Air Canisters",
+      "link": "https://www.ign.com/articles/best-cordless-electric-air-duster-deal-december-2026",
+      "source": "IGN",
+      "published": "2026-12-16T22:45:00+00:00",
+      "summary": "Very practical and affordable Christmas gift idea."
+    },
+    {
       "id": "0d7168ab18257f2b",
-      "title": "Path of Exile 2 Hasn't Even Been Out For a Week, But Grinding Gear Games is Already Supporting it With a Long List of Fixes",
+      "title": "Path of Exile 2 Hasn't Even Been Out for a Week, but Grinding Gear Games Is Already Supporting It With a Long List of Fixes",
       "link": "https://www.ign.com/articles/path-of-exile-2-hasnt-even-been-out-for-a-week-but-grinding-gear-games-is-already-supporting-it-with-a-long-list-of-fixes",
       "source": "IGN",
       "published": "2026-12-16T22:34:19+00:00",
@@ -12,7 +84,7 @@
     },
     {
       "id": "e9e3775cac88eef4",
-      "title": "Halo Studios Boss Pierre Hintze Exits Developer Amidst Franchise Shake-Ups",
+      "title": "Halo Studios Boss Pierre Hintze Exits Developer Amid Franchise Shake-Ups",
       "link": "https://www.ign.com/articles/halo-studios-boss-pierre-hintze-exits-developer-amidst-franchise-shake-ups",
       "source": "IGN",
       "published": "2026-12-16T22:28:07+00:00",
@@ -73,6 +145,14 @@
       "source": "IGN",
       "published": "2026-12-16T19:35:00+00:00",
       "summary": "Best deal right now on a stacked 4K-capable gaming PC with more RAM than most of us will ever need."
+    },
+    {
+      "id": "0dc6a93f891b8d3e",
+      "title": "In GTA 6 könnt ihr versteckte Romance-Szenen freischalten: So lasst ihr es zwischen Jason und Lucia knistern - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEhtbDZjczI2XzV5R3VsaGFNRGF5Y3RLSFQyY1VfV0dVSV8ycFM0TFVuTHVyMDlWS01KQkFQN3YzOFcwTFhYNDFobUctQmRKcHA1Si1RLVlra3VkX0RtQU9uZGZaUkZkcFp0ckp0N3g2azNHSHlwV3pMcnphVVI4YVlrWmdMdi0xckNEelMyQ0duS3VUbDdsUHg3c1NtT3FzZHc?oc=5",
+      "source": "Google News",
+      "published": "2026-12-16T19:22:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOVEhtbDZjczI2XzV5R3VsaGFNRGF5Y3RLSFQyY1VfV0dVSV8ycFM0TFVuTHVyMDlWS01KQkFQN3YzOFcwTFhYNDFobUctQmRKcHA1Si1RLVlra3VkX0RtQU9uZGZaUkZkcFp0ckp0N3g2azNHSHlwV3pMcnphVVI4YVlrWmdMdi0xckNEelMyQ0duS3VUbDdsUHg3c1NtT3FzZHc?oc=5\" target=\"_blank\">In GTA 6 könnt ihr versteckte Romance-Szenen freischalten: So lasst ihr es zwischen Jason und Lucia knistern"
     },
     {
       "id": "02cdef45537c8528",
@@ -451,6 +531,14 @@
       "summary": "The song that we help write in GTA 6 has finally been released, and the credits include a nod to Jason's contributions to the very NSFW lyrics."
     },
     {
+      "id": "5018da3996cfa421",
+      "title": "Mein Tipp für Straßenrennen in GTA 6: Hört auf, Rennen zu fahren - GameStar",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFJvUEFiNHdXNVVhS0hJUWRUaHhPNU83X3NFWGZpY2R2MS1Qd041d0tnbVctd3hDcjNuLWtROEpPVGZuWWRVaktLOVUtMDcwZGVRVFVtNnBtMDRWcThIVlhPWlU0c1NCNFpLSkxhUDJRYTNrWHZiay03Q25NcHAzNERSUzVpYkdj?oc=5",
+      "source": "Google News",
+      "published": "2026-12-16T11:29:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSFJvUEFiNHdXNVVhS0hJUWRUaHhPNU83X3NFWGZpY2R2MS1Qd041d0tnbVctd3hDcjNuLWtROEpPVGZuWWRVaktLOVUtMDcwZGVRVFVtNnBtMDRWcThIVlhPWlU0c1NCNFpLSkxhUDJRYTNrWHZiay03Q25NcHAzNERSUzVpYkdj?oc=5\" target=\"_blank\">Mein Tipp für Straßenrennen in GTA 6: Hört auf, Rennen zu fahren</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GameStar</font>"
+    },
+    {
       "id": "d41afdc0a917c94f",
       "title": "GTA 6 auf PS5 zum Tiefstpreis bei Woot, 69,99 Dollar - Meteora Web",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGh1Rl90M3RjcGQ4a21oZXlnV005bGdaWHg3RkNSVVAyY2hXM19ZX3hQbTZmMjA1dzNiaHFkYlNKSG9iMjBMbGtYUEJpV3JVYTlhODZQTmlVZTAtTVNsTTdmQXozWWFhTnlhNTVveGV3Q3E0c29nZHRvZUFPTkNSQXBCRU80bGRFamhBSQ?oc=5",
@@ -537,6 +625,14 @@
       "source": "Google News",
       "published": "2026-12-16T08:48:01+00:00",
       "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNSU1CN2NsdE0wZzZDRUc5cEI0ODZnQXJkbGFsS3NaNUk5Umdzb2ZuLUhvZnRxNkpGLU9UdnczSVh6dUYxcUhRMWdza19iTkoxWG80Uk9jcENaYnhLV1QzUDlqSTI1dUJ6QlR0bl9KR056QkZQVTQ2TEJkWktuY29KVUZuTnV2bThXWDZKMEJtYURHMjlQU2tNU2hRWXAxOHlEc0FPWFpURjZ0aWhCQXBMR0dB?oc=5\" target=\"_blank\">Spieleentwicklung: KI-Vision von Epic führt zu Kurssturz bei Take-Two</a>&nbsp;&nbsp;<f"
+    },
+    {
+      "id": "f199d9f19cc524f3",
+      "title": "GTA 6: Autopilot aktivieren - so fahrt ihr ganz automatisch zu eurem Ziel - GamePro",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DRjlXWW5QeXpXTDdULVZKRl96T2lJYUI2ZU0wYjNveF9DdXFSVmt5aXhUNGhnaW5lajk4LXo0ZTgzenF4WmN2cFN1WG40NlRZbm9GZGJyWU9ZaWdXbHFfaWRUQkt2SGtLc1ZhZ1QydnJ5clVsZ0pZRVJ3?oc=5",
+      "source": "Google News",
+      "published": "2026-12-16T08:15:00+00:00",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5DRjlXWW5QeXpXTDdULVZKRl96T2lJYUI2ZU0wYjNveF9DdXFSVmt5aXhUNGhnaW5lajk4LXo0ZTgzenF4WmN2cFN1WG40NlRZbm9GZGJyWU9ZaWdXbHFfaWRUQkt2SGtLc1ZhZ1QydnJ5clVsZ0pZRVJ3?oc=5\" target=\"_blank\">GTA 6: Autopilot aktivieren - so fahrt ihr ganz automatisch zu eurem Ziel</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GamePro</font>"
     },
     {
       "id": "edb416a866557118",
@@ -1105,102 +1201,6 @@
       "source": "IGN",
       "published": "2026-12-15T01:20:03+00:00",
       "summary": "Avengers: Doomsday is almost upon us. Here’s when the review embargoes lift so you can know when to check out what we thought of the film, or avoid potential spoilers on social media until you see it for yourself."
-    },
-    {
-      "id": "032b9b8b9cf165c8",
-      "title": "GTA 6: Alle Tracks von Worldwide FM – die komplette Radioplaylist - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazR0OTZsdVgxWlk2UGF2ZHBwU1N5cHBidURyRzRvYTVZQWk0QVpDVnhXcGkzSk5rcnVxdGstMWFvRkxHOU9SQnFmbWowZFJYNXQxdmpYNzRyUV80cnRqcGxxUzRzLVc5M2JBWFBEc1N4bDZSSlVtM0J1Ri1iT0lXX0htRDVmTHdSOXhIUjlGVHpjZjZhaDJYQnpnOUdNajBETUlIUkpOdnJnRERhWmpYcWQ4SUZ3UHB6cFVGeE5Oa2JtX0MzX1h1ZmxTSnF2RUlyb216aFRPTjFMcHQ4OFFOYlRR?oc=5",
-      "source": "Google News",
-      "published": "2026-12-15T01:18:43+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPazR0OTZsdVgxWlk2UGF2ZHBwU1N5cHBidURyRzRvYTVZQWk0QVpDVnhXcGkzSk5rcnVxdGstMWFvRkxHOU9SQnFmbWowZFJYNXQxdmpYNzRyUV80cnRqcGxxUzRzLVc5M2JBWFBEc1N4bDZSSlVtM0J1Ri1iT0lXX0htRDVmTHdSOXhIUjlGVHpjZjZhaDJYQnpnOUdNajBETUlIUkpOdnJnRERhWmpYcWQ4SUZ3UHB6cFVGeE5Oa2JtX0MzX1h1ZmxTSnF2RUlyb216aFRPTjFMcHQ4OFFOYlRR?oc=5\" target=\"_blank\">GTA 6: Alle Tracks von "
-    },
-    {
-      "id": "36a893d831e0dd8a",
-      "title": "GTA 6: Alle Songs von V-Rock – die vollständige Radioplaylist - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRkX1l6RHJzQ0d2YmkxSXBRMHJyc093UnZldl9VVDdQOC1mY1ZzdlIyM2RsVldZRTlvVDBHV0k0dnRnOWZSY2t0VUI0U1BXTXEwYXdLQUFsbF96VDgwbWlDR1kyOXAydkN2b1dYSTBxQjJvYjNjcDUzVFQyODduWUx5UGFIWWhEbTRBMElMSWdXVFdoTVNoTGJUNnQ3Z01qb2RITmdxWmZLenlNOVhTaG1PZ0JmWFRsaGU4aldzTzlhdWlBY0VOLW5jNUN4bmhqTlVPdmtlT2h4Zw?oc=5",
-      "source": "Google News",
-      "published": "2026-12-15T01:13:56+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdXRkX1l6RHJzQ0d2YmkxSXBRMHJyc093UnZldl9VVDdQOC1mY1ZzdlIyM2RsVldZRTlvVDBHV0k0dnRnOWZSY2t0VUI0U1BXTXEwYXdLQUFsbF96VDgwbWlDR1kyOXAydkN2b1dYSTBxQjJvYjNjcDUzVFQyODduWUx5UGFIWWhEbTRBMElMSWdXVFdoTVNoTGJUNnQ3Z01qb2RITmdxWmZLenlNOVhTaG1PZ0JmWFRsaGU4aldzTzlhdWlBY0VOLW5jNUN4bmhqTlVPdmtlT2h4Zw?oc=5\" target=\"_blank\">GTA 6: Alle Songs von V-Rock – di"
-    },
-    {
-      "id": "31dc5a6acbd5cfa8",
-      "title": "GTA 6: Alle Songs von Vice City FM – die vollständige Playlist des Radiosenders - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmhUYlI3S0tsajk3OERPUFp5dFhLcjdKYjZCTlV1bWNPcFd3ZjNHUTJ2UExseTBfM2V6bXkyb1ZQcVcySHY3N0ZoUDA2ajBXaG9WZndIeUU2UHhydy1oNm52WXdGckRQTWJ4SHZEUmdnMkhFX0ZYR1FXU0RQTWtGdWVDWVRrQVRmMGRXUmtRREpmTkx0Zi1CWFVSYkFMWElFMks4azNpZ2lfeDJRZ0FSVjdiSVhlcmNMU21mOXRtSEJoNVFXbXoyTFBGT3RpQ2FTVnc?oc=5",
-      "source": "Google News",
-      "published": "2026-12-15T01:08:59+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmhUYlI3S0tsajk3OERPUFp5dFhLcjdKYjZCTlV1bWNPcFd3ZjNHUTJ2UExseTBfM2V6bXkyb1ZQcVcySHY3N0ZoUDA2ajBXaG9WZndIeUU2UHhydy1oNm52WXdGckRQTWJ4SHZEUmdnMkhFX0ZYR1FXU0RQTWtGdWVDWVRrQVRmMGRXUmtRREpmTkx0Zi1CWFVSYkFMWElFMks4azNpZ2lfeDJRZ0FSVjdiSVhlcmNMU21mOXRtSEJoNVFXbXoyTFBGT3RpQ2FTVnc?oc=5\" target=\"_blank\">GTA 6: Alle Songs von Vice City FM – die vol"
-    },
-    {
-      "id": "c56e8d348e92c752",
-      "title": "GTA 6: Alle Songs von The Chamber 106.6 – die komplette Radioplaylist - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFhOWlQRVFNa0RpQWRkaVp6VnJMUDl1ZFBzb2VxaW9mVm1Pdmp4RHlPNGpjWUE0ME5IbVZRdEswSUI2U0ZwdU9yVWZVYzBZVUdEcDlOWEtmNmxoMUg3dXNaQURBVHgtdElkWS04V3hCV1hzOHpKOEIzRFVBcjlrU0ZXY2VrSUlXemhpRkNlcURsSUtLNjJYTTBkcEJuWnJZWWZVYVFwSDg3MHp0SkVFVk01dFVPODQ5bWpyNl9jaVR2WGVETVdPV0RERlhrUjctMkVNbUZFMmlnYXNoQm5SX1Vudm1JZzN0WUVKUA?oc=5",
-      "source": "Google News",
-      "published": "2026-12-15T00:55:51+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQWFhOWlQRVFNa0RpQWRkaVp6VnJMUDl1ZFBzb2VxaW9mVm1Pdmp4RHlPNGpjWUE0ME5IbVZRdEswSUI2U0ZwdU9yVWZVYzBZVUdEcDlOWEtmNmxoMUg3dXNaQURBVHgtdElkWS04V3hCV1hzOHpKOEIzRFVBcjlrU0ZXY2VrSUlXemhpRkNlcURsSUtLNjJYTTBkcEJuWnJZWWZVYVFwSDg3MHp0SkVFVk01dFVPODQ5bWpyNl9jaVR2WGVETVdPV0RERlhrUjctMkVNbUZFMmlnYXNoQm5SX1Vudm1JZzN0WUVKUA?oc=5\" target=\"_blank\">GTA 6: Al"
-    },
-    {
-      "id": "0d285fbcbfb98903",
-      "title": "GTA 6: Alle Tracks von Stockyard FM – die vollständige Radioplaylist - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcDJjengzLXZSMDVNd1JTdHhTakFJM2k5Y01aSkxUQ1MxWVpLMFBVQ3RnSFNLWnZ1TWtOamlhcE0wX1ZWUmtOem9yZl80dTVaVzh5TjBKMTBNdDZGN3lHWE9tR1hBYVl5MmFNbUFuWmU4Sjk1dTlBOTVIZXZJNllfNnp6dmZzeXJNa1FyRzdJTDNZbUZRZy04X2JySFp2X0gyOFc1MTVjbUUyTmhvZjFvQnBCTmVkYjZvZElySGlhUnJyMEpkMnZMWnRJemY4LVplLVZWcm9RZEJMUGthdklmd1R3?oc=5",
-      "source": "Google News",
-      "published": "2026-12-15T00:43:58+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcDJjengzLXZSMDVNd1JTdHhTakFJM2k5Y01aSkxUQ1MxWVpLMFBVQ3RnSFNLWnZ1TWtOamlhcE0wX1ZWUmtOem9yZl80dTVaVzh5TjBKMTBNdDZGN3lHWE9tR1hBYVl5MmFNbUFuWmU4Sjk1dTlBOTVIZXZJNllfNnp6dmZzeXJNa1FyRzdJTDNZbUZRZy04X2JySFp2X0gyOFc1MTVjbUUyTmhvZjFvQnBCTmVkYjZvZElySGlhUnJyMEpkMnZMWnRJemY4LVplLVZWcm9RZEJMUGthdklmd1R3?oc=5\" target=\"_blank\">GTA 6: Alle Tracks von "
-    },
-    {
-      "id": "eec65d6a8ef61b26",
-      "title": "Call of Duty: Modern Warfare 4 Almost Didn't Include Shipment",
-      "link": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
-      "source": "IGN",
-      "published": "2026-12-15T00:43:38+00:00",
-      "summary": "Call of Duty: Modern Warfare 4 developer Infinity Ward almost decided against including Shipment, one of the franchise's most infamous maps."
-    },
-    {
-      "id": "f8ba49f33b0aad05",
-      "title": "'I Didn't Know What the Hell Was Going On' — Avengers: Doomsday Cast Share Their Real Feelings About Kai Cenat's Viral Twitch Stream",
-      "link": "https://www.ign.com/articles/i-didnt-know-what-the-hell-was-going-on-avengers-doomsday-cast-share-their-real-feelings-about-kai-cenats-viral-twitch-stream",
-      "source": "IGN",
-      "published": "2026-12-15T00:38:04+00:00",
-      "summary": "The cast of Avengers: Doomsday opened up about their experience being on Kai Cenat's viral Twitch stream."
-    },
-    {
-      "id": "788c1188647f984c",
-      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-      "link": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-      "source": "IGN",
-      "published": "2026-12-15T00:17:02+00:00",
-      "summary": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months."
-    },
-    {
-      "id": "e9a8dc2c342356c6",
-      "title": "GTA 6: Alle Songs von Kaleidoscope FM – die vollständige Radioplaylist - Sortir à Paris",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmtkUWxwSWduX1BEYUh1cDBPUmF6YmJPOFJsRHB6WEJoSldPQUlfYl9ycWJ6TE03NGdvYVc3cUZUSXhBTFZSdUJRSTN3QVBvUHJUUE5FaC1qRkxpQVJFWlZ3ZUNxcE03QV83cGkwUm9fNmxlV1UtTnNFSlVjWnRteXBVRjhaMDVhNDRBUHY1TC1Vam5wS2VRRTRMS2pPNWZMdDU1YkxuZnViaXU4Q28tcWc0QXdsRUJfM29qREhrVTFLWlZuNGxvLWVfM0hQR3NZcVlBcklMUjRjOEtLRVg4Z0xtS29EQQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-15T00:14:30+00:00",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdmtkUWxwSWduX1BEYUh1cDBPUmF6YmJPOFJsRHB6WEJoSldPQUlfYl9ycWJ6TE03NGdvYVc3cUZUSXhBTFZSdUJRSTN3QVBvUHJUUE5FaC1qRkxpQVJFWlZ3ZUNxcE03QV83cGkwUm9fNmxlV1UtTnNFSlVjWnRteXBVRjhaMDVhNDRBUHY1TC1Vam5wS2VRRTRMS2pPNWZMdDU1YkxuZnViaXU4Q28tcWc0QXdsRUJfM29qREhrVTFLWlZuNGxvLWVfM0hQR3NZcVlBcklMUjRjOEtLRVg4Z0xtS29EQQ?oc=5\" target=\"_blank\">GTA 6: Alle Songs"
-    },
-    {
-      "id": "a19940aeb1e4d76d",
-      "title": "Lock in Fast Wireless Internet for Five Years With Xfinity’s Holiday Discounts",
-      "link": "https://www.ign.com/articles/xfinity-holiday-sale-2026",
-      "source": "IGN",
-      "published": "2026-12-14T23:50:00+00:00",
-      "summary": "Get 300Mbps for $45/mo or 1Gbps for $60/mo with up to $200 prepaid card and Peacock Premium"
-    },
-    {
-      "id": "f10736e918c20205",
-      "title": "The Lord of the Rings Fans React as The Hunt for Gollum Teases a Return to Middle-earth on the Big Screen",
-      "link": "https://www.ign.com/articles/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-screen",
-      "source": "IGN",
-      "published": "2026-12-14T23:49:59+00:00",
-      "summary": "The internet has a lot of thoughts about the first Lord of the Rings: The Hunt for Gollum teaser – and they're actually quite happy about it."
-    },
-    {
-      "id": "ec6cacee8ed4eaf0",
-      "title": "New Star Trek Series in Development for HBO",
-      "link": "https://www.ign.com/articles/new-star-trek-series-in-development-for-hbo",
-      "source": "IGN",
-      "published": "2026-12-14T23:33:43+00:00",
-      "summary": "Star Trek is getting the prestige TV treatment with a new series in development for HBO."
     }
   ]
 }
